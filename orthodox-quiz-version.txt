@@ -1,3 +1,3 @@
-1.2.3
-6865d1a4e86e2e49b9e30f5ace48ccce7b1cf9756c0c9b87c45318891315b7ca
-https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/OrthodoxQuizSetup-1.2.3.exe
+1.2.4
+c92217491fef1e887209de27b278a00161e541f4ab116636d23d12ec44c3a914
+https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/OrthodoxQuizSetup-1.2.4.exe
