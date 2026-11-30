@@ -1,3 +1,3 @@
 0.9.13
 ff4159a858bc905d438d8b1b836d34fa97cea8205511aeda24e94a9cb947ca31
-https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/b260dc309334ec17954d50375b00718544b5315c/WindowsCleanerSetup-0.9.13.exe
+https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/ae66b98c153d6772f3359d6c5aa3e2148113ef3d/WindowsCleanerSetup-0.9.13.exe
