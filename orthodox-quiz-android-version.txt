@@ -1,3 +1,3 @@
-1.0.4
-3828e3b2697ec8fb0b1fd8d5a8c0fbcedae3080b78464c6ab5290abf62247595
-https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/f5471de616b6663c3f852bc874287373296c16c8/OrthodoxQuiz-Android-1.0.4.apk
+1.0.5
+dc3f864b12b5afde1b3a43bdcda816b22c330225a9ac03bd003b105dd4dcaa08
+https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/129b4b7eb11ecbef3946853b121004f0852d5944/OrthodoxQuiz-Android-1.0.5.apk
