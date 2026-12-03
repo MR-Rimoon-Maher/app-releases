@@ -1,0 +1,9 @@
+{
+  "app": "vision-assistant",
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/332dcd591f6906b13daa4b1c72b433590dc1dcc2/VisionAssistant-1.1.0.apk",
+  "sha256": "7af04ab5f1c6ee9022d8605fdfc6156777ac5114bfb17ee5dfa975f67665eca1",
+  "notesAr": "الإصدار 1.1.0: اختصار خفض الصوت يعمل تلقائيًا، إعداد المفتاح داخل التطبيق مع اختيار الإيميل من الهاتف، زرا موافق وإلغاء تحت النص.",
+  "notesEn": "Version 1.1.0: volume shortcut on by default, in-app key setup with email picker, OK and Cancel buttons under the text."
+}
