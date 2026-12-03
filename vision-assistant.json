@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
-  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/d7127752cf018df26448e24e2c67d64f4581a6d9/VisionAssistant-1.3.0.apk",
-  "sha256": "edee1f96ab7e280c9c2c33bc713c31bcc0a2d115a2b1be09c49c53fc539194a7",
-  "notesAr": "تحسين إعداد المفتاح: التطبيق يلتقط المفتاح من الحافظة تلقائيًا بعد نسخه، وزر «كيف أحصل على مفتاح» يفتح صفحة المفتاح مباشرة، وأضفنا زر «نسخ المفتاح» لنقل المفتاح إلى إضافة جي شو.",
-  "notesEn": "Easier key setup: the app takes the key from the clipboard automatically after you copy it, the how-to button opens the key page directly, and a new Copy the key button moves the key to the JieShuo add-on."
+  "versionCode": 5,
+  "versionName": "1.3.1",
+  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/ab44fd690c76a0e1ede21b6e8f8cdc80f4eace91/VisionAssistant-1.3.1.apk",
+  "sha256": "982938e3cc499a9677e362ce4b9c317262fd51b13ff8b6747f88af5fefe95de1",
+  "notesAr": "تحقق فوري من المفتاح: عند الحفظ يجرّب التطبيق المفتاح ويقول لك إن كان يعمل. والشرح بقى أقصر وفيه تسمية المفتاح باسم «مساعد الرؤية»، والتطبيق بياخد المفتاح من الحافظة لوحده بعد نسخه.",
+  "notesEn": "Instant key check: on save the app tests the key and says whether it works. The how-to is shorter, includes naming the key Vision Assistant, and the app takes the key from the clipboard by itself after you copy it."
 }
