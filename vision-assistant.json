@@ -1,9 +1,8 @@
 {
-  "app": "vision-assistant",
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/332dcd591f6906b13daa4b1c72b433590dc1dcc2/VisionAssistant-1.1.0.apk",
-  "sha256": "7af04ab5f1c6ee9022d8605fdfc6156777ac5114bfb17ee5dfa975f67665eca1",
-  "notesAr": "الإصدار 1.1.0: اختصار خفض الصوت يعمل تلقائيًا، إعداد المفتاح داخل التطبيق مع اختيار الإيميل من الهاتف، زرا موافق وإلغاء تحت النص.",
-  "notesEn": "Version 1.1.0: volume shortcut on by default, in-app key setup with email picker, OK and Cancel buttons under the text."
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/bb7aa4e926ff5d47c12e3d21c0e96cf52eda8e2f/VisionAssistant-1.2.0.apk",
+  "sha256": "ee08126ec8d6179874f32cda6817c33cae5c6ca4fad5e90ac63c796c48d0d3a7",
+  "notesAr": "تحسين الوصف: التطبيق الآن يصف الصورة نفسها فقط ويتجاهل ما حولها مثل شريط الحالة وأزرار إعجاب ومشاركة، وأي نص مكتوب داخل الصورة يذكره ضمن الوصف في سياقه.",
+  "notesEn": "Improved descriptions: the app now describes the picture itself only, ignoring surroundings like the status bar and Like/Share buttons, and mentions text written inside the picture as part of the description in context."
 }
