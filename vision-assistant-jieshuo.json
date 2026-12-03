@@ -1,8 +1,8 @@
 {
   "versionCode": 4,
   "versionName": "1.2.0",
-  "ppkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/f0d24c30e00aaa0cc5db9ecbd0e402520a9f859c/VisionAssistant-JieShuo-1.2.0.ppk",
-  "sha256": "78f1bf19159365e0e6b419d2876551532b26ccb49e3476dfd19bbd182ac7181e",
+  "ppkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/a116a8c0dfb6085070506c1bc2bdfa8c4753137e/VisionAssistant-JieShuo-1.2.0.ppk",
+  "sha256": "bc7edfd964cab06c58a0cda9e452457a2f8501fa98676a048b12101b5728a5ba",
   "notesAr": "تحديث ذاتي: الإضافة بقت تتأكد من وجود تحديث وتنزّله لوحدها، وبعد التنزيل يفتح جي شو صفحة الاستيراد وتضغط تأكيد.",
   "notesEn": "Self update: the add-on now checks for an update and downloads it by itself; after the download JieShuo opens the import page and you press confirm."
 }
