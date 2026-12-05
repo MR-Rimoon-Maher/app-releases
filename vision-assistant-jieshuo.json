@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2.0",
-  "ppkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/a116a8c0dfb6085070506c1bc2bdfa8c4753137e/VisionAssistant-JieShuo-1.2.0.ppk",
-  "sha256": "bc7edfd964cab06c58a0cda9e452457a2f8501fa98676a048b12101b5728a5ba",
-  "notesAr": "تحديث ذاتي: الإضافة بقت تتأكد من وجود تحديث وتنزّله لوحدها، وبعد التنزيل يفتح جي شو صفحة الاستيراد وتضغط تأكيد.",
-  "notesEn": "Self update: the add-on now checks for an update and downloads it by itself; after the download JieShuo opens the import page and you press confirm."
+  "versionCode": 5,
+  "versionName": "1.2.1",
+  "ppkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/4b67b99e70c7b59604c1df1f9152e90b27d4c006/VisionAssistant-JieShuo-1.2.1.ppk",
+  "sha256": "f6d80bfb5c440b4ea2e0cf056f9dc951a1da1566c33b0a2f3ba9e697cf335e11",
+  "notesAr": "أول تشغيل بيسألك تحب تشغّل الإضافة إزاي: إيماءة جي شو أو زر عائم على الشاشة، وتقدر تغيّرها بعدين من زر طريقة التشغيل. والشرح ماشي خطوة خطوة بالصوت زي التطبيق، وبياخد المفتاح من الحافظة لوحده أول ما ترجع.",
+  "notesEn": "First run asks how you want to run the add-on: a JieShuo gesture or a floating button on the screen, changeable later with the how-it-runs button. The walkthrough is spoken step by step like the app, and it takes the key from the clipboard by itself when you come back."
 }

@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3.1",
-  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/ab44fd690c76a0e1ede21b6e8f8cdc80f4eace91/VisionAssistant-1.3.1.apk",
-  "sha256": "982938e3cc499a9677e362ce4b9c317262fd51b13ff8b6747f88af5fefe95de1",
-  "notesAr": "تحقق فوري من المفتاح: عند الحفظ يجرّب التطبيق المفتاح ويقول لك إن كان يعمل. والشرح بقى أقصر وفيه تسمية المفتاح باسم «مساعد الرؤية»، والتطبيق بياخد المفتاح من الحافظة لوحده بعد نسخه.",
-  "notesEn": "Instant key check: on save the app tests the key and says whether it works. The how-to is shorter, includes naming the key Vision Assistant, and the app takes the key from the clipboard by itself after you copy it."
+  "versionCode": 6,
+  "versionName": "1.3.2",
+  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/4b67b99e70c7b59604c1df1f9152e90b27d4c006/VisionAssistant-1.3.2.apk",
+  "sha256": "114930c98c2e13e58b4b8b65de2e7e547c8b10e22cb8354ff5f1ffe234a49ba3",
+  "notesAr": "أول تشغيل بيسألك تحب تشغّل وصف الشاشة إزاي: زر عائم، أو زر الصوت، أو إشعار — وتقدر تغيّرها بعدين. والشرح بقى يفتح لوحده لو مفيش مفتاح، وماشي خطوة خطوة بالصوت: الخطوة ١ من ٤ لحد ٤، وبيقول لك اسم الزرار اللي تدور عليه في كل خطوة.",
+  "notesEn": "First launch asks how you want to run screen description: floating button, volume key, or notification, and you can change it later. The guide opens by itself when there is no key and walks you through four spoken steps, naming the button to look for at each step."
 }
