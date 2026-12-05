@@ -1,8 +1,8 @@
 {
   "versionCode": 6,
   "versionName": "1.3.2",
-  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/4b67b99e70c7b59604c1df1f9152e90b27d4c006/VisionAssistant-1.3.2.apk",
-  "sha256": "114930c98c2e13e58b4b8b65de2e7e547c8b10e22cb8354ff5f1ffe234a49ba3",
+  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/a299a6da92c9222a091e11e5c31a3d5d42d38838/VisionAssistant-1.3.2.apk",
+  "sha256": "c308fa846881ffb8b028933f3386cff737a7a8dee9e20f8f888a9132e6f35337",
   "notesAr": "أول تشغيل بيسألك تحب تشغّل وصف الشاشة إزاي: زر عائم، أو زر الصوت، أو إشعار — وتقدر تغيّرها بعدين. والشرح بقى يفتح لوحده لو مفيش مفتاح، وماشي خطوة خطوة بالصوت: الخطوة ١ من ٤ لحد ٤، وبيقول لك اسم الزرار اللي تدور عليه في كل خطوة.",
   "notesEn": "First launch asks how you want to run screen description: floating button, volume key, or notification, and you can change it later. The guide opens by itself when there is no key and walks you through four spoken steps, naming the button to look for at each step."
 }
