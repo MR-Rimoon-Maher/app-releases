@@ -1,4 +1,4 @@
-YouTube Tools 1.0.1
+YouTube Tools 1.0.2
 ===================
 
 A Windows program to search YouTube, download video or audio, and play the sound inside the program.
@@ -10,6 +10,8 @@ How to use
 2. Results show the type of each hit: video, playlist or channel, with title, channel, length and views.
 3. Pick a result, then:
    - Alt+P plays the sound inside the program.
+   - Alt+W sends the video to the media player on your computer (up to 720).
+   - One Tab after the search box is the type filter: All, Video, Playlist, Channel.
    - Alt+V downloads the video.
    - Alt+A downloads the audio.
    - Alt+L copies the video link.
