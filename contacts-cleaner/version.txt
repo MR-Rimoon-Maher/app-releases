@@ -1,0 +1,2 @@
+1.0.1
+https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/2ccca3046142ce46d0ef3150d42ede46566a48c1/ContactsCleaner-Setup-1.0.1.exe
