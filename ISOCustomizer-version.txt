@@ -1,0 +1,5 @@
+version=1.1.1
+url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/ISOCustomizerSetup-1.1.1.exe
+sha256=4506502092ad8245dc4ca92b689775f986ed102f1f32e05e9bfd049faa705c33
+notes_ar=التحديث من جوه البرنامج، وفحص الإقلاع، وإضافة برامج جوه الأيزو، والنسخ من WinPE.
+notes_en=In-app update, boot integrity check, programs inside the ISO, WinPE capture.
