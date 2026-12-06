@@ -1,4 +1,4 @@
-YouTube Tools 1.0.0
+YouTube Tools 1.0.1
 ===================
 
 A Windows program to search YouTube, download video or audio, and play the sound inside the program.
@@ -30,5 +30,6 @@ Notes
 - Files are saved in: Downloads \ YouTube Tools
 - Playback inside the program is the sound. To watch the picture, use Alt+O to open it in the browser.
 - Playlists: a playlist can be downloaded in full after you confirm. Channels open in the browser.
+- If a download fails, the program writes a short text file with the reason only: %APPDATA%\YouTubeTools\last-download.log. It holds one line with the error, with links and local paths removed, so it is safe to send as it is.
 - The program is free and non-profit.
 - Contact: WhatsApp 00201228114668
