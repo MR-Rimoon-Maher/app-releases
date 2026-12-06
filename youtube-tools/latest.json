@@ -1,6 +1,6 @@
 {
- "version": "1.0.1",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-1.0.1/YouTubeToolsSetup-1.0.1.exe",
- "notes_ar": "تحسين الأمان: ملف سجل التحميل أصبح يحتوي على سبب الخطأ فقط، بدون روابط أو مسارات أو بيانات شخصية، ويمكن إرساله كما هو. البرنامج مجاني، والبحث في يوتيوب وتحميل الفيديو والصوت بجودات مختلفة كما هو.",
- "notes_en": "Safety improvement: the download log now holds only the reason for a failure, with links, local paths and personal details removed, so it is safe to send as it is. Everything else is unchanged: YouTube search, video and audio download in several qualities, Arabic and English, light and dark."
+ "version": "1.0.2",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-1.0.2/YouTubeToolsSetup-1.0.2.exe",
+ "notes_ar": "الجديد: قائمة تصفية بعد خانة البحث (الكل، فيديو، قائمة تشغيل، قناة) تخبره بعدد النتائج لكل نوع، وزر تشغيل الفيديو Alt+W يرسل الفيديو إلى مشغل الوسائط الموجود على جهازه. تشغيل الصوت داخل البرنامج كما هو بـ Alt+P. البرنامج مجاني.",
+ "notes_en": "New: a type filter right after the search box (All, Video, Playlist, Channel) that announces how many hits each type has, and a Play video button (Alt+W) that sends the video to the media player already on his computer. Sound still plays inside the program with Alt+P."
 }
