@@ -1,3 +1,3 @@
-1.0.4
-48787cc5069fe901be0908a2e5b5978160de4a84b1a8e691df9b458281cb7841
-https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/c758fc180b8f071fe027cb656edddee617c3f8e3/KnowledgeQuestSetup-1.0.4.exe
+1.0.5
+f084cc8ac2e128d6ca3586ab67868a19be1dcad55aba25ccdae0c6adfdee3561
+https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/86e7ccb5e5c421e177e0d50563e4a7e618a3eafb/KnowledgeQuestSetup-1.0.5.exe
