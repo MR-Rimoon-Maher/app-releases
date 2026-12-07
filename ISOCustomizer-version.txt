@@ -1,5 +1,5 @@
-version=1.1.1
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/adc935f149f4b8c05c0068f64b57d60c4840abec/ISOCustomizerSetup-1.1.1.exe
-sha256=4506502092ad8245dc4ca92b689775f986ed102f1f32e05e9bfd049faa705c33
-notes_ar=التحديث من جوه البرنامج، وفحص الإقلاع، وإضافة برامج جوه الأيزو، والنسخ من WinPE.
-notes_en=In-app update, boot integrity check, programs inside the ISO, WinPE capture.
+version=1.1.2
+url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/7381f84f9a2008a8db8de659f516a75005cc2e2a/ISOCustomizerSetup-1.1.2.exe
+sha256=32156ce04ecbcdde4c36957937f2e3d4fba012156cfe395ebce5cdab41b449d8
+notes_ar=المثبت بقى يقفل لوحده ويفتح البرنامج قدامك على حسابك العادي، وأزرار Alt بتنفّذ الأمر على طول من غير Enter، وزر الوضع الليلي بقى بيقولك انت في أنهي وضع.
+notes_en=Setup now closes itself and opens the program as your normal user, every Alt key performs its action without pressing Enter, and the dark-mode button tells you which mode is on.
