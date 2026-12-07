@@ -1,5 +1,5 @@
-version=1.1.3
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/4db62d4c16aa9cb8b618b2926221f014c133a209/ISOCustomizerSetup-1.1.3.exe
-sha256=fdf28dcf89fe6467c4ecd95dff16c08debbb101c97c764b11b0ede3f2ba7f26d
-notes_ar=النسخ من WinPE بقى فيه وضعين: نسخة كاملة لنفس الجهاز فيها ملفاتك وحساباتك، ونسخة نضيفة بتسأل على مستخدم جديد ومش بتتنسخ غير لما البرنامج يتأكد إن النسخة الأصلية متحضرة بـsysprep.
-notes_en=WinPE capture now has two modes: a full image for the same machine that holds your files and accounts, and a clean image that asks for a new user and is only captured after the program proves the source was generalized with sysprep.
+version=1.1.4
+url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/0791ee7e1f0dd5c23e4be7b575d80eacb980d206/ISOCustomizerSetup-1.1.4.exe
+sha256=079b51e21dc7ed1debb488306fcaeddcdd617682c9e94fc210d7151cb3ecaa53
+notes_ar=بقى فيه نسخة محمولة تتنسخ على فلاشة WinPE وتشتغل من غير تثبيت، وكلام النسخة النضيفة بقى أوضح: البرامج تفضل وبيانات المستخدم بتروح، ومعاه اللي إزالة الحساب مش بتوصله.
+notes_en=There is now a portable copy for a WinPE stick that runs with no installation, and the clean-image wording is clearer: programs stay and user data goes, with the limits that removing an account cannot reach.
