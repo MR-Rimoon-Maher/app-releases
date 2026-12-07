@@ -1,3 +1,3 @@
-1.0.2
-4aa3fba0aabc3f121c21b0704288d50f6b12d5d560450fe62d31ea4091746e33
-https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/beb48d81263cf8fdf990b223b24d480d64a6fc95/KnowledgeQuest-Android-1.0.2.apk
+1.0.3
+c1a5bb80c5e360829a9c389e2ce19fee2ac465f3dcdd12fa0922ddf10cb76565
+https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/f379a40b661e9ada19951d13eb8c3a6386db9d69/KnowledgeQuest-Android-1.0.3.apk
