@@ -1,5 +1,5 @@
-version=1.1.2
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/7381f84f9a2008a8db8de659f516a75005cc2e2a/ISOCustomizerSetup-1.1.2.exe
-sha256=32156ce04ecbcdde4c36957937f2e3d4fba012156cfe395ebce5cdab41b449d8
-notes_ar=المثبت بقى يقفل لوحده ويفتح البرنامج قدامك على حسابك العادي، وأزرار Alt بتنفّذ الأمر على طول من غير Enter، وزر الوضع الليلي بقى بيقولك انت في أنهي وضع.
-notes_en=Setup now closes itself and opens the program as your normal user, every Alt key performs its action without pressing Enter, and the dark-mode button tells you which mode is on.
+version=1.1.3
+url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/4db62d4c16aa9cb8b618b2926221f014c133a209/ISOCustomizerSetup-1.1.3.exe
+sha256=fdf28dcf89fe6467c4ecd95dff16c08debbb101c97c764b11b0ede3f2ba7f26d
+notes_ar=النسخ من WinPE بقى فيه وضعين: نسخة كاملة لنفس الجهاز فيها ملفاتك وحساباتك، ونسخة نضيفة بتسأل على مستخدم جديد ومش بتتنسخ غير لما البرنامج يتأكد إن النسخة الأصلية متحضرة بـsysprep.
+notes_en=WinPE capture now has two modes: a full image for the same machine that holds your files and accounts, and a clean image that asks for a new user and is only captured after the program proves the source was generalized with sysprep.
