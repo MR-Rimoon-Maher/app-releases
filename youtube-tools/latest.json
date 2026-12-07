@@ -1,6 +1,6 @@
 {
- "version": "1.0.2",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-1.0.2/YouTubeToolsSetup-1.0.2.exe",
- "notes_ar": "الجديد: قائمة تصفية بعد خانة البحث (الكل، فيديو، قائمة تشغيل، قناة) تخبره بعدد النتائج لكل نوع، وزر تشغيل الفيديو Alt+W يرسل الفيديو إلى مشغل الوسائط الموجود على جهازه. تشغيل الصوت داخل البرنامج كما هو بـ Alt+P. البرنامج مجاني.",
- "notes_en": "New: a type filter right after the search box (All, Video, Playlist, Channel) that announces how many hits each type has, and a Play video button (Alt+W) that sends the video to the media player already on his computer. Sound still plays inside the program with Alt+P."
+ "version": "1.0.3",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-1.0.3/YouTubeToolsSetup-1.0.3.exe",
+ "notes_ar": "إصلاحات: كل اختصارات Alt تنفّذ الأمر مباشرة بدون الحاجة إلى Enter، و Alt+L يغيّر اللغة فورًا، و Alt+C لنسخ الرابط، وزر الوضع يقول الوضع الحالي ويُعلن الجديد بعد كل تغيير، وشاشة التثبيت تُغلق وحدها وتفتح البرنامج. البرنامج مجاني.",
+ "notes_en": "Fixes: every Alt shortcut performs its action immediately, with no Enter needed; Alt+L switches the language at once and Alt+C copies the link; the mode button states the current mode and announces the new one after each change; the setup closes itself and opens the program."
 }
