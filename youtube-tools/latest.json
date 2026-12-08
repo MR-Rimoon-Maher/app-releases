@@ -1,6 +1,6 @@
 {
- "version": "1.0.3",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-1.0.3/YouTubeToolsSetup-1.0.3.exe",
- "notes_ar": "إصلاحات: كل اختصارات Alt تنفّذ الأمر مباشرة بدون الحاجة إلى Enter، و Alt+L يغيّر اللغة فورًا، و Alt+C لنسخ الرابط، وزر الوضع يقول الوضع الحالي ويُعلن الجديد بعد كل تغيير، وشاشة التثبيت تُغلق وحدها وتفتح البرنامج. البرنامج مجاني.",
- "notes_en": "Fixes: every Alt shortcut performs its action immediately, with no Enter needed; Alt+L switches the language at once and Alt+C copies the link; the mode button states the current mode and announces the new one after each change; the setup closes itself and opens the program."
+ "version": "2.0.0",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.0.0/YouTubeToolsSetup-2.0.0.exe",
+ "notes_ar": "الجديد: ثلاث علامات تبويب (البحث والتنزيلات والمحفوظات)، ولكل نتيجة قائمة إجراءات خاصة بها تُفتح بمفتاح Enter أو Shift+F10 فيها التشغيل والتحميل بأي جودة أو صيغة والحفظ والاشتراك، وقائمة محفوظات داخل البرنامج بدون حساب، وعلامة تنزيلات بالنسبة والمتبقي، وشريط قوائم ملف وعرض وأدوات ومساعدة. البرنامج مجاني.",
+ "notes_en": "New: three tabs (Search, Downloads and Saved); every result has its own actions menu opened with Enter or Shift+F10 with playback, download in any quality or format, save and subscribe; a saved list inside the program with no account; a Downloads tab with progress and time left; and a File/View/Tools/Help menu bar. Free."
 }
