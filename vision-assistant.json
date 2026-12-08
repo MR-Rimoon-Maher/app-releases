@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.3.2",
-  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/a299a6da92c9222a091e11e5c31a3d5d42d38838/VisionAssistant-1.3.2.apk",
-  "sha256": "c308fa846881ffb8b028933f3386cff737a7a8dee9e20f8f888a9132e6f35337",
-  "notesAr": "أول تشغيل بيسألك تحب تشغّل وصف الشاشة إزاي: زر عائم، أو زر الصوت، أو إشعار — وتقدر تغيّرها بعدين. والشرح بقى يفتح لوحده لو مفيش مفتاح، وماشي خطوة خطوة بالصوت: الخطوة ١ من ٤ لحد ٤، وبيقول لك اسم الزرار اللي تدور عليه في كل خطوة.",
-  "notesEn": "First launch asks how you want to run screen description: floating button, volume key, or notification, and you can change it later. The guide opens by itself when there is no key and walks you through four spoken steps, naming the button to look for at each step."
+  "versionCode": 7,
+  "versionName": "1.4.0",
+  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/3ec52d91688e76564b2d8aa086251f6e52ecf607/VisionAssistant-1.4.0.apk",
+  "sha256": "e138a632e9adc00d5d06a548747f884a0679c9fbeec8ba6071d170739ae5ab37",
+  "notesAr": "بقى فيه اختيارين في أول تشغيل: خدمة مجانية جاهزة تشتغل من غير مفتاح ولا تسجيل، أو مفتاح جوجل بتاعك. الافتراضي الخدمة المجانية، ومفيش خانة مفتاح خالص لو اخترتها، وتقدر تغيّر الخدمة في أي وقت من زرار «تغيير الخدمة».",
+  "notesEn": "Two choices on first launch: a ready free service that needs no key and no signup, or your own Google key. The free service is the default and no key field appears when it is chosen, and you can switch at any time with the Change service button."
 }
