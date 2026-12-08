@@ -1,6 +1,6 @@
 {
- "version": "2.0.0",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.0.0/YouTubeToolsSetup-2.0.0.exe",
- "notes_ar": "الجديد: ثلاث علامات تبويب (البحث والتنزيلات والمحفوظات)، ولكل نتيجة قائمة إجراءات خاصة بها تُفتح بمفتاح Enter أو Shift+F10 فيها التشغيل والتحميل بأي جودة أو صيغة والحفظ والاشتراك، وقائمة محفوظات داخل البرنامج بدون حساب، وعلامة تنزيلات بالنسبة والمتبقي، وشريط قوائم ملف وعرض وأدوات ومساعدة. البرنامج مجاني.",
- "notes_en": "New: three tabs (Search, Downloads and Saved); every result has its own actions menu opened with Enter or Shift+F10 with playback, download in any quality or format, save and subscribe; a saved list inside the program with no account; a Downloads tab with progress and time left; and a File/View/Tools/Help menu bar. Free."
+ "version": "2.0.1",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.0.1/YouTubeToolsSetup-2.0.1.exe",
+ "notes_ar": "الجديد في هذا التحديث: كل عنصر في القوائم صار يعلن حالته الحالية أولاً ثم ما يفعله الضغط عليه، مثل «الوضع غامق، اضغط لتحويل الوضع الفاتح»، و«حجم النص كبير وسميك، اضغط لتحويل حجم النص إلى عادي»، و«اللغة العربية، اضغط للتحويل إلى الإنجليزية». وأضيفت مفاتيح وصول حقيقية تعمل في أي لغة لوحة مفاتيح: Alt+K لحجم النص، وAlt+U للغة، وAlt+Z لمسح التنزيلات المنتهية. البرنامج مجاني.",
+ "notes_en": "New in this update: every menu item announces its current state first and then what pressing it does, for example “Dark mode is on, press to switch to light mode”, “Large and bold, press to change the text size to Normal”, and “Language Arabic, press to switch to English”. New access keys that work in any keyboard layout: Alt+K for text size, Alt+U for language, and Alt+Z to clear finished downloads. Free."
 }
