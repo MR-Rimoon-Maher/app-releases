@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.1",
-  "ppkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/4b67b99e70c7b59604c1df1f9152e90b27d4c006/VisionAssistant-JieShuo-1.2.1.ppk",
-  "sha256": "f6d80bfb5c440b4ea2e0cf056f9dc951a1da1566c33b0a2f3ba9e697cf335e11",
-  "notesAr": "أول تشغيل بيسألك تحب تشغّل الإضافة إزاي: إيماءة جي شو أو زر عائم على الشاشة، وتقدر تغيّرها بعدين من زر طريقة التشغيل. والشرح ماشي خطوة خطوة بالصوت زي التطبيق، وبياخد المفتاح من الحافظة لوحده أول ما ترجع.",
-  "notesEn": "First run asks how you want to run the add-on: a JieShuo gesture or a floating button on the screen, changeable later with the how-it-runs button. The walkthrough is spoken step by step like the app, and it takes the key from the clipboard by itself when you come back."
+  "versionCode": 6,
+  "versionName": "1.3.0",
+  "ppkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/fe35627cb4faed28cfb9d883c982f0b06914d9a9/VisionAssistant-JieShuo-1.3.0.ppk",
+  "sha256": "55b4a970627591bd8fdf4084e9368c9ad0a7f6a9bfec95123dcd87cdbb7d0853",
+  "notesAr": "بقى في الإضافة اختيارين زي التطبيق: خدمة مجانية جاهزة من غير مفتاح ولا تسجيل، أو مفتاح جوجل. أول تشغيل بيسألك تختار، والافتراضي الخدمة المجانية.",
+  "notesEn": "The add-on now has the same two choices as the app: a ready free service with no key and no signup, or your Google key. The first run asks you to pick, and the free service is the default."
 }
