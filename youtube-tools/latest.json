@@ -1,6 +1,6 @@
 {
- "version": "2.0.2",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.0.2/YouTubeToolsSetup-2.0.2.exe",
- "notes_ar": "الجديد في هذا التحديث: صار للبرنامج أيقونته الخاصة، مربع أحمر فيه مثلث تشغيل وسهم تنزيل، تظهر على ملف التثبيت وعلى الاختصار وعلى نافذة البرنامج وشريط المهام، بكل المقاسات وواضحة على الوضع الغامق والفاتح. البرنامج مجاني.",
- "notes_en": "New in this update: the program has its own icon now, a red tile with a play triangle and a download arrow, shown on the setup file, the shortcut, the program window and the taskbar, at every size, clear in both dark and light mode. Free."
+ "version": "2.0.3",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.0.3/YouTubeToolsSetup-2.0.3.exe",
+ "notes_ar": "الجديد في هذا التحديث: صار في قائمة مساعدة بند «ابعت ملاحظاتك» باختصار Alt+E، وفيه طريقتان: استمارة البرنامج تُفتح في المتصفح وتكتب فيها ملاحظتك وترسلها، أو محادثة واتساب على رقم المطوّر. البند موجود دائمًا، ويتبع الوضع الغامق وحجم النص واللغة. البرنامج مجاني.",
+ "notes_en": "New in this update: the Help menu has a Send your feedback item on Alt+E, with two ways to reach us, the program's form opened in the browser, or a WhatsApp chat on the developer's number. The item is always there, and it follows dark mode, the text size and the language. Free."
 }
