@@ -1,3 +1,3 @@
 1.0.2
-fdd1bf6780cac370651b6c23e54f66a01a192daabe45fd13ddb7e3fffd4bc18c
-https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/d966ca2f109a0459b3a856a051e8954057f18ba0/Qanawati-Android-1.0.2.apk
+1fa745b89792f7c1ad980449683112c8e5e57b60952c8d2fdd26627bcd37850d
+https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/962c9e9b65022ccfe2cb17747dff84bf21c1a0c3/Qanawati-Android-1.0.2.apk
