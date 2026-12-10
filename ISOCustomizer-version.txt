@@ -1,5 +1,5 @@
-version=1.1.4
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/0791ee7e1f0dd5c23e4be7b575d80eacb980d206/ISOCustomizerSetup-1.1.4.exe
-sha256=079b51e21dc7ed1debb488306fcaeddcdd617682c9e94fc210d7151cb3ecaa53
-notes_ar=بقى فيه نسخة محمولة تتنسخ على فلاشة WinPE وتشتغل من غير تثبيت، وكلام النسخة النضيفة بقى أوضح: البرامج تفضل وبيانات المستخدم بتروح، ومعاه اللي إزالة الحساب مش بتوصله.
-notes_en=There is now a portable copy for a WinPE stick that runs with no installation, and the clean-image wording is clearer: programs stay and user data goes, with the limits that removing an account cannot reach.
+version=1.1.5
+url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/88ad4b12d5c9e309ee1fa83aa484a9d2529665f4/ISOCustomizerSetup-1.1.5.exe
+sha256=24f37d50f3f12271ca81ceb976b7212e39c4e0fa659753f9dd17d9ac076c4e3e
+notes_ar=بقى فيه مكان تبعته فيه ملاحظاتك من جوه البرنامج نفسه: زرار «ابعت ملاحظاتك» في النافذة الرئيسية، وسطر في شاشة «الجديد في الإصدار» بيفتح صفحة الملاحظات أو واتساب. البرنامج مش بيبعت أي حاجة لوحده.
+notes_en=Feedback now lives inside the program: a Send your feedback button in the main window, and a line on the what-is-new screen that opens the feedback form or WhatsApp. The program sends nothing by itself.
