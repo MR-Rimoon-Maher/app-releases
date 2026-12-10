@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/1077b28f243c9917d0e1f0da1fdb79400e512d06/Istimarat-1.0.0.apk",
-  "sha256": "565c96ff1cfd0cfaa97716b2204d3ef1e2831949dd792440428be7dfad53f055",
-  "notesAr": "الإصدار الأول من برنامج الاستمارات.",
-  "notesEn": "First release of the Forms app."
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/203ff10bba8d738b06aca916c8c129e3f814fbaf/Istimarat-1.1.0.apk",
+  "sha256": "06072f1a05e4f7478e452c1b03daf6a1da560bea687bfda28f41405b3e3c2f3b",
+  "notesAr": "بقى في البرنامج زرار «ابعت ملاحظاتك» في كل شاشة، بيفتح واتساب على الرقم +201228114668 لو عايز تقول أي حاجة تتضاف أو تتغير. وشاشة «الجديد في النسخة» بتظهر مرة واحدة بعد كل تحديث. والبرنامج بقى بالعربي والإنجليزي: تختار اللغة أول ما تفتح، وتقدر تغيّرها من جوه البرنامج في أي وقت. وفيه وضع فاتح ووضع غامق ووضع الهاتف، تختاره من جوه البرنامج.",
+  "notesEn": "Every screen now has a «Send your feedback» button that opens WhatsApp at +201228114668 if you want anything added or changed. A «What is new» screen appears once after each update. The app is now in Arabic and English: choose the language when it opens and switch it any time from inside the app. Light, dark or phone theme, chosen inside the app."
 }
