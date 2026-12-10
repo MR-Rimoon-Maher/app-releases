@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.4.0",
-  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/3ec52d91688e76564b2d8aa086251f6e52ecf607/VisionAssistant-1.4.0.apk",
-  "sha256": "e138a632e9adc00d5d06a548747f884a0679c9fbeec8ba6071d170739ae5ab37",
-  "notesAr": "بقى فيه اختيارين في أول تشغيل: خدمة مجانية جاهزة تشتغل من غير مفتاح ولا تسجيل، أو مفتاح جوجل بتاعك. الافتراضي الخدمة المجانية، ومفيش خانة مفتاح خالص لو اخترتها، وتقدر تغيّر الخدمة في أي وقت من زرار «تغيير الخدمة».",
-  "notesEn": "Two choices on first launch: a ready free service that needs no key and no signup, or your own Google key. The free service is the default and no key field appears when it is chosen, and you can switch at any time with the Change service button."
+  "versionCode": 8,
+  "versionName": "1.5.0",
+  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/3e1c132671982b440dab743e986ecacd96a03b0f/VisionAssistant-1.5.0.apk",
+  "sha256": "0e162e7d00428e044a501d999350da8889f02c617645143335b624eda4e271a3",
+  "notesAr": "بقى فيه مكان تبعته منه ملاحظاتك: زرار «ابعت ملاحظاتك» في آخر الشاشة الرئيسية، وهو نفسه اللي بيظهر مع شاشة «الجديد في النسخة»، ومعاه نموذج الملاحظات ورقم الواتساب.",
+  "notesEn": "There is now a place to send feedback: a Send feedback button at the bottom of the main screen, and the same prompt on the What is new screen, with the feedback form and the WhatsApp number."
 }
