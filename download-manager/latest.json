@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.1/DownloadManagerSetup-1.0.1.exe",
-  "sha256": "1bf7bb20d7eaad40b4333cef1fb11afe54e364a7a7b5af99ee9eebcb4b924a70",
-  "notesAr": "فحص شامل لسهولة الوصول: كل عنصر يعلن اسمه وما يفعله، ترتيب Tab من أعلى الشاشة إلى أسفلها، المؤشر في مكانه عند فتح كل نافذة، اختصارات Alt تعمل مع أي كيبورد، إعلان الحالة والتقدم دون سرقة المؤشر، رسائل أخطاء واضحة، Alt+I لقراءة العنصر المحدد، وتغيير اللغة دون إعادة تشغيل (Ctrl+L).",
-  "notesEn": "Accessibility pass: every control names itself and says what it does, tab order from the top of the screen to the bottom, focus in the right place when each window opens, Alt shortcuts that work with any keyboard layout, status and progress announced without stealing focus, plain-language errors, Alt+I to read the selected item, and language switching without a restart (Ctrl+L)."
+  "version": "1.0.2",
+  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.2/DownloadManagerSetup-1.0.2.exe",
+  "sha256": "de4ab22ee10ae38c0db31171e93b05f0cfce95f3434e5135ada5d4eb0dc8e75c",
+  "notesAr": "نافذة تقدم لكل تنزيل تظهر تلقائيًا وتقرأ النسبة والحجم الكلي والمقدار المنزّل والسرعة الحالية، وداخلها إيقاف مؤقت واستئناف وإلغاء (Alt+P وAlt+C)، والإغلاق بـEscape دون إيقاف التنزيل، والإعلان عند تغيّر الحالة وكل 10٪ أو 5 ثوانٍ.",
+  "notesEn": "A progress window for every download, opened automatically, reading the percentage, total size, how much has arrived and the current speed, with pause, resume and cancel inside it (Alt+P and Alt+C), Escape closing it without stopping the download, and announcements on state changes and every 10% or 5 seconds."
 }
