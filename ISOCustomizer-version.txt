@@ -1,5 +1,5 @@
-version=1.1.5
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/88ad4b12d5c9e309ee1fa83aa484a9d2529665f4/ISOCustomizerSetup-1.1.5.exe
-sha256=24f37d50f3f12271ca81ceb976b7212e39c4e0fa659753f9dd17d9ac076c4e3e
-notes_ar=بقى فيه مكان تبعته فيه ملاحظاتك من جوه البرنامج نفسه: زرار «ابعت ملاحظاتك» في النافذة الرئيسية، وسطر في شاشة «الجديد في الإصدار» بيفتح صفحة الملاحظات أو واتساب. البرنامج مش بيبعت أي حاجة لوحده.
-notes_en=Feedback now lives inside the program: a Send your feedback button in the main window, and a line on the what-is-new screen that opens the feedback form or WhatsApp. The program sends nothing by itself.
+version=1.1.6
+url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/ISOCustomizerSetup-1.1.6.exe
+sha256=d007376eba81e4cffa56bd7f4955a1a549174d158ef96a0899c655275e9d55a7
+notes_ar=فحص الأيزو الأصلي بقى يشتغل مع أيزو مايكروسوفت الرسمي (الملفات هناك في منطقة UDF)، وقايمة الإزالة بقت بتحمي قارئ الشاشة ومكونات الوصول وبتغطي حزم ويندوز 11 24H2 الحقيقية، وبقى للبرنامج أيقونته الخاصة.
+notes_en=The check on the original ISO now works on Microsoft's own media (their files sit in a UDF area), the removal list protects the screen reader and the accessibility stack and covers what Windows 11 24H2 actually ships, and the program has its own icon.
