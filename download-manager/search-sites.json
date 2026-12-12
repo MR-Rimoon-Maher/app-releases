@@ -1,0 +1,29 @@
+[
+  {
+    "id": "tpb",
+    "nameAr": "خليج القراصنة",
+    "nameEn": "The Pirate Bay",
+    "baseUrl": "https://apibay.org/",
+    "urlTemplate": "https://apibay.org/q.php?q={q}&cat=0",
+    "kind": "apibay",
+    "enabled": true
+  },
+  {
+    "id": "nyaa",
+    "nameAr": "نيا",
+    "nameEn": "Nyaa",
+    "baseUrl": "https://nyaa.si/",
+    "urlTemplate": "https://nyaa.si/?page=rss&q={q}&c=0_0&f=0",
+    "kind": "rss",
+    "enabled": true
+  },
+  {
+    "id": "bt4g",
+    "nameAr": "بي تي فور جي",
+    "nameEn": "BT4G",
+    "baseUrl": "https://bt4gprx.com/",
+    "urlTemplate": "https://bt4gprx.com/search?q={q}&page=rss",
+    "kind": "rss",
+    "enabled": true
+  }
+]
