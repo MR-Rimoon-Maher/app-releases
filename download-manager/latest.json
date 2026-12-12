@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.2/DownloadManagerSetup-1.0.2.exe",
-  "sha256": "de4ab22ee10ae38c0db31171e93b05f0cfce95f3434e5135ada5d4eb0dc8e75c",
-  "notesAr": "نافذة تقدم لكل تنزيل تظهر تلقائيًا وتقرأ النسبة والحجم الكلي والمقدار المنزّل والسرعة الحالية، وداخلها إيقاف مؤقت واستئناف وإلغاء (Alt+P وAlt+C)، والإغلاق بـEscape دون إيقاف التنزيل، والإعلان عند تغيّر الحالة وكل 10٪ أو 5 ثوانٍ.",
-  "notesEn": "A progress window for every download, opened automatically, reading the percentage, total size, how much has arrived and the current speed, with pause, resume and cancel inside it (Alt+P and Alt+C), Escape closing it without stopping the download, and announcements on state changes and every 10% or 5 seconds."
+  "version": "1.0.3",
+  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.3/DownloadManagerSetup-1.0.3.exe",
+  "sha256": "e48531bf9f90d94063fa92cc807168ec52f7bf674a20bd01ff7c4bcdcc30479e",
+  "notesAr": "أسماء الأزرار صارت الفعل القصير فقط: «الوضع الغامق» عندما يكون الوضع فاتحًا، و«الوضع الفاتح» عندما يكون غامقًا، و«إيقاف مؤقت» أو «استئناف» حسب الحالة، بلا جملة طويلة تقول اضغط للتحويل. ومربع مراقبة الحافظة يعلن اسمه فقط وحالته من المربع نفسه.",
+  "notesEn": "Control names are now the short action: dark mode when the mode is light, light mode when it is dark, and pause or resume as the case is, with no long press-to-switch sentence. Checkboxes announce their label only, with the state carried by the checkbox itself."
 }
