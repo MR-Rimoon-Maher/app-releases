@@ -1,0 +1,8 @@
+{
+ "version": "1.0.0",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-android-1.0.0/YouTubeTools-Android-1.0.0.apk",
+ "size": 66525,
+ "sha256": "67d94cc536db640b62203e479f27c12cd9438304f4a603bc7ea4f15e84b5b0f4",
+ "notes_ar": "أول إصدار لأدوات يوتيوب على أندرويد: بحث في يوتيوب والنتايج متقسمة فيديو وقائمة تشغيل وقناة، وضغطتين على أي نتيجة بتفتح اختياراتها (تشغيل، تنزيل فيديو أو صوت باختيار الجودة، نسخ الرابط، فتح في المتصفح، حفظ)، وقوائم التشغيل والقنوات بتفتح قايمة فيديوهات تختار منها اللي تنزله، والتحميلات بتقدّمها وسرعتها والوقت الباقي، والمحفوظات بترجع لها في أي وقت، وكل إعدادات الشكل (الوضع واللغة وحجم الخط ومكان التنزيل) جوه الإعدادات. التطبيق مجاني.",
+ "notes_en": "The first Android release of YouTube Tools: search with results labelled video, playlist or channel; double tap any result to open its options (play, download video or audio with a quality choice, copy link, open in the browser, save); playlists and channels open a list of videos to pick from; downloads show progress, speed and time left; saved channels and playlists come back any time; and all appearance settings (theme, language, text size, download folder) live inside Settings. Free."
+}
