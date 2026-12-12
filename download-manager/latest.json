@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.0/DownloadManagerSetup-1.0.0.exe",
+  "sha256": "102fe27a367f1047ed0fb4302d3019ba1ece198e9061c29252be291fe97476c1",
+  "notesAr": "أول إصدار: تنزيل الملفات والتورنت، استكمال تلقائي، تحكم في السرعة، أقسام ومجلدات، قائمة انتظار، مراقبة الحافظة، وبحث في مواقع التورنت.",
+  "notesEn": "First release: file and torrent downloads, automatic resume, speed control, categories and folders, a wait list, clipboard watch, and a torrent site search."
+}
