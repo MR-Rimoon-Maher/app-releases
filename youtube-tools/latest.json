@@ -1,6 +1,8 @@
 {
- "version": "2.0.3",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.0.3/YouTubeToolsSetup-2.0.3.exe",
- "notes_ar": "الجديد في هذا التحديث: صار في قائمة مساعدة بند «ابعت ملاحظاتك» باختصار Alt+E، وفيه طريقتان: استمارة البرنامج تُفتح في المتصفح وتكتب فيها ملاحظتك وترسلها، أو محادثة واتساب على رقم المطوّر. البند موجود دائمًا، ويتبع الوضع الغامق وحجم النص واللغة. البرنامج مجاني.",
- "notes_en": "New in this update: the Help menu has a Send your feedback item on Alt+E, with two ways to reach us, the program's form opened in the browser, or a WhatsApp chat on the developer's number. The item is always there, and it follows dark mode, the text size and the language. Free."
+ "version": "2.1.0",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.1.0/YouTubeToolsSetup-2.1.0.exe",
+ "size": 52991753,
+ "sha256": "876713d0210ceb0ad359625c93f778f0f9501742e98748bb454de953d294f346",
+ "notes_ar": "الجديد في هذا التحديث: قوائم التشغيل والقنوات بقت شاشة كاملة، تختار فيها اللي تحمله بالمسافة أو تحمل الكل، وكل تحميل لقائمة تشغيل بينزل جوه مجلد باسم القائمة نفسها جوه مجلد الحفظ. ولو لصقت رابط في خانة البحث يفتحه على طول، وبند «مجلد الحفظ» باختصار Alt+6 يغيّر مكان الحفظ من جوه البرنامج، والقنوات المشترك فيها تعرّفك إيه الجديد فيها. البرنامج مجاني.",
+ "notes_en": "New in this update: playlists and channels open in a screen of their own where you tick the videos you want or download them all, and every playlist download goes into a folder named after the playlist inside your save folder. Pasting a link in the search box opens it straight away, a Save folder item on Alt+6 changes where files are saved from inside the program, and subscribed channels show what is new since you last opened them. Free."
 }
