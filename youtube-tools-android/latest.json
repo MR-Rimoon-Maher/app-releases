@@ -1,8 +1,8 @@
 {
- "version": "1.1.0",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-android-1.1.0/YouTubeTools-Android-1.1.0.apk",
+ "version": "1.1.1",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-android-1.1.1/YouTubeTools-1.1.1.apk",
  "size": 70621,
- "sha256": "d69e4897120e731b7051b8d6d2962beb6526eb6c76d9a29b7db0d5a9f7bca5ba",
- "notes_ar": "الجديد في 1.1.0: في اختيارات أي فيديو بقى فيه «حفظ الكلمات في ملف نصي»: بيجيب الكلام اللي بيتقال في الفيديو ويكتبه في ملف تكست نضيف جوه مكان التنزيل، بنفس اسم الفيديو. وكمان اللي قبله: لو لصقت رابط يوتيوب في خانة البحث بيفتحه على طول، والبحث بنتايج متقسمة فيديو وقائمة تشغيل وقناة، والتشغيل والتنزيل باختيار الجودة، وإعدادات الشكل كلها جوه الإعدادات، والتحديث من جوه التطبيق.",
- "notes_en": "New in 1.1.0: every video's options now include Save the words in a text file, which takes what is said in the video and writes it into a clean text file in your download folder under the video's own name. Also included from before: pasting a YouTube link in the search box opens it straight away, results labelled video/playlist/channel, playback and downloads with a quality choice, all appearance settings in Settings, and in-app updates."
+ "sha256": "1cf4753c40886e889f11e77a35555ec103d8b6ff9d8a9691f44074ffd465ad6e",
+ "notes_ar": "الجديد في 1.1.1: إصلاح مهم في التحقق من التحديثات — التطبيق بقى بيقرا ملف التحديث صح، وكان قبل كده بيسأل السيرفر بطريقة غلط فالسيرفر يرفض ويسكت من غير ما يقولك فيه تحديث. والجديد في 1.1.0: في اختيارات أي فيديو «حفظ الكلمات في ملف نصي»، بيجيب الكلام اللي بيتقال في الفيديو ويكتبه في ملف تكست نضيف في مكان التنزيل بنفس اسم الفيديو.",
+ "notes_en": "New in 1.1.1: an important fix to the update check - the app now reads the update file correctly; before this it asked the server the wrong way, the server refused, and it stayed silent instead of telling you an update existed. And from 1.1.0: every video's options include Save the words in a text file, which writes what is said in the video into a clean text file in your download folder under the video's own name."
 }
