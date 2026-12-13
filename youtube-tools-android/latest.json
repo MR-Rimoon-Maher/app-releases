@@ -1,8 +1,8 @@
 {
- "version": "1.0.1",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-android-1.0.1/YouTubeTools-Android-1.0.1.apk",
- "size": 66525,
- "sha256": "c1f76042df3e0e3c15d8dd9e4629cd4e800e06d002c9fc527032851d6ada1935",
- "notes_ar": "الجديد في 1.0.1: لو لصقت رابط يوتيوب في خانة البحث بيفتحه على طول بدل ما يبحث عن نص الرابط. وكمان التطبيق نفسه: بحث في يوتيوب والنتايج متقسمة فيديو وقائمة تشغيل وقناة، وضغطتين على أي نتيجة بتفتح اختياراتها (تشغيل، تنزيل فيديو أو صوت باختيار الجودة، نسخ الرابط، فتح في المتصفح، حفظ)، وقوائم التشغيل والقنوات بتفتح قايمة فيديوهات تختار منها اللي تنزله، والتحميلات بتقدّمها وسرعتها والوقت الباقي، وكل إعدادات الشكل جوه الإعدادات. التطبيق مجاني.",
- "notes_en": "New in 1.0.1: pasting a YouTube link in the search box opens it straight away instead of searching for the link text. Plus the app itself: search with results labelled video, playlist or channel; double tap any result for its options (play, download video or audio with a quality choice, copy link, open in the browser, save); playlists and channels open a list of videos to pick from; downloads show progress, speed and time left; all appearance settings live inside Settings. Free."
+ "version": "1.1.0",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-android-1.1.0/YouTubeTools-Android-1.1.0.apk",
+ "size": 70621,
+ "sha256": "d69e4897120e731b7051b8d6d2962beb6526eb6c76d9a29b7db0d5a9f7bca5ba",
+ "notes_ar": "الجديد في 1.1.0: في اختيارات أي فيديو بقى فيه «حفظ الكلمات في ملف نصي»: بيجيب الكلام اللي بيتقال في الفيديو ويكتبه في ملف تكست نضيف جوه مكان التنزيل، بنفس اسم الفيديو. وكمان اللي قبله: لو لصقت رابط يوتيوب في خانة البحث بيفتحه على طول، والبحث بنتايج متقسمة فيديو وقائمة تشغيل وقناة، والتشغيل والتنزيل باختيار الجودة، وإعدادات الشكل كلها جوه الإعدادات، والتحديث من جوه التطبيق.",
+ "notes_en": "New in 1.1.0: every video's options now include Save the words in a text file, which takes what is said in the video and writes it into a clean text file in your download folder under the video's own name. Also included from before: pasting a YouTube link in the search box opens it straight away, results labelled video/playlist/channel, playback and downloads with a quality choice, all appearance settings in Settings, and in-app updates."
 }
