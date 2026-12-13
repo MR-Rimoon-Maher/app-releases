@@ -1,6 +1,7 @@
 {
- "version": "2.2.0",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.0/YouTubeToolsSetup-2.2.0.exe",
- "notes_ar": "الجديد في 2.2.0: في قائمة إجراءات أي فيديو بقى فيه بند «حفظ الكلمات في ملف نصي» باختصار Alt+Shift+U. بيجيب الكلام اللي بيتقال في الفيديو، ويكتبه في ملف تكست نضيف سطر لكل جملة، ويحفظه في مجلد الحفظ بنفس اسم الفيديو. ولو الفيديو مفيهوش كلام مكتوب، البرنامج يقولك كده على طول.",
- "notes_en": "New in 2.2.0: the actions menu of any video now has a Save the words in a text file item on Alt+Shift+U. It takes what is said in the video, writes it into a clean text file with one sentence per line, and saves it in your save folder under the video's own name. If a video has no written words, the program tells you straight away."
+ "version": "2.2.1",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.1/YouTubeToolsSetup-2.2.1.exe",
+ "sha256": "2492076c5ee0cc1e7a02b593ec271080b990e43b6a7d296e07a595bde0105f83",
+ "notes_ar": "الجديد في 2.2.1: البرنامج بقى يتأكد من ملف التحديث نفسه قبل ما يشغّله، فلو الملف ناقص أو اتغيّر في الطريق مش هيشتغل ويقولك إن التحديث مش سليم. والجديد في 2.2.0: في قائمة إجراءات أي فيديو بند «حفظ الكلمات في ملف نصي» باختصار Alt+Shift+U، بيجيب الكلام اللي بيتقال في الفيديو ويكتبه في ملف تكست نضيف سطر لكل جملة في مجلد الحفظ.",
+ "notes_en": "New in 2.2.1: the program now checks the update file itself before running it, so an incomplete or altered file is refused and it tells you the update is not sound. And from 2.2.0: the actions menu of any video has a Save the words in a text file item on Alt+Shift+U, which writes what is said in the video into a clean text file, one sentence per line, in your save folder."
 }
