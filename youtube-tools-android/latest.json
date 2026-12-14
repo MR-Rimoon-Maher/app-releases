@@ -1,6 +1,6 @@
 {
  "version": "1.1.1",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-android-1.1.1/YouTubeTools-1.1.1.apk",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-android-1.1.1/YouTubeTools-Android-1.1.1.apk",
  "size": 70621,
  "sha256": "1cf4753c40886e889f11e77a35555ec103d8b6ff9d8a9691f44074ffd465ad6e",
  "notes_ar": "الجديد في 1.1.1: إصلاح مهم في التحقق من التحديثات — التطبيق بقى بيقرا ملف التحديث صح، وكان قبل كده بيسأل السيرفر بطريقة غلط فالسيرفر يرفض ويسكت من غير ما يقولك فيه تحديث. والجديد في 1.1.0: في اختيارات أي فيديو «حفظ الكلمات في ملف نصي»، بيجيب الكلام اللي بيتقال في الفيديو ويكتبه في ملف تكست نضيف في مكان التنزيل بنفس اسم الفيديو.",
