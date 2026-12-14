@@ -1,5 +1,3 @@
-version=1.1.7
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/bd290d6a68f3ac9f8b21ae7ca7c3024745afebd6/ISOCustomizerSetup-1.1.7.exe
-sha256=04d5df93693daeccc54efeafad4591869bce99fcd3224dfb7f7dd2aaa20745a6
-notes_ar=أول ما البرنامج يفتح بقولك: لو في أي مشكلة كلم المطور على واتساب، ورقمه +201228114668. السطر موجود في أعلى النافذة الرئيسية، وفي المساعدة، وفي شاشة الملاحظات.
-notes_en=As soon as the program opens it tells you that if anything is wrong you should call the developer on WhatsApp on +201228114668. The line is at the top of the main window, in Help, and on the feedback screen.
+1.1.8
+eabf1438245abbd5aa18db31b755b2b94b51777e60dceafb9e30d4c13b703089
+https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/02a29501046ac3b8b01c860dbc5b742d404e9d15/ISOCustomizerSetup-1.1.8.exe
