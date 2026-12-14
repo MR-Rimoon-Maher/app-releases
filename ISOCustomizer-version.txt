@@ -1,5 +1,5 @@
-version=1.1.6
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/ISOCustomizerSetup-1.1.6.exe
-sha256=d007376eba81e4cffa56bd7f4955a1a549174d158ef96a0899c655275e9d55a7
-notes_ar=فحص الأيزو الأصلي بقى يشتغل مع أيزو مايكروسوفت الرسمي (الملفات هناك في منطقة UDF)، وقايمة الإزالة بقت بتحمي قارئ الشاشة ومكونات الوصول وبتغطي حزم ويندوز 11 24H2 الحقيقية، وبقى للبرنامج أيقونته الخاصة.
-notes_en=The check on the original ISO now works on Microsoft's own media (their files sit in a UDF area), the removal list protects the screen reader and the accessibility stack and covers what Windows 11 24H2 actually ships, and the program has its own icon.
+version=1.1.7
+url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/bd290d6a68f3ac9f8b21ae7ca7c3024745afebd6/ISOCustomizerSetup-1.1.7.exe
+sha256=04d5df93693daeccc54efeafad4591869bce99fcd3224dfb7f7dd2aaa20745a6
+notes_ar=أول ما البرنامج يفتح بقولك: لو في أي مشكلة كلم المطور على واتساب، ورقمه +201228114668. السطر موجود في أعلى النافذة الرئيسية، وفي المساعدة، وفي شاشة الملاحظات.
+notes_en=As soon as the program opens it tells you that if anything is wrong you should call the developer on WhatsApp on +201228114668. The line is at the top of the main window, in Help, and on the feedback screen.
