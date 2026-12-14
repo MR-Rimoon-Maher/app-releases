@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/203ff10bba8d738b06aca916c8c129e3f814fbaf/Istimarat-1.1.0.apk",
-  "sha256": "06072f1a05e4f7478e452c1b03daf6a1da560bea687bfda28f41405b3e3c2f3b",
-  "notesAr": "بقى في البرنامج زرار «ابعت ملاحظاتك» في كل شاشة، بيفتح واتساب على الرقم +201228114668 لو عايز تقول أي حاجة تتضاف أو تتغير. وشاشة «الجديد في النسخة» بتظهر مرة واحدة بعد كل تحديث. والبرنامج بقى بالعربي والإنجليزي: تختار اللغة أول ما تفتح، وتقدر تغيّرها من جوه البرنامج في أي وقت. وفيه وضع فاتح ووضع غامق ووضع الهاتف، تختاره من جوه البرنامج.",
-  "notesEn": "Every screen now has a «Send your feedback» button that opens WhatsApp at +201228114668 if you want anything added or changed. A «What is new» screen appears once after each update. The app is now in Arabic and English: choose the language when it opens and switch it any time from inside the app. Light, dark or phone theme, chosen inside the app."
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/e81747098bccf6c3f5f383e205d8d76e9d37358c/Istimarat-1.1.1.apk",
+  "sha256": "41d5907b0152e1d9858f1b9edc1151a5ded853eca06cb639b1b93a172911fb86",
+  "notesAr": "كل مرة البرنامج يفتح، سطر المطور بيظهر فوق وبيتقال مع قارئ الشاشة: لو في أي مشكلة كلم المطور على واتساب +201228114668. وفي شاشة ملاحظاتك بقى زرار لصفحة عيون التقنية اللي فيها كل البرامج.",
+  "notesEn": "Every launch now shows and speaks one line at the top: if anything is wrong, call the developer on WhatsApp +201228114668. The feedback screen now has a button for the Ayn al-Taqniya page, where all the programs are."
 }
