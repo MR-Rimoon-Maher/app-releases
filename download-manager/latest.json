@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.3/DownloadManagerSetup-1.0.3.exe",
-  "sha256": "e48531bf9f90d94063fa92cc807168ec52f7bf674a20bd01ff7c4bcdcc30479e",
-  "notesAr": "أسماء الأزرار صارت الفعل القصير فقط: «الوضع الغامق» عندما يكون الوضع فاتحًا، و«الوضع الفاتح» عندما يكون غامقًا، و«إيقاف مؤقت» أو «استئناف» حسب الحالة، بلا جملة طويلة تقول اضغط للتحويل. ومربع مراقبة الحافظة يعلن اسمه فقط وحالته من المربع نفسه.",
-  "notesEn": "Control names are now the short action: dark mode when the mode is light, light mode when it is dark, and pause or resume as the case is, with no long press-to-switch sentence. Checkboxes announce their label only, with the state carried by the checkbox itself."
+  "version": "1.0.4",
+  "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/e6beacd633fc06c717b29f6c3d8b7d7f46e07d3b/DownloadManagerSetup-1.0.4.exe",
+  "sha256": "dbcf21a05e02a4b68d49331d2da0a60daab899f8b86b31f6525b57dffd30e3f0",
+  "notesAr": "أول ما البرنامج يفتح بيقول لك: لو في أي مشكلة كلم المطور على واتساب، ورقمه +201228114668. والسطر ظاهر في أعلى النافذة وفي المساعدة، والمساعدة بقى فيها «اتصل بنا» و«رقم المطور على واتساب» و«صفحة عيون التقنية».",
+  "notesEn": "As soon as the program opens it tells you that if anything is wrong you should call the developer on WhatsApp on +201228114668. The line is at the top of the window and in Help, and Help now has Contact us, the developer WhatsApp number, and the Oyoun El-Tekneya page."
 }
