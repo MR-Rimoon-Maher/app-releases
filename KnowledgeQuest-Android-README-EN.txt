@@ -1,4 +1,4 @@
-KnowledgeQuest — Android 1.0.4
+KnowledgeQuest — Android 1.0.6
 
 A general-knowledge quiz in 7 categories: history, geography, flags, maps, sports, science, and culture.
 Pick a category, then a level. Each category has 10 levels, and each level draws 20 random questions from a pool of 30.
