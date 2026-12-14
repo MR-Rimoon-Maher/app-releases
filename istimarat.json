@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/e81747098bccf6c3f5f383e205d8d76e9d37358c/Istimarat-1.1.1.apk",
-  "sha256": "41d5907b0152e1d9858f1b9edc1151a5ded853eca06cb639b1b93a172911fb86",
-  "notesAr": "كل مرة البرنامج يفتح، سطر المطور بيظهر فوق وبيتقال مع قارئ الشاشة: لو في أي مشكلة كلم المطور على واتساب +201228114668. وفي شاشة ملاحظاتك بقى زرار لصفحة عيون التقنية اللي فيها كل البرامج.",
-  "notesEn": "Every launch now shows and speaks one line at the top: if anything is wrong, call the developer on WhatsApp +201228114668. The feedback screen now has a button for the Ayn al-Taqniya page, where all the programs are."
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/96d5611dfa7c8d30a0df9792215768dc4c0e8d20/Istimarat-1.1.2.apk",
+  "sha256": "10cc7abc363d80cb6dd3de0b3e5d7434dfc35c8413eed43033db00c754ecc398",
+  "notesAr": "سطر المطور بقى ظاهر على شاشة اختيار اللغة كمان، وعلى شاشة الجديد في النسخة، وبيتقال مرة واحدة مع قارئ الشاشة أول ما البرنامج يفتح. وأي حاجة بتكتبها في المقدمة أو في الاستمارة مش بتضيع لو غيّرت اللغة أو الوضع الفاتح والغامق في نص الشغل. ورسالة الملاحظات ورسالة التحديث بقت بتبقى غامقة في الوضع الغامق زي باقي الشاشات. وفي شاشة الملاحظات زرار لصفحة عيون التقنية اللي فيها كل البرامج.",
+  "notesEn": "The developer line now also shows on the language screen and on the what is new screen, and it is spoken once when the app opens. Anything you have typed in the introduction or the form is no longer lost if you switch language or light and dark mode in the middle of the work. The feedback and update messages now follow dark mode like the rest of the app. The feedback screen has a button for the Ayn al-Taqniya page that carries every program."
 }
