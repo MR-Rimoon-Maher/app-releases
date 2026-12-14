@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/e6beacd633fc06c717b29f6c3d8b7d7f46e07d3b/DownloadManagerSetup-1.0.4.exe",
-  "sha256": "dbcf21a05e02a4b68d49331d2da0a60daab899f8b86b31f6525b57dffd30e3f0",
-  "notesAr": "أول ما البرنامج يفتح بيقول لك: لو في أي مشكلة كلم المطور على واتساب، ورقمه +201228114668. والسطر ظاهر في أعلى النافذة وفي المساعدة، والمساعدة بقى فيها «اتصل بنا» و«رقم المطور على واتساب» و«صفحة عيون التقنية».",
-  "notesEn": "As soon as the program opens it tells you that if anything is wrong you should call the developer on WhatsApp on +201228114668. The line is at the top of the window and in Help, and Help now has Contact us, the developer WhatsApp number, and the Oyoun El-Tekneya page."
+  "version": "1.0.5",
+  "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/23133f881959a559788758729762716f0d95c304/DownloadManagerSetup-1.0.5.exe",
+  "sha256": "525e7864be11d4d3e64f6ea8c14d17fbd6a6f404a074772736a417dec8c99472",
+  "notesAr": "بقى في قائمة أدوات اختيار «يشتغل مع بدء ويندوز»، بيضيف البرنامج على بدء الويندوز ويشيله، والاسم بيقول حالته. وبيكتب في حسابك أنت مش في إعدادات الجهاز، فمش محتاج صلاحيات مدير. واللغة بقت عربي وإنجليزي وفرنساوي، من قائمة عرض ← اللغة، وCtrl+L بيلف على التلاتة.",
+  "notesEn": "The Tools menu now has Start with Windows: it adds the program to Windows startup and removes it again, and its name carries its state. It writes in your own account, not the machine, so it needs no administrator rights. The interface is now Arabic, English and French, from the View menu, and Ctrl+L cycles through all three."
 }
