@@ -1,7 +1,9 @@
 {
- "version": "2.2.2",
- "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/8b79720c6d5edd9f6c3ccf62902319bb52cbbfb9/ytrel/YouTubeToolsSetup-2.2.2.exe",
- "sha256": "1c3a0002fa6915a2c3cee3637c924fec8a469d9625ee00e9256f83ee0393042e",
- "notes_ar": "الجديد في 2.2.2: أول ما البرنامج يفتح بيقول لك: لو في أي مشكلة كلم المطور على واتساب، ورقمه +201228114668. وقائمة المساعدة بقى فيها «اتصل بنا» اللي بيفتح استمارة البرنامج، و«رقم المطور على واتساب»، و«صفحة عيون التقنية».",
- "notes_en": "New in 2.2.2: as soon as the program opens it tells you that if anything is wrong you should call the developer on WhatsApp on +201228114668. The Help menu now has Contact us, which opens the program's own form, the developer's WhatsApp number, and the Oyoun El-Tekneya page."
+  "version": "2.2.3",
+  "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/a31fbf4edbaf272dd388601e8adf85187d291038/ytrel/YouTubeToolsSetup-2.2.3.exe",
+  "sha256": "897347905e1c27e4044764f0fe065551b7e900fc5cc90fbef73ee282aced889a",
+  "notes_ar": "الجديد في 2.2.2: أول ما البرنامج يفتح بيقول لك: لو في أي مشكلة كلم المطور على واتساب، ورقمه +201228114668. وقائمة المساعدة بقى فيها «اتصل بنا» اللي بيفتح استمارة البرنامج، و«رقم المطور على واتساب»، و«صفحة عيون التقنية».",
+  "notes_en": "New in 2.2.2: as soon as the program opens it tells you that if anything is wrong you should call the developer on WhatsApp on +201228114668. The Help menu now has Contact us, which opens the program's own form, the developer's WhatsApp number, and the Oyoun El-Tekneya page.",
+  "notesAr": "البرنامج بقى بيتسطّب في C:\\Program Files\\Rimoon Programs\\YouTube Tools، والنسخة القديمة بتتشال لوحدها وقت التسطيب.",
+  "notesEn": "The program now installs under C:\\Program Files\\Rimoon Programs\\YouTube Tools, and an older copy is removed by itself during setup."
 }
