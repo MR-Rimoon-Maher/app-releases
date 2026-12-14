@@ -1,8 +1,8 @@
 {
- "version": "1.1.1",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-android-1.1.1/YouTubeTools-Android-1.1.1.apk",
+ "version": "1.1.2",
+ "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/8ffe9f9337f64aa4c16e06cbbabc7f79bc40ad96/YouTubeTools-Android-1.1.2.apk",
  "size": 70621,
- "sha256": "1cf4753c40886e889f11e77a35555ec103d8b6ff9d8a9691f44074ffd465ad6e",
- "notes_ar": "الجديد في 1.1.1: إصلاح مهم في التحقق من التحديثات — التطبيق بقى بيقرا ملف التحديث صح، وكان قبل كده بيسأل السيرفر بطريقة غلط فالسيرفر يرفض ويسكت من غير ما يقولك فيه تحديث. والجديد في 1.1.0: في اختيارات أي فيديو «حفظ الكلمات في ملف نصي»، بيجيب الكلام اللي بيتقال في الفيديو ويكتبه في ملف تكست نضيف في مكان التنزيل بنفس اسم الفيديو.",
- "notes_en": "New in 1.1.1: an important fix to the update check - the app now reads the update file correctly; before this it asked the server the wrong way, the server refused, and it stayed silent instead of telling you an update existed. And from 1.1.0: every video's options include Save the words in a text file, which writes what is said in the video into a clean text file in your download folder under the video's own name."
+ "sha256": "5c90bde332f69fa8d641b7b9df10ebab12db28b387f2d705dfb6b87ca7a79b2a",
+ "notes_ar": "الجديد في 1.1.2: أول ما التطبيق يفتح بيقول لك: لو في أي مشكلة كلم المطور على واتساب، ورقمه +201228114668، والسطر ثابت في أعلى الشاشة.",
+ "notes_en": "New in 1.1.2: as soon as the app opens it tells you that if anything is wrong you should call the developer on WhatsApp on +201228114668, and the line stays at the top of the screen."
 }
