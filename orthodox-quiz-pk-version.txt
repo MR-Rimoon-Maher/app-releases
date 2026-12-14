@@ -1,3 +1,3 @@
-1.0.3
-7edf67b35c5094e6484745a1e12f86292eaae5ee8a1868686a309b57e698a63c
-https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/7fad71e03a7de17f231932061edee35b62bdde05/OrthodoxQuizPKSetup-1.0.3.exe
+1.0.4
+86d246605c4904c6eb105a6b564a941593f9ea80e11d8bb02e1d0dc4007f52ae
+https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/83056b4336a3debd0f94285db21caddb46cf0579/OrthodoxQuizPKSetup-1.0.4.exe
