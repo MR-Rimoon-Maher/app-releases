@@ -1,7 +1,7 @@
 {
-  "version": "1.0.6",
-  "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/f8a551d8bbc11b6e3280c741c637f204cde55c71/DownloadManagerSetup-1.0.6.exe",
-  "sha256": "ea6130ad7671a1c9cef12d6cfb30cab761e42b14c920082a806d40ef8f0226ad",
-  "notesAr": "البرنامج بقى بيتسطّب في فولدر واحد جامع: C:\\Program Files\\RimoonPrograms\\Download Manager، والنسخة القديمة بتتشال لوحدها. و«يشتغل مع بدء ويندوز» بقى تشيك بوكس في الإعدادات Alt+S، متعلم يعني شغال، والافتراضي مقفول، وبيقول حالته أول ما تدوس عليه.",
-  "notesEn": "The program now installs under one shared folder, C:\\Program Files\\RimoonPrograms\\Download Manager, and the old copy is removed by itself. Start with Windows is now a checkbox in Settings (Alt+S): ticked means on, off by default, and it says its new state as soon as you press it."
+  "version": "1.0.7",
+  "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/d234474aee6e060a02e73c8b5dfcb1800cc82ff3/DownloadManagerSetup-1.0.7.exe",
+  "sha256": "03719f9090404ba645c2914628c732209f780da8a2c1aeea531bfbad685fa2f3",
+  "notesAr": "اسم الفولدر الجامع بقى «Rimoon Programs» بمسافة: C:\\Program Files\\Rimoon Programs\\Download Manager، وأي نسخة قديمة بتتشال لوحدها. و«يشتغل مع بدء ويندوز» تشيك بوكس في الإعدادات Alt+S، الافتراضي مقفول.",
+  "notesEn": "The shared folder is now «Rimoon Programs» with a space: C:\\Program Files\\Rimoon Programs\\Download Manager, and an older copy is removed by itself. Start with Windows is a checkbox in Settings (Alt+S), off by default."
 }
