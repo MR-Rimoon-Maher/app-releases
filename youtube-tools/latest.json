@@ -1,7 +1,7 @@
 {
- "version": "2.2.4",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.4/YouTubeToolsSetup-2.2.4.exe",
- "sha256": "ea80c656f1e3dbcc8a7c69c88aa009837eebf9e5360e3ea70a7729f185fd993c",
- "notes_ar": "الجديد في 2.2.4: كل برامجك بقت في مكان واحد. البرنامج بيتسطّب في «Rimoon Programs» جوه Program Files، ولو عندك نسخة قديمة بره المجلد ده التحديث بينقلها جواه وبيشيل القديمة، فمش هيفضل عندك نسختين. وكمان التحديث من جوه البرنامج بقى مايشيلش اختصار سطح المكتب. وقبله: 2.2.2 بيقولك بصراحة لو يوتيوب رفض يسلم كلمات الفيديو، و2.2.1 بيتأكد من ملف التحديث قبل ما يشغّله، و2.2.0 فيه حفظ كلمات الفيديو في ملف نصي.",
- "notes_en": "New in 2.2.4: all your programs now live in one place. The program installs into Rimoon Programs inside Program Files, and an older copy outside that folder is moved in and removed, so you are left with one copy. An in-app update also no longer removes the desktop shortcut. Before that, 2.2.2 says plainly when YouTube refuses to hand over a video's words, 2.2.1 checks the update file before running it, and 2.2.0 added saving a video's words in a text file."
+ "version": "2.2.5",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.5/YouTubeToolsSetup-2.2.5.exe",
+ "sha256": "3e4783be747523e3972d8ca4452e1fc7a84d82a3b4baad0855aa1af4a6f076ff",
+ "notes_ar": "الجديد في 2.2.5: بند «إعدادات البرنامج» في قائمة أدوات بيفتح نافذة الإعدادات، وفيها خيار «يشتغل مع بدء ويندوز» — تشيك بوكس مقفول في الأول، بيقول حالته بالكلام لما تغيّرها، ومحفوظ في حسابك من غير صلاحيات مدير، وشيل العلامة بيمسح الإعداد خالص. الاختصار Alt+Shift+S. وقبله: 2.2.4 بيحط البرنامج في مجلد Rimoon Programs جوه Program Files، و2.2.2 بيقولك بصراحة لو يوتيوب رفض يسلم كلمات الفيديو.",
+ "notes_en": "New in 2.2.5: a Program settings item in the Tools menu opens the settings window, with a Start with Windows checkbox - off to begin with, it says its state out loud when you change it, it is saved in your own Windows account without administrator rights, and clearing the tick removes the setting completely. Shortcut Alt+Shift+S. Before that, 2.2.4 puts the program in Rimoon Programs inside Program Files, and 2.2.2 says plainly when YouTube refuses to hand over a video's words."
 }
