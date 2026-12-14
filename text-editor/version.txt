@@ -1,5 +1,5 @@
 version=1.10.0
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/b26fd3172152197e8fd4348c9c1285ef756296e0/text-editor/TextEditor-Setup-1.10.0.exe
+url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.10.0/TextEditor-Setup-1.10.0.exe
 sha256=f148af36b8bb6709c15df5732d2817aa18c997c67f50419544571bcdbe3eb9d3
 notes_ar=بقى البرنامج بيدوّر على التحديث بنفسه: بيقولك فيه نسخة جديدة وبيعرض اللي اتغير ويستأذنك، وبعد موافقتك بينزّل ويتحقق من الملف ويثبّت ويفتح تاني لوحده. وزاد «فحص التحديثات» في قائمة مساعدة.
 notes_en=The program now looks for updates itself: it tells you when a newer version exists, shows what changed and asks first, then downloads, checks the file, installs and opens again. Check for updates is now in the Help menu.
