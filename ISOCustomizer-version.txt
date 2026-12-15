@@ -1,3 +1,3 @@
-1.2.0
-cbbe4297b8e85e80157ca9dbfe4e9ecd8dccd18217f3c13f2fd25761d51b25ee
-https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/56eff3eba4de28f6527bafcbbe8938e8a8aceaec/ISOCustomizerSetup-1.2.0.exe
+1.2.1
+9d22a33fe3ab8b2a59a7780b0d5e803313d6f557867b7a5a6c2982d9fe17182c
+https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/df77c1f516b305d551ed04451a12748bb4224a47/ISOCustomizerSetup-1.2.1.exe
