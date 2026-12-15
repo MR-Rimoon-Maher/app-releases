@@ -1,5 +1,5 @@
-version=1.10.0
-url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.10.0/TextEditor-Setup-1.10.0.exe
-sha256=911d3c489b25d941a0bcb0769acf61eb1e0a9432b25f432fec1c334f94cf7aa9
-notes_ar=بقى البرنامج بيدوّر على التحديث بنفسه: بيقولك فيه نسخة جديدة وبيعرض اللي اتغير ويستأذنك، وبعد موافقتك بينزّل ويتحقق من الملف ويثبّت ويفتح تاني لوحده. وزاد «فحص التحديثات» في قائمة مساعدة.
-notes_en=The program now looks for updates itself: it tells you when a newer version exists, shows what changed and asks first, then downloads, checks the file, installs and opens again. Check for updates is now in the Help menu.
+version=1.10.1
+url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.10.1/TextEditor-Setup-1.10.1.exe
+sha256=507ecbba7bd33103432d07c7e8fd911bd9593879ed24640dbea465d837b45c35
+notes_ar=التثبيت بقى لمستخدم واحد من غير صلاحيات مسؤول، والتثبيت بيقفل نفسه ويفتح البرنامج، وملف اقرأني بالإنجليزي جوه التثبيت، وقراءة الصور بقت تفرّق بين الصفحة العربية والإنجليزية.
+notes_en=The setup is per-user with no administrator prompt, it closes itself and opens the program, an English read-me ships inside, and image reading now picks the Arabic or English model to match the page.
