@@ -1,1 +1,5 @@
-{"version": "1.0.0", "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/driver-doctor-1.0.0/DriverDoctorSetup-1.0.0.exe"}
+{
+  "version": "1.0.1",
+  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/driver-doctor-1.0.1/DriverDoctorSetup.exe",
+  "sha256": "0a87f96cdcf3b2c0c0f950fc3cb7bd5fad602ca09c326457e0810025875ba60c"
+}
