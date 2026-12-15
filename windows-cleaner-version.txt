@@ -1,3 +1,3 @@
-0.9.19
-048f63cdf5ecb05711f2f6ba4cffc605043dffd8e7cd40e0b8f35f62a376de09
+0.9.20
+efde90ae0e7af97a7bbdf5a997bd7f78e4bd60666919f9ec61fbfaea7ffd78d5
 https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/WindowsCleanerSetup-latest.exe
