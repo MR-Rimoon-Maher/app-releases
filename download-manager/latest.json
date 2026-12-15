@@ -1,7 +1,7 @@
 {
-  "version": "1.0.7",
-  "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/d234474aee6e060a02e73c8b5dfcb1800cc82ff3/DownloadManagerSetup-1.0.7.exe",
-  "sha256": "03719f9090404ba645c2914628c732209f780da8a2c1aeea531bfbad685fa2f3",
-  "notesAr": "اسم الفولدر الجامع بقى «Rimoon Programs» بمسافة: C:\\Program Files\\Rimoon Programs\\Download Manager، وأي نسخة قديمة بتتشال لوحدها. و«يشتغل مع بدء ويندوز» تشيك بوكس في الإعدادات Alt+S، الافتراضي مقفول.",
-  "notesEn": "The shared folder is now «Rimoon Programs» with a space: C:\\Program Files\\Rimoon Programs\\Download Manager, and an older copy is removed by itself. Start with Windows is a checkbox in Settings (Alt+S), off by default."
+  "version": "1.0.8",
+  "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/027b966ee83fc5af8d373716fb53d8d102d289d8/DownloadManagerSetup-1.0.8.exe",
+  "sha256": "6187da2c8974bdafa78b7e60775238e5f299a487aaa0c7369ae6116de73d3f11",
+  "notesAr": "نافذة اللغة بقت أول تشغيل بس: بعد كده البرنامج بيفتح على اللغة اللي اخترتها، وCtrl+L لسه بيغيّرها. وأزرار التأكيد بقت من البرنامج نفسه بلغته (نزّل التحديث / مش دلوقتي، احذف / سيبها، أوقف التنزيل / سيب التنزيل) بدل أزرار ويندوز القياسية.",
+  "notesEn": "The language window now appears on the first run only: after that the program opens in the language you chose, and Ctrl+L still switches it. Confirmation buttons now belong to the program itself, in its own language (Download the update / Not now, Delete / Keep it, Stop the download / Let it carry on) instead of the standard Windows buttons."
 }
