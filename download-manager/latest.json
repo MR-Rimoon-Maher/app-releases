@@ -1,8 +1,8 @@
 {
-  "version": "1.0.9",
-  "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/451b76284d9d66461a786fb37caeafcdd38a6b5f/DownloadManagerSetup-1.0.9.exe",
-  "sha256": "5559552af2224cd65114982abf4034a306a329296d449424c5104e8f6d8beeff",
-  "notesAr": "نص التحديث بقى بيطلع بلغة البرنامج: عربي مع العربي، وفرنساوي مع الفرنساوي، وإنجليزي مع الإنجليزي. وكمان نافذة اللغة بقت أول تشغيل بس، وأزرار التأكيد بقت من البرنامج نفسه بلغته.",
-  "notesEn": "The update notes now follow the program's language: Arabic with Arabic, French with French, English with English. The language window also appears on the first run only, and the confirmation buttons belong to the program itself.",
-  "notesFr": "Les notes de mise à jour suivent maintenant la langue du programme : arabe avec l'arabe, français avec le français, anglais avec l'anglais. La fenêtre de langue ne s'affiche plus qu'au premier démarrage, et les boutons de confirmation appartiennent au programme."
+  "version": "1.0.10",
+  "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/2aa73a07972dae4075334872490f69dcccb3b7df/DownloadManagerSetup-1.0.10.exe",
+  "sha256": "5baefbf39b6d842b1735749c9996c5d28ef32ca389459143d506f1f303c7f51b",
+  "notesAr": "نص التحديث وأزرار نوافذ التأكيد بقوا بلغة البرنامج في التلات لغات: عربي مع العربي، وفرنساوي مع الفرنساوي، وإنجليزي مع الإنجليزي.",
+  "notesEn": "The update notes and the confirmation buttons now follow the program's language in all three languages.",
+  "notesFr": "Les notes de mise à jour et les boutons de confirmation suivent maintenant la langue du programme dans les trois langues."
 }
