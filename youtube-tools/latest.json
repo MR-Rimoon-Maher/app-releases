@@ -1,7 +1,7 @@
 {
- "version": "2.2.5",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.5/YouTubeToolsSetup-2.2.5.exe",
- "sha256": "3e4783be747523e3972d8ca4452e1fc7a84d82a3b4baad0855aa1af4a6f076ff",
- "notes_ar": "الجديد في 2.2.5: بند «إعدادات البرنامج» في قائمة أدوات بيفتح نافذة الإعدادات، وفيها خيار «يشتغل مع بدء ويندوز» — تشيك بوكس مقفول في الأول، بيقول حالته بالكلام لما تغيّرها، ومحفوظ في حسابك من غير صلاحيات مدير، وشيل العلامة بيمسح الإعداد خالص. الاختصار Alt+Shift+S. وقبله: 2.2.4 بيحط البرنامج في مجلد Rimoon Programs جوه Program Files، و2.2.2 بيقولك بصراحة لو يوتيوب رفض يسلم كلمات الفيديو.",
- "notes_en": "New in 2.2.5: a Program settings item in the Tools menu opens the settings window, with a Start with Windows checkbox - off to begin with, it says its state out loud when you change it, it is saved in your own Windows account without administrator rights, and clearing the tick removes the setting completely. Shortcut Alt+Shift+S. Before that, 2.2.4 puts the program in Rimoon Programs inside Program Files, and 2.2.2 says plainly when YouTube refuses to hand over a video's words."
+  "version": "2.2.6",
+  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.6/YouTubeToolsSetup-2.2.6.exe",
+  "sha256": "c6fda2951194d49343a5a1896eb85fb21e6de39bfd63aa8929973284e99fec46",
+  "notesAr": "نسخة 2.2.6.",
+  "notesEn": "Version 2.2.6."
 }
