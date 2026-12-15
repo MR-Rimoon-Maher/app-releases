@@ -2,6 +2,6 @@
   "version": "2.2.6",
   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.6/YouTubeToolsSetup-2.2.6.exe",
   "sha256": "c6fda2951194d49343a5a1896eb85fb21e6de39bfd63aa8929973284e99fec46",
-  "notesAr": "نسخة 2.2.6.",
-  "notesEn": "Version 2.2.6."
+  "notesAr": "- أول صف في القايمة بقى يبان كامل، مش مدفون تحت العناوين.\n- لو حفظ ملف الكلمات فشل، البرنامج بقى يقولك بالعربي إيه اللي حصل ويقترح عليك تغيّر مجلد الحفظ من «أدوات ← مجلد الحفظ».\n- أسماء الملفات بتتنقّى من الرموز اللي ممكن تمنع الحفظ.",
+  "notesEn": "- The first row is no longer hidden under the header.\n- If saving a captions file fails, the app now says what happened in Arabic and suggests changing the save folder from Tools > Save folder.\n- File names are cleaned of characters that can block saving."
 }
