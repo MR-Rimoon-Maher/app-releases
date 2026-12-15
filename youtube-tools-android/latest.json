@@ -1,8 +1,8 @@
 {
- "version": "1.1.2",
- "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/8ffe9f9337f64aa4c16e06cbbabc7f79bc40ad96/YouTubeTools-Android-1.1.2.apk",
+ "version": "1.1.3",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-android-1.1.3/YouTubeTools-Android-1.1.3.apk",
  "size": 70621,
- "sha256": "5c90bde332f69fa8d641b7b9df10ebab12db28b387f2d705dfb6b87ca7a79b2a",
- "notes_ar": "الجديد في 1.1.2: أول ما التطبيق يفتح بيقول لك: لو في أي مشكلة كلم المطور على واتساب، ورقمه +201228114668، والسطر ثابت في أعلى الشاشة.",
- "notes_en": "New in 1.1.2: as soon as the app opens it tells you that if anything is wrong you should call the developer on WhatsApp on +201228114668, and the line stays at the top of the screen."
+ "sha256": "5f1bebb2f3da7063f5f761e3b6f41734f041f87ac877de52a5e9a87174255252",
+ "notes_ar": "الجديد في 1.1.3: بند «ابعت ملاحظاتك» في قائمة «المزيد» بيفتح استمارة ملاحظات نسخة الأندرويد. وقبله: 1.1.2 بيقولك بصراحة لو يوتيوب رفض يسلم كلمات الفيديو، 1.1.1 بيقرا ملف التحديث صح فالتحديث من جوه التطبيق بيشتغل، و1.1.0 فيه حفظ كلمات الفيديو في ملف نصي.",
+ "notes_en": "New in 1.1.3: Send your feedback in the More menu opens the Android build's tester form. Before that, 1.1.2 says plainly when YouTube refuses to hand over a video's words, 1.1.1 reads the update file correctly so in-app updates work, and 1.1.0 added saving a video's words in a text file."
 }
