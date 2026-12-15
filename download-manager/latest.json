@@ -1,7 +1,7 @@
 {
  "version": "1.0.11",
- "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/a94f7da/DownloadManagerSetup-1.0.11.exe",
- "sha256": "1ad64aadcdd3a01e600225d8ca7fb25c002d11276b5e692c04e3d314270fba80",
+ "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/5aeaa21/DownloadManagerSetup-1.0.11.exe",
+ "sha256": "959d795061eb6d8d0702ba98dcde94f45e7a85ffe4f2f7099a9240d299c75aee",
  "notesAr": "التسطيب بقى لمستخدمك بس جوه AppData من غير أي طلب صلاحيات مسؤول. وصلّحنا إنه كان بيقولك فيه إصدار جديد وانت أصلاً على آخر إصدار.",
  "notesEn": "Setup now installs for your user only inside AppData, with no administrator prompt. Also fixed the update notice that appeared while you were already on the latest version.",
  "notesFr": "L'installation se fait maintenant pour votre utilisateur seulement dans AppData, sans demande d'administrateur. Correction de l'avis de mise a jour qui apparaissait alors que vous etiez deja a jour."
