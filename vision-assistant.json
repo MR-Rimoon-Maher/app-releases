@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.5.1",
-  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/96c86c826af14bbe01b89da7c6dc27e266f03bb5/VisionAssistant-1.5.1.apk",
-  "sha256": "88c8a9378c14a79c6f2b342d9841d5f3bc1c7ea68f3977586231f9d8a892da3a",
-  "notesAr": "تصليحات: زرار «نسخ النص» لوحده في شاشة الوصف، و«موافق» بيقفل بس من غير ما يلمس الحافظة، والوصف بيتقرأ أول ما الشاشة تفتح. ولو التصوير اتأخر التطبيق مبيعلّقش، والوضع المجاني مبيلمسش خانة المفتاح.",
-  "notesEn": "Fixes: a separate Copy the text button on the description screen, OK only closes without touching the clipboard, and the description is read out as soon as the screen opens. A hanging capture no longer freezes the app, and free mode never touches the key field."
+  "versionCode": 10,
+  "versionName": "1.6.0",
+  "apkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/3b42c9707fc52cbca3e4ee90514af4a1dcbe3570/VisionAssistant-1.6.0.apk",
+  "sha256": "cc310a11a84ca926c14c336dd7deb92a0fba2fdc0124cfff0896f22f0f7b5048",
+  "notesAr": "الجديد في 1.6.0: أول ما التطبيق يفتح بيقول ويعرض: لو في أي مشكلة كلم المطور على واتساب +201228114668. وتحت السطر بقى فيه زرارين: «صفحة عيون التقنية» و«رقم المطور على واتساب».",
+  "notesEn": "New in 1.6.0: as soon as the app opens it says and shows: if anything is wrong, call the developer on WhatsApp +201228114668. Under that line there are now two buttons: the Ayon Al-Taqnia page and the developer WhatsApp number."
 }
