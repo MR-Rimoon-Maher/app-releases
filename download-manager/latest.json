@@ -1,7 +1,8 @@
 {
-  "version": "1.0.8",
-  "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/027b966ee83fc5af8d373716fb53d8d102d289d8/DownloadManagerSetup-1.0.8.exe",
-  "sha256": "6187da2c8974bdafa78b7e60775238e5f299a487aaa0c7369ae6116de73d3f11",
-  "notesAr": "نافذة اللغة بقت أول تشغيل بس: بعد كده البرنامج بيفتح على اللغة اللي اخترتها، وCtrl+L لسه بيغيّرها. وأزرار التأكيد بقت من البرنامج نفسه بلغته (نزّل التحديث / مش دلوقتي، احذف / سيبها، أوقف التنزيل / سيب التنزيل) بدل أزرار ويندوز القياسية.",
-  "notesEn": "The language window now appears on the first run only: after that the program opens in the language you chose, and Ctrl+L still switches it. Confirmation buttons now belong to the program itself, in its own language (Download the update / Not now, Delete / Keep it, Stop the download / Let it carry on) instead of the standard Windows buttons."
+  "version": "1.0.9",
+  "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/451b76284d9d66461a786fb37caeafcdd38a6b5f/DownloadManagerSetup-1.0.9.exe",
+  "sha256": "5559552af2224cd65114982abf4034a306a329296d449424c5104e8f6d8beeff",
+  "notesAr": "نص التحديث بقى بيطلع بلغة البرنامج: عربي مع العربي، وفرنساوي مع الفرنساوي، وإنجليزي مع الإنجليزي. وكمان نافذة اللغة بقت أول تشغيل بس، وأزرار التأكيد بقت من البرنامج نفسه بلغته.",
+  "notesEn": "The update notes now follow the program's language: Arabic with Arabic, French with French, English with English. The language window also appears on the first run only, and the confirmation buttons belong to the program itself.",
+  "notesFr": "Les notes de mise à jour suivent maintenant la langue du programme : arabe avec l'arabe, français avec le français, anglais avec l'anglais. La fenêtre de langue ne s'affiche plus qu'au premier démarrage, et les boutons de confirmation appartiennent au programme."
 }
