@@ -1,0 +1,176 @@
+{
+ "version": 2,
+ "profiles": [
+  {
+   "id": "astra9900",
+   "name": "Astra 9900 Option",
+   "nameAr": "أسترا 9900 أوبشن",
+   "match": {
+    "size": 262496
+   },
+   "layout": {
+    "type": "blocks",
+    "base": 1040,
+    "blockTable": 1048,
+    "blockStride": 92,
+    "blockCount": 14,
+    "tvBlock": 6,
+    "radioBlock": 7,
+    "namesBlock": 10,
+    "tpBlock": 4
+   },
+   "record": {
+    "size": 40,
+    "countAt": 0,
+    "start": 16,
+    "fields": {
+     "sid": {
+      "kind": "u16",
+      "at": 0
+     },
+     "pmt": {
+      "kind": "u16",
+      "at": 4
+     },
+     "pcr": {
+      "kind": "u16",
+      "at": 6
+     },
+     "vid": {
+      "kind": "u16",
+      "at": 8
+     },
+     "aud": {
+      "kind": "u16",
+      "at": 10,
+      "shift": 3
+     },
+     "nameIndex": {
+      "kind": "u16",
+      "at": 12
+     },
+     "tpIndex": {
+      "kind": "u16",
+      "at": 14
+     }
+    }
+   },
+   "names": {
+    "countAt": 0,
+    "offsetsAt": 16,
+    "stringsBase": 8016
+   },
+   "transponder": {
+    "size": 16,
+    "start": 16,
+    "slots": 4000,
+    "fields": {
+     "freq": {
+      "kind": "u16",
+      "at": 0
+     },
+     "sr": {
+      "kind": "u16",
+      "at": 2
+     },
+     "nid": {
+      "kind": "u16",
+      "at": 4
+     },
+     "tsid": {
+      "kind": "u16",
+      "at": 6
+     },
+     "pol": {
+      "kind": "u16",
+      "at": 12,
+      "map": {
+       "1": "H",
+       "0": "V"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "electrostar_q7",
+   "name": "ElectroStar Q7",
+   "nameAr": "إلكتروستار Q7",
+   "match": {
+    "magic": "64623135"
+   },
+   "layout": {
+    "type": "flat",
+    "tvCountAt": 12,
+    "radioCountAt": 16,
+    "recordsAt": 3188,
+    "recordSize": 92
+   },
+   "record": {
+    "fields": {
+     "name": {
+      "kind": "str",
+      "at": 6,
+      "len": 38
+     },
+     "sid": {
+      "kind": "u16",
+      "at": 50
+     },
+     "tsid": {
+      "kind": "u16",
+      "at": 52
+     },
+     "nid": {
+      "kind": "u16",
+      "at": 54
+     },
+     "vid": {
+      "kind": "u16",
+      "at": 60
+     },
+     "aud": {
+      "kind": "u16",
+      "at": 68
+     },
+     "pcr": {
+      "kind": "u16",
+      "at": 84
+     },
+     "pmt": {
+      "kind": "u16",
+      "at": 86
+     }
+    }
+   }
+  }
+ ],
+ "updated": "2026-12-15",
+ "sources": {
+  "kingofsat": {
+   "note": "KingOfSat satellite pages carry the transponder list with NID/TSID and every channel's SID, video, audio, PMT and PCR. LyngSat is behind Cloudflare and cannot be read by a program.",
+   "satellites": [
+    {
+     "id": "nilesat201",
+     "name": "Nilesat 201",
+     "url": "https://en.kingofsat.net/sat-nilesat201"
+    },
+    {
+     "id": "nilesat301",
+     "name": "Nilesat 301",
+     "url": "https://en.kingofsat.net/sat-nilesat301"
+    },
+    {
+     "id": "ab7",
+     "name": "Eutelsat 7 West A",
+     "url": "https://en.kingofsat.net/sat-ab7"
+    },
+    {
+     "id": "e8westb",
+     "name": "Eutelsat 8 West B",
+     "url": "https://en.kingofsat.net/sat-e8westb"
+    }
+   ]
+  }
+ }
+}
