@@ -1,8 +1,8 @@
 {
-  "version": "1.0.10",
-  "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/2aa73a07972dae4075334872490f69dcccb3b7df/DownloadManagerSetup-1.0.10.exe",
-  "sha256": "5baefbf39b6d842b1735749c9996c5d28ef32ca389459143d506f1f303c7f51b",
-  "notesAr": "نص التحديث وأزرار نوافذ التأكيد بقوا بلغة البرنامج في التلات لغات: عربي مع العربي، وفرنساوي مع الفرنساوي، وإنجليزي مع الإنجليزي.",
-  "notesEn": "The update notes and the confirmation buttons now follow the program's language in all three languages.",
-  "notesFr": "Les notes de mise à jour et les boutons de confirmation suivent maintenant la langue du programme dans les trois langues."
+ "version": "1.0.11",
+ "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/a94f7da/DownloadManagerSetup-1.0.11.exe",
+ "sha256": "1ad64aadcdd3a01e600225d8ca7fb25c002d11276b5e692c04e3d314270fba80",
+ "notesAr": "التسطيب بقى لمستخدمك بس جوه AppData من غير أي طلب صلاحيات مسؤول. وصلّحنا إنه كان بيقولك فيه إصدار جديد وانت أصلاً على آخر إصدار.",
+ "notesEn": "Setup now installs for your user only inside AppData, with no administrator prompt. Also fixed the update notice that appeared while you were already on the latest version.",
+ "notesFr": "L'installation se fait maintenant pour votre utilisateur seulement dans AppData, sans demande d'administrateur. Correction de l'avis de mise a jour qui apparaissait alors que vous etiez deja a jour."
 }
