@@ -1,3 +1,3 @@
-1.0.6
-f6be2ab234d34aa00762690da7c4baa273cbb5888813fdad31b943d98ae68e3b
-https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-pk-1.0.6/OrthodoxQuizPKSetup-1.0.6.exe
+1.0.7
+8a70e69196203153aec4a690bcea326eed38ff940ba4e7fa963cf5953329cd22
+https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-pk-1.0.7/OrthodoxQuizPKSetup-1.0.7.exe
