@@ -1,8 +1,8 @@
 {
- "version": "1.0.11",
- "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/5aeaa21/DownloadManagerSetup-1.0.11.exe",
- "sha256": "959d795061eb6d8d0702ba98dcde94f45e7a85ffe4f2f7099a9240d299c75aee",
- "notesAr": "التسطيب بقى لمستخدمك بس جوه AppData من غير أي طلب صلاحيات مسؤول. وصلّحنا إنه كان بيقولك فيه إصدار جديد وانت أصلاً على آخر إصدار.",
- "notesEn": "Setup now installs for your user only inside AppData, with no administrator prompt. Also fixed the update notice that appeared while you were already on the latest version.",
- "notesFr": "L'installation se fait maintenant pour votre utilisateur seulement dans AppData, sans demande d'administrateur. Correction de l'avis de mise a jour qui apparaissait alors que vous etiez deja a jour."
+ "version": "1.0.12",
+ "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/a43c596/DownloadManagerSetup-1.0.12.exe",
+ "sha256": "4e03f1988cd54d885c40a70525e1eb614f498f01847ba7487f462d3e66d50fac",
+ "notesAr": "الوضع الغامق بقى مفتاحه Alt+T في كل البرامج، ورأس الجدول بقى غامق زي باقي النافذة، واللغة بتتغير بـAlt+L من قائمة أدوات، وكل الإعدادات في مكان واحد.",
+ "notesEn": "Dark mode is now Alt+T in every program, the list header takes the dark palette with the rest of the window, the language is Alt+L under Tools, and all the settings live in one place.",
+ "notesFr": "Le mode sombre passe a Alt+T dans tous les programmes, l'en-tete de la liste prend le theme sombre, la langue reste Alt+L dans Outils, et tous les reglages sont au meme endroit."
 }
