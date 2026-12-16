@@ -1,0 +1,5 @@
+version=1.12.0
+url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.12.0.exe
+sha256=23a48bd194851952a4dadc1804eea4f35bf4c967b78ebde343f2c393476d03eb
+notes_ar=إضافة التشكيل بـAlt+K، وبيشتغل على المحدد أو الملف كله بعد موافقتك، وAlt+C يوقف والنص ما بيتغيّرش، وCtrl+Z يرجّع التشكيل كله في خطوة واحدة. أول استخدام بينزّل ملف التشكيل (٢٢ ميجا) مرة واحدة وبعد كده بيشتغل من غير إنترنت.
+notes_en=Add the Arabic diacritics with Alt+K, on the selection or the whole file after you agree; Alt+C stops and leaves the text untouched, and Ctrl+Z puts the whole thing back in one step. First use downloads the 22 MB model once, then it works with no internet.
