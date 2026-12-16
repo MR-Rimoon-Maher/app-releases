@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.3.1",
-  "ppkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/aeaf6befd0214059862c68c26ad07d6d7aa76a25/VisionAssistant-JieShuo-1.3.1.ppk",
-  "sha256": "27134f3239bd446ffd73d0dbbc15a27adf41a27f1f8d5811d88aeb701be00f5e",
-  "notesAr": "بقى فيه طريقة تغيّر بيها الخدمة بعد أول تشغيل: اضغط مطوّل على الزر العائم، أو لو بتستخدم إيماءة جي شو شغّلها تاني بسرعة بعد أي رسالة مشغولة. والإضافة بقت تفتكر الخدمة اللي اخترتها.",
-  "notesEn": "You can now change the service after the first run: long press the floating button, or if you use the JieShuo gesture, run the add-on again quickly after any busy message. The add-on also remembers the service you picked."
+  "versionCode": 8,
+  "versionName": "1.3.2",
+  "ppkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/3d19113c2f5a5630380cc2b23203a15473717d8e/VisionAssistant-JieShuo-1.3.2.ppk",
+  "sha256": "d01b7857e3ea714571e828250f6d48449851bf669f6c0bd5d000a6724b8b4dae",
+  "notesAr": "1.3.2 فيها الاتنين مع بعض: سطر المطور وزرار واتساب وصفحة عيون التقنية أول ما تشغّل النسخة، ومعاهم طريقة تغيير الخدمة (ضغط مطوّل على الزر العائم أو تشغيل سريع تاني)، والإضافة بتفتكر الخدمة اللي اخترتها.",
+  "notesEn": "1.3.2 has both together: the developer line with the WhatsApp and Ayn al-Taqniya buttons on the first run of the version, plus the way to change the service (long press the floating button, or a quick second run), and the add-on remembers the service you picked."
 }
