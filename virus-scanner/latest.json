@@ -1,6 +1,6 @@
 {
- "version": "1.0.1",
- "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/2f47de7/ActiveAntivirusSetup-1.0.1.exe",
- "sha256": "79b63ae4fbbe6d8c403799503b986208ecac2942f2408845b96cc2afe238e3b1",
- "notes": "التسطيب بقى لمستخدمك بس من غير صلاحيات مسؤول. Setup installs for your user only, with no administrator rights."
+ "version": "1.0.2",
+ "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/465f6fb/ActiveAntivirusSetup-1.0.2.exe",
+ "sha256": "755c8a6075e5b9cddc3e7e8d99fdd793be74efa518349473f9a442425cf3eb52",
+ "notes": "Alt+L بيغيّر اللغة من جوه البرنامج، وكل عنصر في القوائم بقى له مفتاح وصول، وأزرار الفحص مبقى نصها العربي متقطع. Alt+L switches the language from inside, every menu item has its own access key, and the scan buttons no longer cut the Arabic label."
 }
