@@ -2,5 +2,5 @@
  "version": "1.0.2",
  "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/465f6fb/ActiveAntivirusSetup-1.0.2.exe",
  "sha256": "755c8a6075e5b9cddc3e7e8d99fdd793be74efa518349473f9a442425cf3eb52",
- "notes": "Alt+L بيغيّر اللغة من جوه البرنامج، وكل عنصر في القوائم بقى له مفتاح وصول، وأزرار الفحص مبقى نصها العربي متقطع. Alt+L switches the language from inside, every menu item has its own access key, and the scan buttons no longer cut the Arabic label."
+ "notes": "تغيير اللغة من داخل البرنامج بمفتاح Alt+L، ولكل عنصر في القوائم مفتاح وصول خاص به، ولم يبقَ نص أزرار الفحص مقطوعًا في العربية. Alt+L switches the language from inside the program, every menu item has its own access key, and the scan buttons no longer cut the Arabic label."
 }
