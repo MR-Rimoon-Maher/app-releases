@@ -1,8 +1,8 @@
 {
- "version": "1.0.12",
- "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/a43c596/DownloadManagerSetup-1.0.12.exe",
- "sha256": "4e03f1988cd54d885c40a70525e1eb614f498f01847ba7487f462d3e66d50fac",
- "notesAr": "الوضع الغامق بقى مفتاحه Alt+T في كل البرامج، ورأس الجدول بقى غامق زي باقي النافذة، واللغة بتتغير بـAlt+L من قائمة أدوات، وكل الإعدادات في مكان واحد.",
- "notesEn": "Dark mode is now Alt+T in every program, the list header takes the dark palette with the rest of the window, the language is Alt+L under Tools, and all the settings live in one place.",
- "notesFr": "Le mode sombre passe a Alt+T dans tous les programmes, l'en-tete de la liste prend le theme sombre, la langue reste Alt+L dans Outils, et tous les reglages sont au meme endroit."
+ "version": "1.0.15",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.15/DownloadManagerSetup.exe",
+ "sha256": "87363b7d1af3233f731a8ada701881cf27eac91e2bddaf3b71e3b5129b79b1ef",
+ "notesAr": "نافذة السؤال (نعم/لا) بقت بتاخد الوضع الغامق زي باقي النوافذ، والزرار الأساسي في الوضع الغامق بقى باين بدل ما كان أبيض على أبيض، ورقم واتساب المطور بقى مظبوط في النص العربي.",
+ "notesEn": "The yes/no question window now follows dark mode like every other window, the primary button is readable in dark mode instead of white on white, and the developer's WhatsApp number reads correctly in Arabic text.",
+ "notesFr": "La fenetre de question (oui/non) suit maintenant le mode sombre comme toutes les autres fenetres, le bouton principal est lisible en mode sombre, et le numero WhatsApp du developpeur s'affiche correctement en arabe."
 }
