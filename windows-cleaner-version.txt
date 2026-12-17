@@ -1,3 +1,3 @@
-0.9.24
-236dd0fd425578ed9d7deac3ec0918d2714fb625d000e4c6176cd8ec11e79f83
-https://github.com/MR-Rimoon-Maher/app-releases/releases/download/windows-cleaner-0.9.24/WindowsCleanerSetup-0.9.24.exe
+0.9.25
+21cdb6ba04069e8562df7f2fd24080813bfe8241e2dfadf805c85d996f0df79e
+https://github.com/MR-Rimoon-Maher/app-releases/releases/download/windows-cleaner-0.9.25/WindowsCleanerSetup-0.9.25.exe
