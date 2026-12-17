@@ -1,3 +1,3 @@
-1.4.6
-fdb2800a0e756e87f0309cfb1c31188fc73156f99ad86da3f3caeff6726cd599
-https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/357351b/USBDoctorSetup-1.4.6.exe
+1.4.7
+91b0b8618f58e416b5d706bf5553738fd766ab0149e5f1716baa7cf80a1e9eab
+https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/0ec9eabe9d4106dc3e1ef61d7bc4990d1df9800d/USBDoctorSetup-1.4.7.exe
