@@ -1,5 +1,9 @@
-version=1.10.1
-url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.10.1/TextEditor-Setup-1.10.1.exe
-sha256=507ecbba7bd33103432d07c7e8fd911bd9593879ed24640dbea465d837b45c35
-notes_ar=التثبيت بقى لمستخدم واحد من غير صلاحيات مسؤول، والتثبيت بيقفل نفسه ويفتح البرنامج، وملف اقرأني بالإنجليزي جوه التثبيت، وقراءة الصور بقت تفرّق بين الصفحة العربية والإنجليزية.
-notes_en=The setup is per-user with no administrator prompt, it closes itself and opens the program, an English read-me ships inside, and image reading now picks the Arabic or English model to match the page.
+retired=true
+# Retired. Nothing reads this file any more.
+#
+# Text Editor reads its version from TextEditor-version.txt in the repository root:
+#   https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-version.txt
+#
+# The last real value written here was version=1.10.1, whose setup was published as a
+# GitHub Release asset - an address the program no longer accepts - so a number here
+# could only ever be wrong. Do not put a version back in this file.
