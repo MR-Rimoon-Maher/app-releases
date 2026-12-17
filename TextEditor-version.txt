@@ -1,5 +1,5 @@
-version=1.13.0
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.13.0.exe
-sha256=cd9af49074073b5a858f86f91702d9a23ffb1fc9d08da4c7c0bd899014a152c7
-notes_ar=الإملاء بقى بيعرف أسماء الشركات والمنتجات المعروفة اللي في القايمة ويكتبها بالإنجليزي بعد التحويل: يوتيوب YouTube، فيسبوك Facebook، واتساب WhatsApp، إنستجرام Instagram، وأكتر من مية اسم تاني. الأسماء اللي مش في القايمة تتضاف من جدول الاستبدالات (Alt+R)، والجدول بيغلب القايمة. الكلام اللي جوه علامات الاقتباس وجوه الروابط ما بيتلمسش.
-notes_en=Dictation now writes the well-known company and product names in its list in Latin letters after transcription: يوتيوب as YouTube, فيسبوك as Facebook, واتساب as WhatsApp, and more than a hundred others. A name that is not in the list is added from the replacement table (Alt+R), which also wins over the list. Text inside quotation marks and inside links is left alone.
+version=1.12.1
+url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.12.1.exe
+sha256=96f7a2c07154d72a8bb07a3ac16a6b7191079ff5c770ed6fc5912be61ccfecfa
+notes_ar=الإعدادات بقت بتتظبط على حجم الخط الكبير جدًا: كل سطر بيبان كامل ومفيش حاجة بتتقص تحت الزراير، وصناديق الاختيار بقت جنب الكلام بتاعها، ولو الخط الافتراضي مش موجود على الجهاز البرنامج بيختار خط موجود بدل ما الحروف تطلع غلط.
+notes_en=The Settings dialog now fits the very large text size, with every row shown in full; each check box sits next to its own text; and if the default system font is missing, the program picks one that is there instead of drawing the letters wrong.
