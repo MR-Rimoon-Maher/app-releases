@@ -1,6 +1,6 @@
 {
  "version": "1.0.15",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.15/DownloadManagerSetup.exe",
+ "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases//DownloadManagerSetup.exe",
  "sha256": "87363b7d1af3233f731a8ada701881cf27eac91e2bddaf3b71e3b5129b79b1ef",
  "notesAr": "نافذة السؤال (نعم/لا) بقت بتاخد الوضع الغامق زي باقي النوافذ، والزرار الأساسي في الوضع الغامق بقى باين بدل ما كان أبيض على أبيض، ورقم واتساب المطور بقى مظبوط في النص العربي.",
  "notesEn": "The yes/no question window now follows dark mode like every other window, the primary button is readable in dark mode instead of white on white, and the developer's WhatsApp number reads correctly in Arabic text.",
