@@ -1,5 +1,5 @@
 version=1.13.1
 url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.13.1.exe
-sha256=7b994a4aa4fa8956cb43da0466c22817b1fe61a1ea3c65bb4549519716a92a03
+sha256=fd647532ef14d481ec2c1acb8f76a4f157bb1c2f190b5d925d46be99f9b34647
 notes_ar=الوضع الغامق بقى على Alt+T ومكتوب على اللافتة، وفي الواجهة الإنجليزية Alt+D لأن Alt+T هناك بيفتح قائمة أدوات. ولافتة «قراءة الصور وملفات PDF» اتكتبت بعربي سليم، وصفحة الإعدادات بقت لون واحد من غير مستطيلات رمادية حوالين اللافتات.
 notes_en=Dark mode is now on Alt+T with the key written on its label; the English interface uses Alt+D because Alt+T opens the Tools menu there. The pictures label is worded in proper Arabic, and the Settings page is one colour with no grey boxes around the labels.
