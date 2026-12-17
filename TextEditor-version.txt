@@ -1,5 +1,5 @@
-version=1.14.0
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.14.0.exe
-sha256=078f7643f1effe8bce7d86f134d6705fc6c09e4a46c7d8139d4c5b34b861e907
-notes_ar=البرنامج بقى يقرا النص بصوت من الجهاز (Alt+P): يقرا المعلّم عليه أو النص كله، وAlt+P يوقف مؤقتًا ويرجع يكمّل من نفس المكان، وAlt+B يوقف خالص. بيستخدم أصوات SAPI5 وSAPI4، والاتنين في قايمة واحدة في الإعدادات في سطر «صوت القراءة». ولو مفيش صوت عربي متسطّب والنص عربي بيقولك كده بدل ما يقرا بصوت إنجليزي. والحفظ باسم بقى فيه تلات اختيارات في كل مرة: txt وWord وEPUB، من أي ملف. ورسايل التحديث بقت تقول السبب: لو الملف اللي نزل مش مطابق للبصمة، أو لو التثبيت مش بدأ.
-notes_en=The program now reads the text out loud with a voice from the machine (Alt+P): the marked text or the whole box, and Alt+P pauses and carries on from the same place while Alt+B stops. It uses SAPI5 and SAPI4 voices, both in one list in Settings on the "Reading voice" row. If no Arabic voice is installed and the text is Arabic it says so instead of reading it with an English voice. Save As now offers three choices every time, txt, Word and EPUB, from any file. And the update messages say what went wrong: a file that does not match its fingerprint, or an installer that did not start.
+version=1.14.1
+url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.14.1.exe
+sha256=9ce72ad195e4ee5c4c2806e81c1e541cbfc1141171c87d7218d007775a30aa79
+notes_ar=إعدادات القراءة بقت كاملة في مكان واحد في الإعدادات: الصوت، والسرعة (بطيء جدًا، بطيء، عادي، سريع، سريع جدًا)، ومستوى الصوت (منخفض، متوسط، عالي). كل سطر بيقول حالته بالكلام، والتغيير بيتطبق على القراءة اللي بعدها على طول من غير ما تقفل البرنامج، والقيم بتتحفظ وترجع زي ما هي.
+notes_en=The reading settings are complete in one place in Settings: the voice, the speed (very slow, slow, normal, fast, very fast) and the volume (low, medium, high). Each one says its state in words, a change applies to the next reading at once without closing the program, and the values are kept for next time.
