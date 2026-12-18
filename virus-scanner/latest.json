@@ -1,6 +1,6 @@
 {
- "version": "1.0.2",
- "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/221025b/ActiveAntivirusSetup-1.0.2.exe",
- "sha256": "f2c989b102065afaa06d728b0dbf30d2fc51be28b2fdee83b65ab131de18bc0c",
- "notes": "تغيير اللغة من داخل البرنامج بمفتاح Alt+L، ولكل عنصر في القوائم مفتاح وصول خاص به، ولم يبقَ نص أزرار الفحص مقطوعًا في العربية. والترقية تُثبِّت في المجلد الذي توجد فيه النسخة القديمة، فلا تبقى إلا نسخة واحدة. Alt+L switches the language from inside the program, every menu item has its own access key, the scan buttons no longer cut the Arabic label, and an upgrade installs into the folder the old copy already uses, leaving one copy."
+ "version": "1.0.3",
+ "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/67231ae/ActiveAntivirusSetup-1.0.3.exe",
+ "sha256": "35d2f2550f86a36201d8843fd947bf8fcc4c341f86b55bf99cab0115e7ee53fd",
+ "notes": "البرنامج والسيتاب بقى ليهم أيقونة البرنامج نفسها: مربع كحلي غامق وفيه درع أبيض، بكل المقاسات من 16 لـ256، بدل أيقونة ويندوز الافتراضية. The program and its setup now carry the program's own icon: a dark navy rounded square with a white shield, in every size from 16 to 256, instead of the default Windows icon."
 }
