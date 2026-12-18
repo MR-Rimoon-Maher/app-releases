@@ -47,7 +47,7 @@
      <direct url>
      ```
      تنبيه: `contacts-cleaner/version.txt` ترتيبه مختلف: نسخة، **رابط**، بصمة.
-   - **3 سطور + الحجم + ملاحظات** (`windows-cleaner-version.txt`): السطور الثلاثة الأولى زي فوق بالظبط، وبعدهم سطر الحجم بالبايت، وبعدهم سطر ملاحظات عربي واحد. مثبت إن قارئ منظف ويندوز بياخد `lines[0..2]` وبيتجاهل الباقي، وبيختار أول سطر شكله رقم بنقط.
+   - **`windows-cleaner-version.txt` = 3 سطور بالظبط** زي فوق (نسخة / بصمة / رابط مباشر). قارئ منظف ويندوز بياخد `lines[0..2]` وبس، فمفيش سطر حجم ولا سطر ملاحظات: متضيفش سطور زيادة. (اتصحّح 2026-12-18: الوصف القديم كان بيقول 3 سطور + الحجم + ملاحظات، والملف الحي 3 سطور.)
    - **key=value** (`TextEditor-version.txt`): `version=`, `url=`, `sha256=`, واختياري `notes_ar=` و`notes_en=`.
    - **JSON** (`*/latest.json`, `driver-doctor-version.json`, `media-player.json` …): `{"version": "...", "url": "...", "sha256": "...", "notesAr"/"notesEn"/"notes": "..."}` — انسخ نفس مفاتيح الملف الموجود.
    - **أندرويد**: إما 3 سطور (نسخة/بصمة/رابط apk) زي `knowledgequest-android-version.txt`، أو `{"versionCode","versionName","apkUrl","sha256","notesAr","notesEn"}` زي `istimarat.json` / `vision-assistant.json`، أو `{"version","url","size","sha256","notes_ar","notes_en"}` زي `youtube-tools-android/latest.json`.
