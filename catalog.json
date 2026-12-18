@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T01:02:47+02:00",
+  "updated": "2026-12-19T01:03:18+02:00",
   "base": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/",
   "apps": [
     {
@@ -163,6 +163,16 @@
         "أدوات يوتيوب"
       ],
       "manifest": "youtube-tools/latest.json",
+      "format": "json",
+      "self": false
+    },
+    {
+      "id": "al-rawi",
+      "matchNames": [
+        "الراوي",
+        "Al-Rawi"
+      ],
+      "manifest": "al-rawi/latest.json",
       "format": "json",
       "self": false
     }
