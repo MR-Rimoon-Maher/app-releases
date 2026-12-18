@@ -1,5 +1,3 @@
-0.9.28
-498a50d23f93789bf490951def48134c57c1f694118f265509b3a2740152688b
-https://github.com/MR-Rimoon-Maher/app-releases/releases/download/windows-cleaner-0.9.28/WindowsCleanerSetup-0.9.28.exe
-281016
-شاشة «الجديد في النسخة» بقت نص عادي بيتقري بقارئ الشاشة، والمثبت عربي بالكامل، وصفحات الإزالة عربية.
+0.9.29
+6bdec5cf2220753867150c4999d8c88fd37a123eef487be4b55e9ba300cd394e
+https://github.com/MR-Rimoon-Maher/app-releases/releases/download/windows-cleaner-0.9.29/WindowsCleanerSetup-0.9.29.exe

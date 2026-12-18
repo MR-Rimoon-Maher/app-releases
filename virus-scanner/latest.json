@@ -1,6 +1,6 @@
 {
- "version": "1.0.3",
- "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/67231ae/ActiveAntivirusSetup-1.0.3.exe",
- "sha256": "35d2f2550f86a36201d8843fd947bf8fcc4c341f86b55bf99cab0115e7ee53fd",
- "notes": "البرنامج والسيتاب بقى ليهم أيقونة البرنامج نفسها: مربع كحلي غامق وفيه درع أبيض، بكل المقاسات من 16 لـ256، بدل أيقونة ويندوز الافتراضية. The program and its setup now carry the program's own icon: a dark navy rounded square with a white shield, in every size from 16 to 256, instead of the default Windows icon."
+ "version": "1.0.4",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/virus-scanner-1.0.4/ActiveAntivirusSetup-1.0.4.exe",
+ "sha256": "7d67ae7974b47c39f8fc17fe8597d3b925069b4a521dc57b72596b385c23d098",
+ "notes": "فحص قرص معيّن، وحجر أوتوماتيك للملفات المشبوهة، وإشعار من النظام لما يلاقي حاجة، والمثبت بقى عربي بالكامل. Scan a single drive, automatic quarantine for suspicious files, a system notification when something is found, and a fully Arabic installer."
 }
