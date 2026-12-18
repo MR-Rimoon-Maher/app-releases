@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "updated": "2026-12-19T01:02:47+02:00",
+  "base": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/",
+  "apps": [
+    {
+      "id": "windows-cleaner",
+      "matchNames": [
+        "Windows Cleaner",
+        "منظف ويندوز",
+        "تنظيف الويندوز"
+      ],
+      "manifest": "windows-cleaner-version.txt",
+      "format": "lines",
+      "self": true
+    },
+    {
+      "id": "iphone-companion",
+      "matchNames": [
+        "iPhone Companion",
+        "برنامج الآيفون على الويندوز"
+      ],
+      "manifest": "iphone-companion/latest.json",
+      "format": "json",
+      "self": false
+    },
+    {
+      "id": "usb-doctor",
+      "matchNames": [
+        "USB Doctor",
+        "دكتور الفلاشة"
+      ],
+      "manifest": "usb-doctor-version.txt",
+      "format": "lines",
+      "self": false
+    },
+    {
+      "id": "orthodox-quiz-pk",
+      "matchNames": [
+        "Orthodox Quiz Pakistan",
+        "المسابقة الأرثوذكسية بالأوردو والإنجليزي"
+      ],
+      "manifest": "orthodox-quiz-pk-version.txt",
+      "format": "lines",
+      "self": false
+    },
+    {
+      "id": "orthodox-quiz",
+      "matchNames": [
+        "Orthodox Quiz",
+        "المسابقة الأرثوذكسية"
+      ],
+      "manifest": "orthodox-quiz-version.txt",
+      "format": "lines",
+      "self": false
+    },
+    {
+      "id": "knowledge-quest",
+      "matchNames": [
+        "Knowledge Quest",
+        "كنوز المعرفة"
+      ],
+      "manifest": "knowledgequest-version.txt",
+      "format": "lines",
+      "self": false
+    },
+    {
+      "id": "contacts-cleaner",
+      "matchNames": [
+        "Contacts Cleaner",
+        "منظف جهات الاتصال"
+      ],
+      "manifest": "contacts-cleaner/version.txt",
+      "format": "lines",
+      "self": false
+    },
+    {
+      "id": "channel-updater",
+      "matchNames": [
+        "Channel Updater",
+        "برنامج قنوات الريسيفر"
+      ],
+      "manifest": "channel-updater/version.txt",
+      "format": "lines",
+      "self": false
+    },
+    {
+      "id": "iso-customizer",
+      "matchNames": [
+        "ISO Customizer",
+        "معدل الأيزو"
+      ],
+      "manifest": "ISOCustomizer-version.txt",
+      "format": "lines",
+      "self": false
+    },
+    {
+      "id": "text-editor",
+      "matchNames": [
+        "Text Editor",
+        "محرر النصوص"
+      ],
+      "manifest": "TextEditor-version.txt",
+      "format": "lines",
+      "self": false
+    },
+    {
+      "id": "download-manager",
+      "matchNames": [
+        "Download Manager",
+        "مدير التحميل"
+      ],
+      "manifest": "download-manager/latest.json",
+      "format": "json",
+      "self": false
+    },
+    {
+      "id": "driver-manager",
+      "matchNames": [
+        "Driver Manager",
+        "Driver Doctor",
+        "مدير التعريفات"
+      ],
+      "manifest": "driver-doctor-version.json",
+      "format": "json",
+      "self": false
+    },
+    {
+      "id": "pc-speed-up",
+      "matchNames": [
+        "PC Speed Up",
+        "تسريع الجهاز"
+      ],
+      "manifest": "pc-speed-up-version.txt",
+      "format": "lines",
+      "self": false
+    },
+    {
+      "id": "media-player",
+      "matchNames": [
+        "Media Player",
+        "الملتيميديا بلاير",
+        "مشغل الوسائط"
+      ],
+      "manifest": "media-player.json",
+      "format": "json",
+      "self": false
+    },
+    {
+      "id": "virus-scanner",
+      "matchNames": [
+        "Active Antivirus",
+        "مضاد الفيروسات النشط"
+      ],
+      "manifest": "virus-scanner/latest.json",
+      "format": "json",
+      "self": false
+    },
+    {
+      "id": "youtube-tools",
+      "matchNames": [
+        "YouTube Tools",
+        "أدوات يوتيوب"
+      ],
+      "manifest": "youtube-tools/latest.json",
+      "format": "json",
+      "self": false
+    }
+  ]
+}
