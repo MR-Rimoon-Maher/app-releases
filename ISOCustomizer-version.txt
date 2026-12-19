@@ -1,7 +1,7 @@
-1.2.7
-6fde1e09715bb89b7ac4e31d87f22e68c7b85695ec7241a957b9afda8b7b900a
-https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/aeaf35cf78f03f73c0e31cb27cf44741108738a8/ISOCustomizerSetup-1.2.7.exe
-sha256=6fde1e09715bb89b7ac4e31d87f22e68c7b85695ec7241a957b9afda8b7b900a
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/aeaf35cf78f03f73c0e31cb27cf44741108738a8/ISOCustomizerSetup-1.2.7.exe
-portable_sha256=706fa6ee8f1ba8c946d5f489b4d4611eea402e834d0967c1f9ce59003a1108e9
-portable_url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/aeaf35cf78f03f73c0e31cb27cf44741108738a8/ISOCustomizer-Portable-1.2.7.zip
+1.2.8
+2b90222d2594e0b200f2989d3d4e25a6da29c5f616d6acb0743d2e1d1abee0af
+https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/1cd5b4d2cbbea0d7030f8d98fa8584144ec12817/ISOCustomizerSetup-1.2.8.exe
+sha256=2b90222d2594e0b200f2989d3d4e25a6da29c5f616d6acb0743d2e1d1abee0af
+url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/1cd5b4d2cbbea0d7030f8d98fa8584144ec12817/ISOCustomizerSetup-1.2.8.exe
+portable_sha256=949d10dd9ac7a7bf3e19a3424e2fb063a30174f95fe7685aa248cf6423b0bbf4
+portable_url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/1cd5b4d2cbbea0d7030f8d98fa8584144ec12817/ISOCustomizer-Portable-1.2.8.zip
