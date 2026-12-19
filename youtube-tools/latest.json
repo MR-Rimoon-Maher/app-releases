@@ -1,7 +1,7 @@
 {
-  "version": "2.2.7",
-  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.7/YouTubeToolsSetup-2.2.7.exe",
-  "sha256": "7a04d934e1f4a16ea461eaafcf98dd6d8c31e0596a5850c1cf92a2c12805538a",
-  "notesAr": "- التسطيب بقى لمستخدم واحد من غير أي صلاحيات مسؤول: البرنامج بيتثبت في مجلدك %LOCALAPPDATA%\\Rimoon Programs\\YouTube Tools، ومفتاح الإزالة والاختصارات بقوا تحت حسابك.\n- التسطيب بيقفل نفسه ويفتح البرنامج على طول، وبيشيل النسخة القديمة اللي كانت في Program Files.",
-  "notesEn": "- The setup is per-user now with no administrator rights: it installs in your own folder %LOCALAPPDATA%\\Rimoon Programs\\YouTube Tools, and the uninstall entry and shortcuts belong to your account.\n- The setup closes itself and opens the program, and it removes the old copy that lived in Program Files."
+  "version": "2.2.9",
+  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.9/YouTubeToolsSetup-2.2.9.exe",
+  "sha256": "5484e28840a95a23fb912bd8716461497a45486e69d7fba1d5a04784b8ff970c",
+  "notesAr": "- البرنامج بيفتح على طول من غير أي سؤال لغة: عربي في أول مرة، وبعد كده باللغة اللي اخترتها. واللغة بتتغيّر من قايمة أدوات بمفتاح Alt+L.\n- النصوص اللي كانت مش بتوصل لقارئ الشاشة بقت توصل: سطر التحذير لو ملف yt-dlp.exe ناقص، وسطر شرح شاشة الإعدادات، وسطر شرح شاشة المجلد، وسطر شاشة الملاحظات، وسطر اختيار اللغة. كلهم بقوا عناصر بتاخد فوكس وتتنقل بالتاب.",
+  "notesEn": "- The program opens straight away with no language question: Arabic on the first run, then the language you chose. The language is changed from the Tools menu with Alt+L.\n- Text that a screen reader could not reach is reachable now: the warning line when yt-dlp.exe is missing, the explanation in the settings window, the explanation in the folder window, the feedback window text, and the language prompt. They all take focus and sit in the Tab order."
 }
