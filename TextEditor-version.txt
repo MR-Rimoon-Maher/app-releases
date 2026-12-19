@@ -1,5 +1,5 @@
-version=1.14.1
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.14.1.exe
-sha256=9ce72ad195e4ee5c4c2806e81c1e541cbfc1141171c87d7218d007775a30aa79
-notes_ar=إعدادات القراءة بقت كاملة في مكان واحد في الإعدادات: الصوت، والسرعة (بطيء جدًا، بطيء، عادي، سريع، سريع جدًا)، ومستوى الصوت (منخفض، متوسط، عالي). كل سطر بيقول حالته بالكلام، والتغيير بيتطبق على القراءة اللي بعدها على طول من غير ما تقفل البرنامج، والقيم بتتحفظ وترجع زي ما هي.
-notes_en=The reading settings are complete in one place in Settings: the voice, the speed (very slow, slow, normal, fast, very fast) and the volume (low, medium, high). Each one says its state in words, a change applies to the next reading at once without closing the program, and the values are kept for next time.
+version=1.14.2
+url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.14.2.exe
+sha256=a0a98d5da667f1843680ee729e232f0f6a265c38fccd5305998b6924e6f42b47
+notes_ar=المثبت بقى عربي بالكامل، وبيسطّب في حسابك من غير ما يطلب صلاحيات مسؤول.
+notes_en=The installer is now fully in Arabic, and it installs into your account without asking for administrator rights.
