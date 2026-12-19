@@ -2,5 +2,5 @@
  "version": "1.0.4",
  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/virus-scanner-1.0.4/ActiveAntivirusSetup-1.0.4.exe",
  "sha256": "7d67ae7974b47c39f8fc17fe8597d3b925069b4a521dc57b72596b385c23d098",
- "notes": "فحص قرص معيّن، وحجر أوتوماتيك للملفات المشبوهة، وإشعار من النظام لما يلاقي حاجة، والمثبت بقى عربي بالكامل. Scan a single drive, automatic quarantine for suspicious files, a system notification when something is found, and a fully Arabic installer."
+ "notes": "فحص قرص معين، والحجر الأوتوماتيك (اختياري)، وبالون إشعار عند كشف ملف خطير."
 }
