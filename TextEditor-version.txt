@@ -1,5 +1,5 @@
-version=1.14.5
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.14.5.exe
-sha256=05e87872452d04fd54c6fc25538ec83e699c3bfe9d9222b2510eb290f3f5094d
-notes_ar=قايمة «القراءة» جوه «أدوات» فيها الصوت والسرعة ومستوى الصوت، والإملاء بيكتب أسماء الشركات والأجهزة بالحروف اللاتينية صح، واختصارات كانت شغالة ومش مكتوبة بقت في المساعدة، والتحديث بقى بيطلب صلاحيات المسؤول ويستناها وبيفتح النسخة الجديدة لوحده.
-notes_en=Reading submenu in Tools with voice, speed and volume; dictation now spells brand names in Latin letters; hidden shortcuts are declared in Help; and the update asks for administrator rights, waits for them, and reopens the new version by itself.
+version=1.14.6
+url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.14.6.exe
+sha256=ffa3682c3464e384dc72c37e4b1b1af932611d81dc44084c5dd6622e89da76b9
+notes_ar=عنوان شاشة «الجديد في النسخة» بقى من غير رقم النسخة والرقم في أول سطر جوه الشاشة، والمحدّث بيطلب صلاحيات المسؤول ويستناها ويفتح النسخة الجديدة لوحده، ولو الطلب اترفض النسخة اللي عندك بتفضل شغالة والبرنامج بيقولك.
+notes_en=The what's-new window title no longer carries the version number; the number is the first line inside. The updater asks Windows for administrator rights, waits for them, and reopens the new version by itself.
