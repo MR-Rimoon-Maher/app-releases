@@ -1,7 +1,7 @@
 {
   "versionCode": 9,
   "versionName": "1.3.3",
-  "ppkUrl": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/b876f68658456254a6bc42931c11c3cc5c63170a/VisionAssistant-JieShuo-1.3.3.ppk",
+  "ppkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-jieshuo-1.3.3/VisionAssistant-JieShuo-1.3.3.ppk",
   "sha256": "cde967cb57711c3e9e1494bb494bc6746a7cbd78cc36c6b7e458a03451f4fd46",
   "notesAr": "1.3.3: شاشة اختيار اللغة أول تشغيل وتغييرها من الإعدادات، ووضع غامق وفاتح لكل صناديق الإضافة، وسطر الخصوصية في شاشة البداية وفي الإعدادات، وشاشة النتيجة بقى فيها «نسخ النص» لوحده و«إغلاق» و«المزيد» اللي فيه كل الإعدادات. وسطر «سرعة القارئ» بيقول إن سرعة جي شو بتتظبط من إعدادات جي شو.",
   "notesEn": "1.3.3: a language chooser on first run and switching it from the settings, dark and light for every dialog, the privacy line on the start screen and in the settings, and the result screen now has a separate Copy the text, a Close, and a More button holding all the settings. A Reader speed line says the JieShuo speed is set in the JieShuo settings."
