@@ -1,5 +1,5 @@
-version=1.14.8
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.14.8.exe
-sha256=7392e285c019e20c6cce773ce0a9ce338584afc74259328be491151b65e1780e
-notes_ar=اختصارات Alt مابقتش بتكتب حرفها في المستند: الحرف بيتتبلع لما Alt مضغوط وCtrl مش مضغوط والحرف واحد من حروف الاختصارات (T D L P B C + -)، وAltGr بيفضل بيكتب حروفه.
-notes_en=Alt shortcuts no longer type their letter into the document: the character is swallowed when Alt is held and Ctrl is not, for the shortcut letters (T D L P B C + -). AltGr keeps typing its characters.
+version=1.14.10
+url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.14.10/TextEditor-Setup-1.14.10.exe
+sha256=aac7b9aeaf83b49bed671d29015ce350344b856b33017b5ed1525ccb0ab65e1e
+notes_ar=- أصبح اسم خانة «التشغيل مع بدء ويندوز» يدل على الوجهة التي ينقل إليها: يظهر «التشغيل مع بدء ويندوز» في الحالة الأولى، و«إيقاف التشغيل مع بدء ويندوز» في الحالة الثانية، وعلامة الصح على الخانة هي التي تدل على الحالة الجارية. وأُزيلت من الاسم الكلمات التي كانت تصف الحالة بدل الوجهة.
+notes_en=- The Start with Windows box now names the destination pressing leads to: it reads "Start with Windows" in one state and "Stop starting with Windows" in the other, and the tick on the box shows the state in use. The state words that used to sit in the name are gone.
