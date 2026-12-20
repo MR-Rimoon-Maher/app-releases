@@ -1,5 +1,5 @@
-version=1.14.2
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.14.2.exe
-sha256=a0a98d5da667f1843680ee729e232f0f6a265c38fccd5305998b6924e6f42b47
-notes_ar=المثبت بقى عربي بالكامل، وبيسطّب في حسابك من غير ما يطلب صلاحيات مسؤول.
-notes_en=The installer is now fully in Arabic, and it installs into your account without asking for administrator rights.
+version=1.14.3
+url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.14.3.exe
+sha256=1b778f2300395b305f468eef1c93b2900bb9c079b4450f02cde6c1617cb2694d
+notes_ar=قائمة الأصوات بقت فيها كل صوت البرنامج شايفه، العربي الأول وبعده الباقي، وكل صوت في سطر باسمه ولغته ومصدره (SAPI5 أو SAPI4). البرنامج مبقاش يشترط إن الصوت يكون معرّف نفسه عربي: بيقرا بأي صوت تختاره من الإعدادات، ولو الصوت مش عربي بيقولك اسمه في شريط الحالة. واللغة بقت قائمة فرعية في أدوات بعلامة صح على اللغة الشغالة، والتثبيت بقى في Program Files داخل Rimoon Programs بطلب صلاحيات مسؤول مرة واحدة، وأول تحديث بيسأل مرة واحدة برضه. ولو تحديث متمّش، النسخة القديمة بتفضل شغالة والبرنامج بيقولك بالنص وبالصوت.
+notes_en=The voice list holds every voice the program can see, the Arabic ones first, one line for each with its name, its language and its engine (SAPI5 or SAPI4). It no longer insists that a voice call itself Arabic: it reads with whatever voice you pick and names it when it is not an Arabic one. The language is a submenu in Tools with a tick on the language in use, and the program installs into Program Files inside Rimoon Programs, asking for administrator rights once (the first in-app update asks once too). When an update does not go through, the old version keeps working and the program says so in words and out loud.
