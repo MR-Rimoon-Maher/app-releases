@@ -1,8 +1,8 @@
 {
- "version": "1.0.15",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.15/DownloadManagerSetup.exe",
- "sha256": "87363b7d1af3233f731a8ada701881cf27eac91e2bddaf3b71e3b5129b79b1ef",
- "notesAr": "نافذة السؤال (نعم/لا) بقت بتاخد الوضع الغامق زي باقي النوافذ، والزرار الأساسي في الوضع الغامق بقى باين بدل ما كان أبيض على أبيض، ورقم واتساب المطور بقى مظبوط في النص العربي.",
- "notesEn": "The yes/no question window now follows dark mode like every other window, the primary button is readable in dark mode instead of white on white, and the developer's WhatsApp number reads correctly in Arabic text.",
- "notesFr": "La fenetre de question (oui/non) suit maintenant le mode sombre comme toutes les autres fenetres, le bouton principal est lisible en mode sombre, et le numero WhatsApp du developpeur s'affiche correctement en arabe."
+ "version": "1.0.16",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.16/DownloadManagerSetup.exe",
+ "sha256": "7d127c9eab0aaf22b7c75fb6b895c548ba3b30175b9227b5ad31b29b8f9f450f",
+ "notesAr": "بند الوضع الغامق في قائمة أدوات بقى بيقول الحالة اللي هو رايحلها وبيتقلب فورًا بعد الضغط: في الوضع الفاتح مكتوب «الوضع الغامق»، وفي الوضع الغامق مكتوب «الوضع الفاتح»، وعلامة الصح موجودة كدليل زيادة.",
+ "notesEn": "The dark mode item in the Tools menu now says the state it switches to and flips the moment it is pressed: in light mode it reads \"Dark mode\", in dark mode \"Light mode\", and the tick stays as extra evidence.",
+ "notesFr": "L'element mode sombre du menu Outils indique maintenant l'etat vers lequel il bascule et se met a jour des qu'on appuie : en mode clair il affiche « Mode sombre », en mode sombre « Mode clair », et la coche reste comme preuve supplementaire."
 }
