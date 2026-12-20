@@ -1,5 +1,5 @@
-version=1.14.6
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.14.6.exe
-sha256=ffa3682c3464e384dc72c37e4b1b1af932611d81dc44084c5dd6622e89da76b9
-notes_ar=عنوان شاشة «الجديد في النسخة» بقى من غير رقم النسخة والرقم في أول سطر جوه الشاشة، والمحدّث بيطلب صلاحيات المسؤول ويستناها ويفتح النسخة الجديدة لوحده، ولو الطلب اترفض النسخة اللي عندك بتفضل شغالة والبرنامج بيقولك.
-notes_en=The what's-new window title no longer carries the version number; the number is the first line inside. The updater asks Windows for administrator rights, waits for them, and reopens the new version by itself.
+version=1.14.7
+url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.14.7.exe
+sha256=904b4b9daebe814f2ba823c96a133506ed57bb373b25e04339c954974ac90670
+notes_ar=أداة فحص الاختصارات بقت تطلع أربع أحكام: سليم، ومفيش أثر، ومتخطى لأن الإجراء معطّل دلوقتي، ومتخطى لأن الإجراء محتاج حالة مش موجودة، وكل حكم متعدود في آخر التقرير. البرنامج نفسه ما اتغيرش فيه أي سلوك.
+notes_en=The shortcut audit now reports four verdicts: worked, no effect, skipped because the action is disabled now, and skipped because the action needs a state that is not there, with a count of each. The program's own behaviour is unchanged.
