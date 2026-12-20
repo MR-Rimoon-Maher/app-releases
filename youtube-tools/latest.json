@@ -1,7 +1,7 @@
 {
-  "version": "2.2.9",
-  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.9/YouTubeToolsSetup-2.2.9.exe",
-  "sha256": "5484e28840a95a23fb912bd8716461497a45486e69d7fba1d5a04784b8ff970c",
-  "notesAr": "- البرنامج بيفتح على طول من غير أي سؤال لغة: عربي في أول مرة، وبعد كده باللغة اللي اخترتها. واللغة بتتغيّر من قايمة أدوات بمفتاح Alt+L.\n- النصوص اللي كانت مش بتوصل لقارئ الشاشة بقت توصل: سطر التحذير لو ملف yt-dlp.exe ناقص، وسطر شرح شاشة الإعدادات، وسطر شرح شاشة المجلد، وسطر شاشة الملاحظات، وسطر اختيار اللغة. كلهم بقوا عناصر بتاخد فوكس وتتنقل بالتاب.",
-  "notesEn": "- The program opens straight away with no language question: Arabic on the first run, then the language you chose. The language is changed from the Tools menu with Alt+L.\n- Text that a screen reader could not reach is reachable now: the warning line when yt-dlp.exe is missing, the explanation in the settings window, the explanation in the folder window, the feedback window text, and the language prompt. They all take focus and sit in the Tab order."
+  "version": "2.2.10",
+  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.10/YouTubeToolsSetup-2.2.10.exe",
+  "sha256": "ad45d77aed645e31f5356368f1c6f892b23ec4941181d15f88bf4bff85e6a54f",
+  "notesAr": "- أسماء عناصر الحالة بقت الحالة اللي العنصر رايحلها، وبتتقلب فورًا بعد الضغط: بند الوضع في قائمة «عرض» بيقول «الوضع الغامق» وانت في الفاتح، و«الوضع الفاتح» وانت في الغامق.\n- شلت من الأسماء جملة «اضغط لتحويل» و«مختار الآن». عناصر حجم النص والجودة والصيغة واللغة بقت بأسماء بسيطة، والاختيار الحالي بيتقال في وصف العنصر، وعلامة الصح زي ما هي على الاختيار الشغال.",
+  "notesEn": "- State items are named after the state they lead to, and the name flips the moment they are pressed: the mode item in the View menu reads Dark mode while you are in light mode, and Light mode while you are in dark mode.\n- The press-to-switch and chosen-now wording is gone from the names. The text size, quality, format and language items carry plain names, the current choice is stated in the item description, and the tick stays on the running choice."
 }
