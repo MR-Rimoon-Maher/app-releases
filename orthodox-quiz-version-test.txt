@@ -1,3 +1,3 @@
 1.8.8
-28253464dfff026490cda0bb5d3456dc221ed243e9c81324c7bc7b5f9108bd8c
+0000000000000000000000000000000000000000000000000000000000000000
 https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-1.8.7-test/OrthodoxQuizSetup-1.8.8-test-v2.exe
