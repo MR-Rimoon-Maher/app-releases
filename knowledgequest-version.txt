@@ -1,4 +1,4 @@
-1.0.19
-a77ac013c923c5acbd509d064f799f31433702ab5a4c97585a2e28dedb8d3d22
-https://github.com/MR-Rimoon-Maher/app-releases/releases/download/knowledgequest-1.0.19/KnowledgeQuestSetup-1.0.19.exe
+1.0.20
+d7d16d348e23b6a85c5c1a71c19f8a64035d4c1a79cfbe920b7cae2ceb1f7a1f
+https://github.com/MR-Rimoon-Maher/app-releases/releases/download/knowledgequest-1.0.20/KnowledgeQuestSetup-1.0.20.exe
 
