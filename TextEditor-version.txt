@@ -1,5 +1,5 @@
-version=1.14.7
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.14.7.exe
-sha256=904b4b9daebe814f2ba823c96a133506ed57bb373b25e04339c954974ac90670
-notes_ar=أداة فحص الاختصارات بقت تطلع أربع أحكام: سليم، ومفيش أثر، ومتخطى لأن الإجراء معطّل دلوقتي، ومتخطى لأن الإجراء محتاج حالة مش موجودة، وكل حكم متعدود في آخر التقرير. البرنامج نفسه ما اتغيرش فيه أي سلوك.
-notes_en=The shortcut audit now reports four verdicts: worked, no effect, skipped because the action is disabled now, and skipped because the action needs a state that is not there, with a count of each. The program's own behaviour is unchanged.
+version=1.14.8
+url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.14.8.exe
+sha256=7392e285c019e20c6cce773ce0a9ce338584afc74259328be491151b65e1780e
+notes_ar=اختصارات Alt مابقتش بتكتب حرفها في المستند: الحرف بيتتبلع لما Alt مضغوط وCtrl مش مضغوط والحرف واحد من حروف الاختصارات (T D L P B C + -)، وAltGr بيفضل بيكتب حروفه.
+notes_en=Alt shortcuts no longer type their letter into the document: the character is swallowed when Alt is held and Ctrl is not, for the shortcut letters (T D L P B C + -). AltGr keeps typing its characters.
