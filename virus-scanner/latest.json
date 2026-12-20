@@ -1,7 +1,7 @@
 {
- "version": "1.0.5",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/virus-scanner-1.0.5/ActiveAntivirusSetup-1.0.5.exe",
- "sha256": "a26ccaca444903027aca55d5c853a3fa01ec169b75ab0b987100183873a80a57",
- "size": 14398976,
- "notes": "فحص قرص معين، والحجر الأوتوماتيك (اختياري)، وبالون إشعار عند كشف ملف خطير، وإصلاحات قارئ الشاشة. Scan a single drive, optional auto-quarantine, a detection balloon, and screen-reader fixes."
+ "version": "1.0.6",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/virus-scanner-1.0.6/ActiveAntivirusSetup-1.0.6.exe",
+ "sha256": "aa6d5c5b862956113d7f5aa90648c4374adb831623a5c319be1707b658ac9219",
+ "size": 14406144,
+ "notes": "إصلاح: البرنامج بقى بيتشال من التطبيقات — Uninstall.exe ومفتاح إزالة، والفولدر بيتشال بالكامل والإعدادات بتفضل. وكمان التثبيت في Program Files وريد مي عربي وإنجليزي."
 }
