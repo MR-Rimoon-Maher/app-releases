@@ -1,4 +1,3 @@
-1.8.7
-57f532626acadffd40f7163fb333f062fac87f8ebd27251ba61bed81fa000171
-https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-1.8.7/OrthodoxQuizSetup-1.8.7.exe
-
+1.8.6
+64eec4e829a4db911bfdce933d19cf73794f78075f9ae8d8c2e6246b34d51096
+https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-1.8.6/OrthodoxQuizSetup-1.8.6.exe
