@@ -1,5 +1,15 @@
 {
  "version": "0.2.18",
  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.18/Al-Rawi-Setup-0.2.18.exe",
- "sha256": "146ac7388d28a72f4157790099b042972b74096fef22d3d4cf1c04bbc22b8a5e"
+ "sha256": "146ac7388d28a72f4157790099b042972b74096fef22d3d4cf1c04bbc22b8a5e",
+ "notes": {
+  "ar": [
+   "أسماء أزرار شريط الأدوات بقت الفعل بس، من غير كلام زيادة.",
+   "شاشة «الجديد في النسخة» بتعرض الكلام الحقيقي بدل «System.Collections.ArrayList»."
+  ],
+  "en": [
+   "Toolbar buttons are named by their action only.",
+   "The What's New screen shows the real release notes instead of \"System.Collections.ArrayList\"."
+  ]
+ }
 }
