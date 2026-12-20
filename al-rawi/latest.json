@@ -1,10 +1,10 @@
 {
  "version": "0.2.19",
  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.19/Al-Rawi-Setup-0.2.19.exe",
- "sha256": "8ff0833755df0a3967bb1e38809cb6459a86e009982d0376bc8c34b9ab4abef2",
- "size": 4015070,
+ "sha256": "be82e164d74957566c01812afca6d0dda94dd9920d1958357284f5d8dda36ecc",
+ "size": 4015008,
  "notes": {
-  "ar": "إصلاح الاستماع في نسخة ويندوز: كان بيقرا أول سطر ويسكت.\nنهاية الفصل بقت تنطق «انتهى الفصل. للفصل التالي اضغط Alt+N».\nالتثبيت بقى في Program Files داخل Rimoon Programs.",
-  "en": "Fixed listening in the Windows build: it read the first line and then went silent.\nThe end of a chapter now says \"End of chapter. For the next chapter press Alt+N.\"\nThe program installs into Program Files under Rimoon Programs."
+  "ar": "إصلاح الاستماع في نسخة ويندوز: كان بيقرا أول سطر ويسكت.\nنهاية الفصل بقت تنطق «انتهى الفصل. للفصل التالي اضغط Alt+N».\nالتثبيت بقى في Program Files داخل Rimoon Programs.\nفحص التحديث بقى بيجيب آخر رقم منشور دايمًا.",
+  "en": "Fixed listening in the Windows build: it read the first line and then went silent.\nThe end of a chapter now says \"End of chapter. For the next chapter press Alt+N.\"\nThe program installs into Program Files under Rimoon Programs.\nThe update check always reads the newest published number now."
  }
 }
