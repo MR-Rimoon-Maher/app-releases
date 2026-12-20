@@ -1,5 +1,5 @@
-version=1.14.3
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.14.3.exe
-sha256=1b778f2300395b305f468eef1c93b2900bb9c079b4450f02cde6c1617cb2694d
-notes_ar=قائمة الأصوات بقت فيها كل صوت البرنامج شايفه، العربي الأول وبعده الباقي، وكل صوت في سطر باسمه ولغته ومصدره (SAPI5 أو SAPI4). البرنامج مبقاش يشترط إن الصوت يكون معرّف نفسه عربي: بيقرا بأي صوت تختاره من الإعدادات، ولو الصوت مش عربي بيقولك اسمه في شريط الحالة. واللغة بقت قائمة فرعية في أدوات بعلامة صح على اللغة الشغالة، والتثبيت بقى في Program Files داخل Rimoon Programs بطلب صلاحيات مسؤول مرة واحدة، وأول تحديث بيسأل مرة واحدة برضه. ولو تحديث متمّش، النسخة القديمة بتفضل شغالة والبرنامج بيقولك بالنص وبالصوت.
-notes_en=The voice list holds every voice the program can see, the Arabic ones first, one line for each with its name, its language and its engine (SAPI5 or SAPI4). It no longer insists that a voice call itself Arabic: it reads with whatever voice you pick and names it when it is not an Arabic one. The language is a submenu in Tools with a tick on the language in use, and the program installs into Program Files inside Rimoon Programs, asking for administrator rights once (the first in-app update asks once too). When an update does not go through, the old version keeps working and the program says so in words and out loud.
+version=1.14.5
+url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.14.5.exe
+sha256=05e87872452d04fd54c6fc25538ec83e699c3bfe9d9222b2510eb290f3f5094d
+notes_ar=قايمة «القراءة» جوه «أدوات» فيها الصوت والسرعة ومستوى الصوت، والإملاء بيكتب أسماء الشركات والأجهزة بالحروف اللاتينية صح، واختصارات كانت شغالة ومش مكتوبة بقت في المساعدة، والتحديث بقى بيطلب صلاحيات المسؤول ويستناها وبيفتح النسخة الجديدة لوحده.
+notes_en=Reading submenu in Tools with voice, speed and volume; dictation now spells brand names in Latin letters; hidden shortcuts are declared in Help; and the update asks for administrator rights, waits for them, and reopens the new version by itself.
