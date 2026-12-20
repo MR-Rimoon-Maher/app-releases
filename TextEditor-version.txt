@@ -1,5 +1,5 @@
-version=1.14.8
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.14.8.exe
-sha256=7392e285c019e20c6cce773ce0a9ce338584afc74259328be491151b65e1780e
-notes_ar=اختصارات Alt مابقتش بتكتب حرفها في المستند: الحرف بيتتبلع لما Alt مضغوط وCtrl مش مضغوط والحرف واحد من حروف الاختصارات (T D L P B C + -)، وAltGr بيفضل بيكتب حروفه.
-notes_en=Alt shortcuts no longer type their letter into the document: the character is swallowed when Alt is held and Ctrl is not, for the shortcut letters (T D L P B C + -). AltGr keeps typing its characters.
+version=1.14.9
+url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.14.9/TextEditor-Setup-1.14.9.exe
+sha256=6a3c916822a9dd2f91e063882bd6342c57bc343c51f9fe613ac186d023510a3c
+notes_ar=- اسم خانة «يشتغل مع بدء ويندوز» بقى بيقول الوجهة: وانت مقفول بتقرا «التشغيل مع بدء ويندوز»، ولما تشغّلها بتقرا «إيقاف التشغيل مع بدء ويندوز»، وعلامة الصح هي اللي بتقول إنها شغالة. وشيلنا «مفعّل» و«متوقف» من الاسم.
+notes_en=- The Start with Windows box now says where pressing takes you: while it is off it reads "Start with Windows", and while it is on it reads "Stop starting with Windows". The tick on the box says which one is running, and the words "on" and "off" are gone from the name.
