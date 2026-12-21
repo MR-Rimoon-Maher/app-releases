@@ -1,5 +1,5 @@
 version=1.15.2
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.15.2.exe
+url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.15.2/TextEditor-Setup-1.15.2.exe
 sha256=763a7934710bba628875b15cc90677ccdc6a1800189007fb2c86a4833a2befb0
 notes_ar=التثبيت بقى يقول الحقيقة: لو اختصار ماتعملش، صفحة النهاية بتقول كده بدل ما تقول إنه موجود، والتفاصيل في install-report.txt جوه مجلد البرنامج. ومفتاح الإزالة بقى في HKLM للنسخة الحالية، والقديم بيتشال. وفحص الوصول مابقاش يقول «نجح» عن شاشة مافحصهاش.
 notes_en=The installer now tells the truth: if a shortcut was not created, the finish page says so instead of claiming it exists, with details in install-report.txt inside the program folder. The uninstall entry is under HKLM for the current version and the old one is removed.
