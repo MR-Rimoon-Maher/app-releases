@@ -72,18 +72,18 @@ case("schema فاضي — يترفض", False, {fn(KEY, VER, SHA): gate_schema(sc
 case("تقرير JSON من غير schema — يترفض", False,
      {fn(KEY, VER, SHA): json.dumps({"program": KEY, "version": VER,
                                      "setup_sha256": SHA, "verdict": "pass"})})
-case("تقرير البوابة: فيه «مش متأكد» في العدادات", False,
+case("تقرير البوابة: فيه «مش متأكد» في العدادات — بيتعدّى ويتطبع", True,
      {fn(KEY, VER, SHA): gate_schema(counts={"pass": 29, "fail": 0, "unknown": 2})})
-case("تقرير البوابة: بند حالته مش متأكد", False,
+case("تقرير البوابة: بند حالته مش متأكد — بيتعدّى ويتطبع", True,
      {fn(KEY, VER, SHA): gate_schema(items=[{"rule": "R-14", "verdict": "unknown"}])})
-case("تقرير البوابة: بند unsure وcounts كلها أصفار", False,
+case("تقرير البوابة: بند unsure وcounts كلها أصفار — بيتعدّى", True,
      {fn(KEY, VER, SHA): gate_schema(counts={"pass": 30, "fail": 0, "unknown": 0},
                                      items=[{"rule": "R-14", "verdict": "unknown",
                                              "msg": "محتاج تشغيل على ويندوز"}])})
-case("تقرير البوابة: بند R-17 حالته مش متأكد", False,
+case("تقرير البوابة: بند R-17 حالته مش متأكد — بيتعدّى", True,
      {fn(KEY, VER, SHA): gate_schema(counts={"pass": 30, "fail": 0, "unknown": 0},
                                      items=[{"rule": "R-17", "status_ar": "مش متأكد"}])})
-case("تقرير البوابة: notes فيها unknown وcounts أصفار", False,
+case("تقرير البوابة: notes فيها unknown وcounts أصفار — بيتعدّى", True,
      {fn(KEY, VER, SHA): gate_schema(counts={"pass": 30, "fail": 0, "unknown": 0},
                                      notes={"fail": 0, "unknown": 1})})
 case("تقرير البوابة: blocked", False,

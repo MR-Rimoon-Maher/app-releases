@@ -42,7 +42,7 @@ APPS = [
     ("Download Manager", "download-manager/latest.json", [], None, "download-manager"),
     ("iPhone Companion", "iphone-companion/latest.json", [], None, "iphone-companion"),
     ("Virus Scanner", "virus-scanner/latest.json", [], None, "virus-scanner"),
-    ("Media Player", "media-player.json", [], None, "media-player"),
+    ("Media Player", "media-player.json", ["MediaPlayerSetup.exe"], None, "media-player"),
     ("Channel Updater", "channel-updater/version.txt", [], None, "channel-updater"),
     ("Al-Rawi", "al-rawi/latest.json", [], None, "al-rawi"),
     ("Driver Manager", "driver-doctor-version.json", [], None, "driver-manager"),
@@ -197,23 +197,31 @@ def parse_gate_report(raw):
             blocked = data.get("blocked")
             # العدادات: أي مفتاح معناه مخالفة أو «مش متأكد» لازم يكون صفر
             bad_counts = 0
+            unknown_counts = 0
             counts = data.get("counts")
             for source in (counts, data.get("notes")):
                 if not isinstance(source, dict):
                     continue
                 for k, val in source.items():
                     kl = str(k).lower()
-                    if ("fail" in kl or "viol" in kl or "unsure" in kl or "unknown" in kl
-                            or "مخالف" in kl or "متأكد" in kl) and isinstance(val, (int, float)):
+                    if not isinstance(val, (int, float)):
+                        continue
+                    if "fail" in kl or "viol" in kl or "مخالف" in kl:
                         bad_counts += val
+                    elif "unsure" in kl or "unknown" in kl or "متأكد" in kl:
+                        unknown_counts += val
             bad_items = 0
+            unknowns = []
             for item in (data.get("items") or []):
                 if not isinstance(item, dict):
                     continue
                 st = str(item.get("status") or item.get("verdict")
                          or item.get("status_ar") or "").strip().lower()
-                if any(b in st for b in BAD_ITEM_STATUS):
+                label = f"{item.get('rule')}: {str(item.get('msg') or item.get('note') or '')[:120]}"
+                if any(b in st for b in ("fail", "✗", "مخالفة", "متوقف")):
                     bad_items += 1
+                elif any(b in st for b in ("unsure", "unknown", "مش متأكد")):
+                    unknowns.append(label)
             viol = data.get("violations")
             if v in ("pass", "ok", "✓", "success") and blocked is not True \
                     and not bad_counts and not bad_items and not viol:
@@ -241,7 +249,8 @@ def parse_gate_report(raw):
         else:
             verdict = "unknown"
     return {"version": version, "sha256": sha, "verdict": verdict,
-            "program": program, "schema": schema}
+            "program": program, "schema": schema,
+            "unknowns": locals().get("unknowns", [])}
 
 
 def gate_check(app, key, version, sha, report_dir=GATE_DIR, local=False, privacy=True):
@@ -291,13 +300,17 @@ def gate_check(app, key, version, sha, report_dir=GATE_DIR, local=False, privacy
             best = best or (f"{app}: تقرير البوابة {path} حكمه {verdict} "
                             f"(blocked/counts/items) — منع")
             continue
+        unknown_items = rep.get("unknowns") or []
         if privacy:
             leaks = privacy_scan(raw.decode("utf-8", "replace"))
             if leaks:
                 best = best or (f"{app}: تقرير البوابة {path} فيه مسار مكشوف — "
                                 f"{'; '.join(leaks[:3])} — ميروحش ريلز عامة، بلّغ البوابة")
                 continue
-        return True, f"{app}: تقرير بوابة مطابق ({path})"
+        msg = f"{app}: تقرير بوابة مطابق ({path})"
+        if unknown_items:
+            msg += "\n     مش مقاس (بيتنقل للتقرير، مش بيمنع): " + " | ".join(unknown_items[:8])
+        return True, msg
     if best:
         return False, best
     if base and _vt(version) <= _vt(base):

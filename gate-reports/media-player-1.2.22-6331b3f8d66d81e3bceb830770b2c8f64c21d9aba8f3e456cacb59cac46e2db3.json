@@ -1,0 +1,136 @@
+{
+  "schema": "release-gate-report/1",
+  "generated_at": "2026-12-21T16:23:51+02:00",
+  "program": "media-player",
+  "name_ar": "الملتيميديا بلاير",
+  "version": "1.2.22",
+  "verdict": "pass",
+  "blocked": false,
+  "setup_sha256": "6331b3f8d66d81e3bceb830770b2c8f64c21d9aba8f3e456cacb59cac46e2db3",
+  "setup_bytes": 36094976,
+  "app_sha256": "459533c81e8322960702efc5a48239a4ca512860fde232f5ed4ca8536498932f",
+  "app_bytes": 504832,
+  "source_zip_sha256": "891a85f1878154549963e8c9f4d3955c36de9eb2b9b5ef8a62686a43ca020428",
+  "source_zip_bytes": 548303,
+  "payload_sha256": "47c47bf665294aafa44a964039a20ef70bb4b8cac8d54ee1d7aa04e55e545491",
+  "payload_bytes": 35066105,
+  "payload_files": 503,
+  "manifest_files": 503,
+  "checks": [
+    {
+      "id": "G1",
+      "name": "unit tests",
+      "status": "pass",
+      "evidence": "137 passed, 0 failed (dotnet test src/MediaPlayer.Core.Tests)"
+    },
+    {
+      "id": "G2",
+      "name": "version markers agree",
+      "status": "pass",
+      "evidence": "tools/check-ship.py: 0 problem(s); VERSION.txt, both csproj, InstallSteps.DisplayVersion, six readmes, whatsnew and BUILD.txt all 1.2.22"
+    },
+    {
+      "id": "G3",
+      "name": "readmes, install path and administrator approval",
+      "status": "pass",
+      "evidence": "six readmes carry 1.2.22, name C:\\Program Files\\Rimoon Programs\\Media Player and the one administrator approval; no per-user wording left"
+    },
+    {
+      "id": "G4",
+      "name": "fingerprints recorded and matching",
+      "status": "pass",
+      "evidence": "BUILD.txt carries the sha256 of the setup and of the app inside it; check-ship compares both against the built files"
+    },
+    {
+      "id": "G5",
+      "name": "no shortcut registered twice in one window",
+      "status": "pass",
+      "evidence": "tools/check-alt-keys.py: Shortcuts: OK; the two cross-window pairs are declared in tools/alt-allow.txt with the reason"
+    },
+    {
+      "id": "G6",
+      "name": "no language question at startup",
+      "status": "pass",
+      "evidence": "check-ship.py: Program.cs contains no LanguageForm; the language is remembered and changed from the menu or with Alt+L"
+    },
+    {
+      "id": "G7",
+      "name": "tick on the running language",
+      "status": "pass",
+      "evidence": "MainForm sets langAr.Checked = ar and langEn.Checked = !ar; LanguageForm draws its own tick; both checked by check-ship.py"
+    },
+    {
+      "id": "G8",
+      "name": "install folder and uninstall entry",
+      "status": "pass",
+      "evidence": "DefaultFolder = %ProgramFiles%\\Rimoon Programs\\Media Player; setup.manifest requireAdministrator; uninstall entry written under HKLM"
+    },
+    {
+      "id": "G9",
+      "name": "in-app update installs and verifies the fingerprint",
+      "status": "pass",
+      "evidence": "UpdateDownload.Fetch refuses to download without a 64-hex sha256; two unit tests cover it"
+    },
+    {
+      "id": "G10",
+      "name": "no debug symbols in the install",
+      "status": "pass",
+      "evidence": "503 files in the payload, 0 .pdb"
+    },
+    {
+      "id": "G11",
+      "name": "one developer number, international, between direction marks",
+      "status": "pass",
+      "evidence": "+201228114668 wrapped in direction marks in Announcements.DeveloperContact, AboutBox.Body and the feedback line"
+    },
+    {
+      "id": "G12",
+      "name": "questions use the program's own buttons",
+      "status": "pass",
+      "evidence": "no MessageBoxButtons.YesNo left in the app; Confirm.Ask draws its own Arabic buttons and follows the theme"
+    },
+    {
+      "id": "G13",
+      "name": "every name in the setup follows the language",
+      "status": "pass",
+      "evidence": "no Arabic literal left in the setup outside an arabic ? ... : ... pair; the folder box, the progress bar, the status line and both buttons are set in ApplyLanguage"
+    },
+    {
+      "id": "G14",
+      "name": "--a11y-audit takes the language",
+      "status": "pass",
+      "evidence": "A11yEntry.Run reads --lang ar|en and exits 3 without it; runner.Arabic and AppTitle come from that value; the report header names it; the screen titles follow it; the program's own language is restored and saved back only if it had to change. Before this, runner.Arabic = true and settings.Language = \"ar\" were hard-coded, which is why an English run still reported Arabic"
+    },
+    {
+      "id": "G15",
+      "name": "/S is a silent install",
+      "status": "pass",
+      "evidence": "setup Program.cs IsSilent accepts /S, /s, -s and --silent; check-ship.py refuses a tree without it. Before this the setup knew only --silent, so /S opened the window and installed nothing"
+    },
+    {
+      "id": "G16",
+      "name": "one file list, checked before and after the copy",
+      "status": "pass",
+      "evidence": "payload-manifest.txt is generated from the payload at packing time (503 files) and embedded in the setup; check-ship.py compares it against payload.7z entry by entry (names and sizes) and found no difference; Install unpacks into a temporary folder, verifies it, copies, and verifies the install folder; a short unpack names the files and writes no uninstall entry"
+    },
+    {
+      "id": "G17",
+      "name": "a missing MediaPlayer.Core.dll is said, not crashed",
+      "status": "pass",
+      "evidence": "Program.Main checks for the file in its own method, which uses no type from it, and shows one sentence with the folder in Arabic and English"
+    },
+    {
+      "id": "G18",
+      "name": "the program is opened again as the signed-in person",
+      "status": "pass",
+      "evidence": "InstallSteps.OpenUnelevated goes through explorer.exe so the app does not inherit the setup's administrator rights; a failure is written to %TEMP%\\MediaPlayer-update.log and shown in a message, instead of the empty try/catch it had"
+    }
+  ],
+  "not_verified": [
+    "the program running on Windows: this environment has no Windows and no Wine",
+    "the setup running on Windows: /S, the UAC prompt, the shortcuts, the removal",
+    "the --a11y-audit report for --lang ar and --lang en, which has to be produced on Windows",
+    "the program opening again after an update (--relaunch), which needs Windows"
+  ],
+  "notes": "Gate-level pass only: the build is compiled, tested and gated, and nothing in it has been run on Windows. Publishing still needs the Windows run."
+}
