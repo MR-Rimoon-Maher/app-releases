@@ -56,6 +56,28 @@ DROPBOX = {
 }
 
 GH_TOKEN = os.environ.get("GITHUB_TOKEN", "")
+TAGS = {}
+
+# relkey -> كود استمارة المجرّبين على Tally (الاستمارات كلها، مش اللي في APPS بس)
+FORMS = {
+    "youtube-tools": "M1bL4A",
+    "vision-assistant": "vXyd0l",
+    "vision-assistant-jieshuo": "0VMbBP",
+    "usb-doctor": "0Vxvbj",
+    "contacts-cleaner": "Vp0Vey",
+    "iphone-companion": "5Xx5ob",
+    "al-rawi": "X5DEjg",
+    "pc-speed-up": "X5GM04",
+    "virus-scanner": "VpZkJl",
+    "channel-updater": "RWz7DP",
+    "text-editor": "OQAW4p",
+    "knowledgequest": "X5W2MP",
+    "download-manager": "2j4DEj",
+    "media-player": "8Nd67z",
+    "orthodox-quiz": "rDPWQL",
+    "windows-cleaner": "1WV5zL",
+    "isocustomizer": "7XWoAR",
+}
 DBX_KEY_FILE = os.environ.get("DBX_APP_KEY_FILE", "/tmp/pub/dbx_key")
 DBX_CRED_FILE = os.environ.get("DBX_CRED_FILE", "/tmp/pub/dbx_cred.json")
 
@@ -153,6 +175,46 @@ def check(key, dbx, manifest_cache):
     if others:
         lines.append(f"  {OK} الريل: ومعاه {', '.join(others)}")
 
+    # 4) الملف الثابت (-latest) في الريبو
+    latests = next((l for a, m, l, f, k in cp.APPS if k == key), [])
+    for name in latests:
+        try:
+            body = cp.repo_file(name)
+        except Exception:  # noqa: BLE001
+            ok = False
+            lines.append(f"  {BAD} الملف الثابت: {name} مش موجود")
+            continue
+        lsha = hashlib.sha256(body).hexdigest()
+        if lsha != msha:
+            ok = False
+            lines.append(f"  {BAD} الملف الثابت: {name} ({len(body)}) بصمته {lsha[:12]} ≠ المانيفست {msha[:12]}")
+        else:
+            lines.append(f"  {OK} الملف الثابت: {name} = المانيفست")
+
+    # 5) استمارة المجرّبين على الصفحة العامة
+    form = FORMS.get(key) or next((f for a, m, l, f, k in cp.APPS if k == key), None)
+    if form:
+        try:
+            req = urllib.request.Request("https://tally.so/r/" + form,
+                                         headers={"User-Agent": "Mozilla/5.0", "Cache-Control": "no-cache"})
+            html = urllib.request.urlopen(req, timeout=45).read().decode("utf-8", "replace")
+            import re as _re
+            pairs = sorted(set(_re.findall(r"releases/download/([a-z0-9-]+?)-(\d+(?:\.\d+)*)/", html)))
+            known = {k for _a, _m, _l, _f, k in cp.APPS}
+            def want_for(sl):
+                # slug بيخص برنامج تاني معروف (زي نسخة أندرويد) = نسخته هو؛
+                # وأي slug تاني (اسم قديم لنفس البرنامج) = نسخة البرنامج اللي بنفحصه
+                return TAGS.get(sl) if (sl in known and sl != key) else mver
+            stale = [(sl, v) for sl, v in pairs if want_for(sl) and v != want_for(sl)]
+            if stale:
+                ok = False
+                for sl, v in stale:
+                    lines.append(f"  {BAD} الاستمارة {form}: لينك {sl}-{v} والمتوقع {want_for(sl)}")
+            else:
+                lines.append(f"  {OK} الاستمارة {form}: كل اللينكات على النسخة الحالية")
+        except Exception as exc:  # noqa: BLE001
+            lines.append(f"  {WARN} الاستمارة {form}: مش مقروءة ({exc})")
+
     if key not in DROPBOX:
         lines.append(f"  {WARN} مفيش مجلد دروبكس مسجّل للبرنامج ده")
         return ok, "\n".join(lines)
@@ -193,6 +255,8 @@ def main():
     else:
         print(__doc__)
         return 2
+    global TAGS
+    TAGS = cp.newest_tags()[0] if GH_TOKEN else {}
     dbx = Dropbox()
     cache, bad = {}, 0
     for key in keys:
