@@ -340,6 +340,26 @@ def repo_file(path):
     return base64.b64decode(blob["content"])
 
 
+
+def expected_version(slug, tags, mver):
+    """النسخة المتوقعة للينك اللي شايل الـslug: لو الـslug ده برنامج معروف في الريلز،
+    نسخته هو؛ وإلا يبقى نفس نسخة البرنامج اللي بنفحصه (زي youtube-tools نفسها)."""
+    if slug in tags:
+        return tags[slug]
+    return mver
+
+
+def link_versions(html):
+    """(slug, version) لكل لينك تحميل في الاستمارة — النص الظاهر وتعابير الفورمولا."""
+    found = set()
+    for slug, v in re.findall(r"releases/download/([a-z0-9-]+?)-(\d+(?:\.\d+)*)/", html):
+        found.add((slug, v))
+    for expr in re.findall(r'"expression"\s*:\s*"((?:[^"\\]|\\.)*)"', html):
+        for slug, v in re.findall(r"releases/download/([a-z0-9-]+?)-(\d+(?:\.\d+)*)/", expr):
+            found.add((slug, v))
+    return found
+
+
 def newest_tags():
     """أحدث تاج لكل برنامج من الـAPI (مش raw)، عشان نقارن المانيفست بالمنشور الحقيقي.
     وبيرجّع كمان بصمات أصول الريلز، عشان نتأكد إن الأصل المنشور هو نفسه اللي في المانيفست."""
@@ -479,10 +499,14 @@ def main():
             for url in set(re.findall(r"https://raw\.githubusercontent\.com/[^\"\\ ]+", html)):
                 if "/main/" not in url:
                     warnings.append(f"{app}: استمارة {form} فيها لينك مثبّت على كوميت — {url}")
-            for url in set(re.findall(r"releases/download/([a-z0-9-]+?)-([0-9][0-9.]*)/", html)):
-                slug, v = url
-                if mver and v != mver and slug.split("-")[0] in app.lower().replace(" ", ""):
-                    warnings.append(f"{app}: استمارة {form} فيها لينك على إصدار {v} (المنشور {mver}) — {slug}-{v}")
+            # كل منصة بتتقارن بنسختها: لينك أندرويد على إصدار أندرويد، مش على نسخة الويندوز.
+            # وبندور جوه تعابير الفورمولا كمان، لأن اللي بيتبعت للمجرّب ممكن يكون جوّه منطق شرطي.
+            for slug, v in sorted(link_versions(html)):
+                want = expected_version(slug, tags, mver) if tags else mver
+                if not want:
+                    continue
+                if v != want:
+                    warnings.append(f"{app}: استمارة {form} فيها لينك {slug}-{v} والمتوقع {want}")
 
     print()
     for w in warnings:
