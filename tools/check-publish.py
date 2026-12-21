@@ -434,10 +434,19 @@ def newest_tags():
             key, ver = m.group(1), m.group(2)
             if key not in tags or _vt(ver) > _vt(tags[key]):
                 tags[key] = ver
+            # الأصل المقصود هو السيتاب (.exe) بس — التقرير JSON بيتحط على نفس الريل،
+            # وبصمته كانت بتغطي بصمة السيتاب في المقارنة.
+            best = None
             for asset in rel.get("assets") or []:
+                if not (asset.get("name") or "").lower().endswith(".exe"):
+                    continue
                 dig = (asset.get("digest") or "").lower()
-                if dig.startswith("sha256:"):
-                    assets.setdefault(key, {})[ver] = dig.split(":", 1)[1]
+                if not dig.startswith("sha256:"):
+                    continue
+                if best is None or (asset.get("size") or 0) > (best.get("size") or 0):
+                    best = asset
+            if best is not None:
+                assets.setdefault(key, {})[ver] = (best.get("digest") or "").lower().split(":", 1)[1]
     return tags, assets
 
 
@@ -457,7 +466,11 @@ def manifest_facts(body):
 
 
 def main():
+    global WARNED
     argv = sys.argv[1:]
+    if argv and argv[0] in ("-h", "--help"):
+        print(__doc__.strip())
+        return 0
     report_dir = GATE_DIR
     only = None
     local = False
