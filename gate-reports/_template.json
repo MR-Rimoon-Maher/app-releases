@@ -1,0 +1,17 @@
+{
+  "schema": "release-gate-report/1",
+  "gate_version": "<إصدار البوابة>",
+  "program": "<اسم البرنامج زي ما بيظهر للمستخدم>",
+  "version": "0.0.0",
+  "release_basis": "candidate",
+  "published_version": "<المنشور وقت الفحص>",
+  "setup_file": "<اسم ملف السيتاب>",
+  "setup_sha256": "<64 hex بصمة نفس الملف>",
+  "setup_size": 0,
+  "verdict": "pass",
+  "verdict_ar": "✓ سليم",
+  "blocked": false,
+  "counts": {"pass": 0, "violation": 0, "unsure": 0, "na": 0, "manual": 0, "uncovered": 0},
+  "notes": 0,
+  "items": []
+}

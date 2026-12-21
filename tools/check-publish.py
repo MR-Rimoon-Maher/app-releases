@@ -51,6 +51,217 @@ APPS = [
 OK, BAD, WARN = "✓", "✗", "⚠"
 
 
+# ─── بوابة التقرير: مفيش نشر من غير تقرير فحص مطابق ────────────────────────
+# وكيل الفحص بيطلّع تقرير اسمه <program>-<version>-<setup_sha256>.json (أو .txt)،
+# وبيتأرشف في gate-reports/ جوه الريبو نفسه — يعني في نفس تاريخ النسخة، ومحدش
+# محتاج يفتكر إنه اتعمل.
+GATE_DIR = "gate-reports"
+
+# خط الأساس: النسخ اللي اتنشرت قبل ٢١ ديسمبر ٢٠٢٦، قبل ما التقرير يبقى شرط نشر.
+# دي مسجّلة صريحة عشان الفحص يبقى أخضر من غير ما نكدب على نفسه؛ وأي نسخة أحدث
+# من اللي هنا لازم يكون معاها تقرير مطابق، وإلا النشر يترفض.
+GATE_BASELINE = {
+    "windows-cleaner": "0.9.47",
+    "text-editor": "1.14.10",
+    "knowledgequest": "1.0.24",
+    "knowledgequest-android": "1.0.7",
+    "orthodox-quiz": "1.8.10",
+    "orthodox-quiz-android": "1.0.11",
+    "orthodox-quiz-pk": "1.0.8",
+    "orthodox-quiz-pk-android": "1.0.3",
+    "qanawati-android": "1.1.0",
+    "isocustomizer": "1.2.8",
+    "usb-doctor": "1.4.14",
+    "contacts-cleaner": "1.0.23",
+    "vision-assistant": "1.6.1",
+    "vision-assistant-jieshuo": "1.3.3",
+    "youtube-tools-android": "1.1.3",
+    "youtube-tools": "2.2.10",
+    "download-manager": "1.0.16",
+    "iphone-companion": "1.4.2",
+    "virus-scanner": "1.2.0",
+    "media-player": "1.2.20",
+    "channel-updater": "1.0.6",
+    "al-rawi": "0.2.19",
+    "driver-manager": "1.0.10",
+}
+
+
+GATE_ALIASES = {
+    "virus-scanner": "active antivirus",
+    "driver-manager": "driver manager",
+    "iphone-companion": "iphone companion",
+}
+
+# مسارات مطلقة بتفضح اسم مستخدم أو مجلد مؤقت — التقرير بيروح ريلز عامة
+PRIVACY_PATTERNS = [
+    (re.compile(r"/home/[A-Za-z0-9._-]+"), "مسار /home بمستخدم"),
+    (re.compile(r"/Users/[A-Za-z0-9._-]+"), "مسار /Users بمستخدم"),
+    (re.compile(r"/tmp/[^\s\"'<>|]*"), "مسار /tmp"),
+    (re.compile(r"[A-Za-z]:\\\\?Users\\\\?[A-Za-z0-9._-]+"), "مسار Users على ويندوز"),
+    (re.compile(r"\\\\Users\\\\[A-Za-z0-9._-]+"), "مسار Users على ويندوز"),
+]
+
+
+def privacy_scan(text):
+    """بيرجّع قائمة مسارات مطلقة فيها اسم مستخدم أو مجلد مؤقت."""
+    hits = []
+    for rx, label in PRIVACY_PATTERNS:
+        for m in rx.finditer(text):
+            hits.append(f"{label}: {m.group(0)}")
+    return hits
+
+
+def _norm(s):
+    return re.sub(r"[^a-z0-9\u0600-\u06ff]", "", str(s).lower())
+
+
+def _program_matches(app, key, program):
+    if not program:
+        return True
+    n = _norm(program)
+    if n in (_norm(app), _norm(key)):
+        return True
+    if _norm(key) in n or n in _norm(app):
+        return True
+    alias = GATE_ALIASES.get(key)
+    if alias and _norm(alias) in n:
+        return True
+    return False
+
+
+def list_reports(report_dir=GATE_DIR, local=False):
+    """أسماء ملفات التقارير في المجلد (محلي أو من الريبو)."""
+    if local:
+        try:
+            return sorted(os.listdir(report_dir))
+        except OSError:
+            return []
+    try:
+        data = json.loads(fetch(API + report_dir + "?ref=main",
+                                headers={"Accept": "application/vnd.github+json",
+                                         "Authorization": "Bearer " + os.environ.get("GITHUB_TOKEN", "")}))
+        return sorted(item["name"] for item in data if item.get("type") == "file")
+    except Exception:  # noqa: BLE001
+        return []
+
+
+def gate_report_paths(key, version, sha, report_dir=GATE_DIR):
+    """الأسماء المتوقعة لتقرير البوابة (بالبصمة، عشان أي ملف تاني مايلزمش)."""
+    return [f"{report_dir}/{key}-{version}-{sha}.json",
+            f"{report_dir}/{key}-{version}-{sha}.txt",
+            f"{report_dir}/{key}-{version}-{sha}.md"]
+
+
+def _candidates(key, version, sha, report_dir, local):
+    """كل الملفات اللي اسمها فيه النسخة والبصمة — مش شرط يبدأ بـprogram-key،
+    لأن البوابة بتسمّي البرنامج باسم تاني أحياناً (active-antivirus / virus-scanner)."""
+    tail = f"{version}-{sha}"
+    out = list(gate_report_paths(key, version, sha, report_dir))
+    for name in list_reports(report_dir, local):
+        if tail in name and name.lower().endswith((".json", ".txt", ".md")):
+            path = f"{report_dir}/{name}"
+            if path not in out:
+                out.append(path)
+    return out
+
+
+def parse_gate_report(raw):
+    """يقرا تقرير البوابة (شكل release-gate-report أو JSON بسيط أو نص).
+    بيرجّع (version, sha256, verdict, program) — verdict: pass / fail / unknown."""
+    text = raw.decode("utf-8", "replace") if isinstance(raw, bytes) else raw
+    body = text.strip()
+    version = sha = program = None
+    verdict = None
+    if body.startswith("{"):
+        try:
+            data = json.loads(body)
+        except Exception:  # noqa: BLE001
+            data = None
+        if isinstance(data, dict):
+            program = data.get("program_key") or data.get("program")
+            version = str(data.get("version") or "") or None
+            sha = str(data.get("setup_sha256") or data.get("sha256") or "").lower() or None
+            v = str(data.get("verdict") or data.get("result") or data.get("status") or "").strip().lower()
+            blocked = data.get("blocked")
+            counts = data.get("counts") or {}
+            bad_counts = 0
+            if isinstance(counts, dict):
+                for k, val in counts.items():
+                    kl = str(k).lower()
+                    if ("viol" in kl or "unsure" in kl or "fail" in kl
+                            or "مخالف" in kl or "متأكد" in kl) and isinstance(val, (int, float)):
+                        bad_counts += val
+            items_bad = 0
+            for item in (data.get("items") or []):
+                if isinstance(item, dict):
+                    st = str(item.get("status") or "").strip().lower()
+                    if st in ("fail", "failed", "✗", "unsure", "unknown", "مش متأكد"):
+                        items_bad += 1
+            viol = data.get("violations")
+            if v in ("pass", "ok", "✓", "success") and blocked is not True \
+                    and not bad_counts and not items_bad and not viol:
+                verdict = "pass"
+            elif v in ("fail", "✗", "failed", "blocked") or blocked is True \
+                    or bad_counts or items_bad or viol:
+                verdict = "fail"
+            else:
+                verdict = "unknown"
+    if verdict is None:
+        low = body.lower()
+        m = re.search(r'"?version"?\s*[:=]\s*"?([0-9][0-9.]*)', body) or \
+            re.search(r"(?:النسخة|الإصدار)\s*[:：]?\s*([0-9][0-9.]*)", body)
+        if m:
+            version = m.group(1)
+        m = re.search(r"\b([0-9a-fA-F]{64})\b", body)
+        if m:
+            sha = m.group(1).lower()
+        if "✗" in body or re.search(r"\bfail(ed)?\b", low) or "blocked" in low:
+            verdict = "fail"
+        elif "مش متأكد" in body or "غير حاسم" in body:
+            verdict = "unknown"
+        elif "✓" in body:
+            verdict = "pass"
+        else:
+            verdict = "unknown"
+    return version, sha, verdict, program
+
+
+def gate_check(app, key, version, sha, report_dir=GATE_DIR, local=False, privacy=True):
+    """(ok, message). ok=False معناها: مفيش نشر."""
+    if not version or not sha:
+        return False, f"{app}: مش عارف النسخة أو البصمة — مش هقدر أطابق تقرير بوابة"
+    base = GATE_BASELINE.get(key)
+    if base and _vt(version) <= _vt(base):
+        return True, f"{app}: خط أساس قبل شرط التقرير ({version})"
+    for path in _candidates(key, version, sha, report_dir, local):
+        try:
+            if local:
+                with open(path, "rb") as fh:
+                    raw = fh.read()
+            else:
+                raw = repo_file(path)
+        except Exception:  # noqa: BLE001
+            continue
+        rver, rsha, verdict, program = parse_gate_report(raw)
+        if rsha and rsha != sha:
+            return False, f"{app}: تقرير البوابة {path} بصمته {rsha[:12]} والمطلوب {sha[:12]} — منع"
+        if rver and _vt(rver) != _vt(version):
+            return False, f"{app}: تقرير البوابة {path} لنسخة {rver} والمطلوب {version} — منع"
+        if not _program_matches(app, key, program):
+            return False, f"{app}: تقرير البوابة {path} لبرنامج تاني ({program}) — منع"
+        if verdict != "pass":
+            return False, f"{app}: تقرير البوابة {path} حكمه {verdict} — منع"
+        if privacy:
+            leaks = privacy_scan(raw.decode("utf-8", "replace"))
+            if leaks:
+                return False, (f"{app}: تقرير البوابة {path} فيه مسار مكشوف — "
+                               f"{'; '.join(leaks[:3])} — ميروحش ريلز عامة، بلّغ البوابة")
+        return True, f"{app}: تقرير بوابة مطابق ({path})"
+    return False, (f"{app}: مفيش تقرير بوابة للنسخة {version} ({sha[:12]}) — "
+                   f"المطلوب {gate_report_paths(key, version, sha, report_dir)[0]}")
+
+
 UA = "Mozilla/5.0 (compatible; instinct-publish-check/1.0)"
 API = "https://api.github.com/repos/MR-Rimoon-Maher/app-releases/contents/"
 
@@ -121,11 +332,48 @@ def manifest_facts(body):
 
 
 def main():
+    argv = sys.argv[1:]
+    report_dir = GATE_DIR
+    only = None
+    local = False
+    if "--report-dir" in argv:
+        report_dir = argv[argv.index("--report-dir") + 1]
+    if "--only" in argv:
+        only = argv[argv.index("--only") + 1]
+    if "--local-reports" in argv:
+        local = True
+    if "--scan" in argv:
+        # فحص تقرير قبل ما يروح ريلز عامة: --scan <report-file>
+        path = argv[argv.index("--scan") + 1]
+        with open(path, "rb") as fh:
+            leaks = privacy_scan(fh.read().decode("utf-8", "replace"))
+        if leaks:
+            print(f"{BAD} {path}: فيه مسار مكشوف — " + "; ".join(leaks[:5]))
+            print("\nميروحش ريلز عامة: بلّغ البوابة تنضّف المسارات.")
+            return 1
+        print(f"{OK} {path}: مفيش مسارات مكشوفة")
+        return 0
+    if "--pre" in argv:
+        # نشر مرفوض من غير تقرير: --pre <key> <version> <setup-file>
+        i = argv.index("--pre")
+        key, version, setup = argv[i + 1], argv[i + 2], argv[i + 3]
+        app = next((a for a, _m, _l, _f, k in APPS if k == key), key)
+        with open(setup, "rb") as fh:
+            sha = hashlib.sha256(fh.read()).hexdigest()
+        ok, msg = gate_check(app, key, version, sha, report_dir, local or True)
+        print(f"{OK if ok else BAD} {msg}")
+        if not ok:
+            print("\nالنشر مرفوض: مفيش تقرير بوابة مطابق.")
+            return 1
+        print("\nالنشر مسموح: التقرير مطابق.")
+        return 0
     errors, warnings = [], []
     tags = newest_tags() if os.environ.get("GITHUB_TOKEN") else {}
     if not tags:
         warnings.append("من غير GITHUB_TOKEN مش بقدر أقارن المانيفست بأحدث تاج ريلز — الفحص ناقص")
     for app, manifest, latest_files, form, relkey in APPS:
+        if only and relkey != only:
+            continue
         if not os.environ.get("GITHUB_TOKEN") and not WARNED:
             print(f"{WARN} من غير GITHUB_TOKEN: الفحص بيقرا raw، وممكن يقرا نسخة قديمة لحد ٥ دقايق.\n")
             WARNED = True
@@ -135,6 +383,10 @@ def main():
             errors.append(f"{app}: المانيفست {manifest} مش مقروء ({exc})")
             continue
         print(f"{app}: manifest {mver or '?'} {msha[:12] if msha else '?'}")
+        gok, gmsg = gate_check(app, relkey, mver, msha, report_dir, local)
+        print(f"  {OK if gok else BAD} {gmsg}")
+        if not gok:
+            errors.append(gmsg)
         if tags and mver and relkey in tags and _vt(tags[relkey]) != _vt(mver):
             errors.append(f"{app}: المانيفست {mver} وأحدث ريلز {tags[relkey]} — التطبيق مش هيعرض التحديث")
             print(f"  {BAD} manifest {mver} < newest release {tags[relkey]}")
