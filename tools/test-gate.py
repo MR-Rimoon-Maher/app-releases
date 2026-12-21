@@ -36,9 +36,9 @@ def gate_schema(**over):
         "published_version": "1.0.10", "setup_file": "DriverManagerSetup-1.0.11.exe",
         "setup_sha256": SHA, "setup_size": 223931,
         "verdict": "pass", "verdict_ar": "✓ سليم", "blocked": False,
-        "counts": {"pass": 31, "violation": 0, "unsure": 0, "na": 3, "manual": 0, "uncovered": 0},
-        "notes": 0,
-        "items": [{"rule": "R-01", "status": "pass", "message": "ok", "evidence": "app.xaml.cs:12"}],
+        "counts": {"pass": 31, "fail": 0, "unknown": 0, "na": 3, "manual": 0, "uncovered": 0},
+        "notes": {"fail": 0, "unknown": 0},
+        "items": [{"rule": "R-01", "verdict": "pass", "msg": "ok", "where": "app.xaml.cs:12"}],
     }
     data.update(over)
     return json.dumps(data, ensure_ascii=False)
@@ -59,27 +59,32 @@ case("مفيش تقرير خالص", False, {})
 case("تقرير مطابق", True, {fn(KEY, VER, SHA): simple()})
 case("تقرير البوابة بشكلها الحقيقي", True, {fn(KEY, VER, SHA): gate_schema()})
 case("تقرير البوابة: فيه «مش متأكد»", False,
-     {fn(KEY, VER, SHA): gate_schema(counts={"pass": 29, "violation": 0, "unsure": 2})})
+     {fn(KEY, VER, SHA): gate_schema(counts={"pass": 29, "fail": 0, "unknown": 2})})
 case("تقرير البوابة: بند حالته مش متأكد", False,
-     {fn(KEY, VER, SHA): gate_schema(items=[{"rule": "R-14", "status": "unsure"}])})
+     {fn(KEY, VER, SHA): gate_schema(items=[{"rule": "R-14", "verdict": "unknown"}])})
 case("تقرير البوابة: بند unsure وcounts كلها أصفار", False,
-     {fn(KEY, VER, SHA): gate_schema(counts={"pass": 30, "violation": 0, "unsure": 0},
-                                     items=[{"rule": "R-14", "status": "unsure",
-                                             "message": "محتاج تشغيل على ويندوز"}])})
+     {fn(KEY, VER, SHA): gate_schema(counts={"pass": 30, "fail": 0, "unknown": 0},
+                                     items=[{"rule": "R-14", "verdict": "unknown",
+                                             "msg": "محتاج تشغيل على ويندوز"}])})
 case("تقرير البوابة: بند R-17 حالته مش متأكد", False,
-     {fn(KEY, VER, SHA): gate_schema(counts={"pass": 30, "violation": 0, "unsure": 0},
-                                     items=[{"rule": "R-17", "status": "unsure"}])})
+     {fn(KEY, VER, SHA): gate_schema(counts={"pass": 30, "fail": 0, "unknown": 0},
+                                     items=[{"rule": "R-17", "status_ar": "مش متأكد"}])})
+case("تقرير البوابة: notes فيها unknown وcounts أصفار", False,
+     {fn(KEY, VER, SHA): gate_schema(counts={"pass": 30, "fail": 0, "unknown": 0},
+                                     notes={"fail": 0, "unknown": 1})})
+case("اسم الملف مالوش بصمة، والبصمة جوه الملف هي المرجع", True,
+     {f"{KEY}-{VER}-report-973d4a81.json": gate_schema()})
 case("تقرير البوابة: ناقص setup_sha256", False,
      {fn(KEY, VER, SHA): gate_schema(setup_sha256=None)})
 case("تقرير البوابة: ناقص program", False,
      {fn(KEY, VER, SHA): gate_schema(program=None)})
 case("تقرير البوابة: ناقص version", False,
      {fn(KEY, VER, SHA): gate_schema(version=None)})
-case("تقرير البوابة: blocked", False, {fn(KEY, VER, SHA): gate_schema(blocked=True)})
+case("تقرير البوابة: blocked", False, {fn(KEY, VER, SHA): gate_schema(blocked=True, verdict="fail", verdict_ar="✗ متوقف")})
 case("تقرير البوابة: حكمه ✗", False, {fn(KEY, VER, SHA): gate_schema(verdict="fail")})
 case("تقرير البوابة: مسار /tmp جواه", False,
      {fn(KEY, VER, SHA): gate_schema(items=[{"rule": "R-01", "status": "pass",
-                                             "evidence": "/tmp/build/setup.exe:1"}])})
+                                             "where": "/tmp/build/setup.exe:1"}])})
 case("تقرير البوابة: مسار /home باسم مستخدم", False,
      {fn(KEY, VER, SHA): gate_schema(setup_file="/home/rimoon/build/x.exe")})
 case("تقرير لبصمة تانية", False, {fn(KEY, VER, OTHER): simple(setup_sha256=OTHER)})

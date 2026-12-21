@@ -154,26 +154,33 @@ def gate_report_paths(key, version, sha, report_dir=GATE_DIR):
 
 
 def _candidates(key, version, sha, report_dir, local):
-    """كل الملفات اللي اسمها فيه النسخة والبصمة — مش شرط يبدأ بـprogram-key،
-    لأن البوابة بتسمّي البرنامج باسم تاني أحياناً (active-antivirus / virus-scanner)."""
+    """كل ملف تقرير في المجلد، وأولهم اللي اسمه فيه النسخة والبصمة.
+    البصمة اللي جوه الملف هي المرجع — الاسم سهل يتغيّر."""
     tail = f"{version}-{sha}"
-    out = list(gate_report_paths(key, version, sha, report_dir))
+    named = list(gate_report_paths(key, version, sha, report_dir))
+    out = list(named)
     for name in list_reports(report_dir, local):
-        if tail in name and name.lower().endswith((".json", ".txt", ".md")):
-            path = f"{report_dir}/{name}"
-            if path not in out:
-                out.append(path)
+        if not name.lower().endswith((".json", ".txt", ".md")):
+            continue
+        path = f"{report_dir}/{name}"
+        if path in out:
+            continue
+        if tail in name:
+            out.insert(0, path)  # الاسم مطابق = أول واحد
+        else:
+            out.append(path)
     return out
+
+
+BAD_ITEM_STATUS = {"fail", "failed", "✗", "unsure", "unknown", "مش متأكد", "متوقف", "مخالفة"}
 
 
 def parse_gate_report(raw):
     """يقرا تقرير البوابة (شكل release-gate-report أو JSON بسيط أو نص).
-    بيرجّع dict: version, sha256, verdict (pass/fail/unknown), program, schema.
-    schema=None معناها تقرير مش بشكل البوابة (نص أو JSON بسيط)."""
+    بيرجّع dict: version, sha256, verdict (pass/fail/unknown), program, schema."""
     text = raw.decode("utf-8", "replace") if isinstance(raw, bytes) else raw
     body = text.strip()
-    version = sha = program = None
-    schema = None
+    version = sha = program = schema = None
     verdict = None
     if body.startswith("{"):
         try:
@@ -187,26 +194,31 @@ def parse_gate_report(raw):
             sha = str(data.get("setup_sha256") or data.get("sha256") or "").lower() or None
             v = str(data.get("verdict") or data.get("result") or data.get("status") or "").strip().lower()
             blocked = data.get("blocked")
-            counts = data.get("counts") or {}
+            # العدادات: أي مفتاح معناه مخالفة أو «مش متأكد» لازم يكون صفر
             bad_counts = 0
-            if isinstance(counts, dict):
-                for k, val in counts.items():
+            counts = data.get("counts")
+            for source in (counts, data.get("notes")):
+                if not isinstance(source, dict):
+                    continue
+                for k, val in source.items():
                     kl = str(k).lower()
-                    if ("viol" in kl or "unsure" in kl or "fail" in kl
+                    if ("fail" in kl or "viol" in kl or "unsure" in kl or "unknown" in kl
                             or "مخالف" in kl or "متأكد" in kl) and isinstance(val, (int, float)):
                         bad_counts += val
-            items_bad = 0
+            bad_items = 0
             for item in (data.get("items") or []):
-                if isinstance(item, dict):
-                    st = str(item.get("status") or "").strip().lower()
-                    if st in ("fail", "failed", "✗", "unsure", "unknown", "مش متأكد"):
-                        items_bad += 1
+                if not isinstance(item, dict):
+                    continue
+                st = str(item.get("status") or item.get("verdict")
+                         or item.get("status_ar") or "").strip().lower()
+                if any(b in st for b in BAD_ITEM_STATUS):
+                    bad_items += 1
             viol = data.get("violations")
             if v in ("pass", "ok", "✓", "success") and blocked is not True \
-                    and not bad_counts and not items_bad and not viol:
+                    and not bad_counts and not bad_items and not viol:
                 verdict = "pass"
             elif v in ("fail", "✗", "failed", "blocked") or blocked is True \
-                    or bad_counts or items_bad or viol:
+                    or bad_counts or bad_items or viol:
                 verdict = "fail"
             else:
                 verdict = "unknown"
@@ -232,12 +244,13 @@ def parse_gate_report(raw):
 
 
 def gate_check(app, key, version, sha, report_dir=GATE_DIR, local=False, privacy=True):
-    """(ok, message). ok=False معناها: مفيش نشر."""
+    """(ok, message). ok=False معناها: مفيش نشر.
+    البصمة اللي جوه التقرير هي اللي بتربطه بالملف؛ الاسم مش حجّة."""
     if not version or not sha:
         return False, f"{app}: مش عارف النسخة أو البصمة — مش هقدر أطابق تقرير بوابة"
     base = GATE_BASELINE.get(key)
-    if base and _vt(version) <= _vt(base):
-        return True, f"{app}: خط أساس قبل شرط التقرير ({version})"
+    best = None  # أقرب سبب رفض: تقرير بيتكلم عن نفس الملف
+    about_this_file = 0
     for path in _candidates(key, version, sha, report_dir, local):
         try:
             if local:
@@ -249,27 +262,38 @@ def gate_check(app, key, version, sha, report_dir=GATE_DIR, local=False, privacy
             continue
         rep = parse_gate_report(raw)
         rver, rsha, verdict, program = rep["version"], rep["sha256"], rep["verdict"], rep["program"]
+        about_this_file = 1 if (rsha and rsha == sha) else 0
         if rep["schema"]:
-            # تقرير بشكله الرسمي: كل حقل لازم يكون موجود. الناقص = رفض، مش تعدية.
             missing = [f for f, v in (("version", rver), ("setup_sha256", rsha),
                                       ("program", program), ("verdict", verdict)) if not v]
             if missing:
-                return False, (f"{app}: تقرير البوابة {path} ناقص حقول {missing} — "
-                               f"الشكل مش مطابق، بلّغ البوابة (مش هعدّيه)")
-        if rsha and rsha != sha:
-            return False, f"{app}: تقرير البوابة {path} بصمته {rsha[:12]} والمطلوب {sha[:12]} — منع"
+                reason = (f"{app}: تقرير البوابة {path} ناقص حقول {missing} — "
+                          f"الشكل مش مطابق، بلّغ البوابة (مش هعدّيه)")
+                if about_this_file and best is None:
+                    best = reason
+                continue
+        if rsha and not about_this_file:
+            continue  # تقرير عن ملف تاني — مش دليل على ده
         if rver and _vt(rver) != _vt(version):
-            return False, f"{app}: تقرير البوابة {path} لنسخة {rver} والمطلوب {version} — منع"
+            continue  # تقرير عن نسخة تانية
         if not _program_matches(app, key, program):
-            return False, f"{app}: تقرير البوابة {path} لبرنامج تاني ({program}) — منع"
+            best = best or f"{app}: تقرير البوابة {path} لبرنامج تاني ({program}) — منع"
+            continue
         if verdict != "pass":
-            return False, f"{app}: تقرير البوابة {path} حكمه {verdict} — منع"
+            best = best or (f"{app}: تقرير البوابة {path} حكمه {verdict} "
+                            f"(blocked/counts/items) — منع")
+            continue
         if privacy:
             leaks = privacy_scan(raw.decode("utf-8", "replace"))
             if leaks:
-                return False, (f"{app}: تقرير البوابة {path} فيه مسار مكشوف — "
-                               f"{'; '.join(leaks[:3])} — ميروحش ريلز عامة، بلّغ البوابة")
+                best = best or (f"{app}: تقرير البوابة {path} فيه مسار مكشوف — "
+                                f"{'; '.join(leaks[:3])} — ميروحش ريلز عامة، بلّغ البوابة")
+                continue
         return True, f"{app}: تقرير بوابة مطابق ({path})"
+    if best:
+        return False, best
+    if base and _vt(version) <= _vt(base):
+        return True, f"{app}: خط أساس قبل شرط التقرير ({version})"
     return False, (f"{app}: مفيش تقرير بوابة للنسخة {version} ({sha[:12]}) — "
                    f"المطلوب {gate_report_paths(key, version, sha, report_dir)[0]}")
 
