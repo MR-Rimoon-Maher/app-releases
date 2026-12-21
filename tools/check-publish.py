@@ -341,8 +341,10 @@ def repo_file(path):
 
 
 def newest_tags():
-    """أحدث تاج لكل برنامج من الـAPI (مش raw)، عشان نقارن المانيفست بالمنشور الحقيقي."""
+    """أحدث تاج لكل برنامج من الـAPI (مش raw)، عشان نقارن المانيفست بالمنشور الحقيقي.
+    وبيرجّع كمان بصمات أصول الريلز، عشان نتأكد إن الأصل المنشور هو نفسه اللي في المانيفست."""
     tags = {}
+    assets = {}
     for page in (1, 2, 3):
         data = json.loads(fetch(
             "https://api.github.com/repos/MR-Rimoon-Maher/app-releases/releases?per_page=100&page=%d" % page,
@@ -357,7 +359,11 @@ def newest_tags():
             key, ver = m.group(1), m.group(2)
             if key not in tags or _vt(ver) > _vt(tags[key]):
                 tags[key] = ver
-    return tags
+            for asset in rel.get("assets") or []:
+                dig = (asset.get("digest") or "").lower()
+                if dig.startswith("sha256:"):
+                    assets.setdefault(key, {})[ver] = dig.split(":", 1)[1]
+    return tags, assets
 
 
 def _vt(v):
@@ -412,7 +418,7 @@ def main():
         print("\nالنشر مسموح: التقرير مطابق.")
         return 0
     errors, warnings = [], []
-    tags = newest_tags() if os.environ.get("GITHUB_TOKEN") else {}
+    tags, rel_assets = newest_tags() if os.environ.get("GITHUB_TOKEN") else ({}, {})
     if not tags:
         warnings.append("من غير GITHUB_TOKEN مش بقدر أقارن المانيفست بأحدث تاج ريلز — الفحص ناقص")
     for app, manifest, latest_files, form, relkey in APPS:
@@ -427,6 +433,17 @@ def main():
             errors.append(f"{app}: المانيفست {manifest} مش مقروء ({exc})")
             continue
         print(f"{app}: manifest {mver or '?'} {msha[:12] if msha else '?'}")
+        if mver and msha and relkey in rel_assets:
+            asha = rel_assets[relkey].get(mver)
+            if asha and asha != msha:
+                msg = (f"{app}: الأصل المنشور {mver} بصمته {asha[:12]} والمانيفست {msha[:12]} — "
+                       f"اللي بيتحمّل مش اللي التطبيق بيتأكد منه")
+                errors.append(msg)
+                print(f"  {BAD} {msg}")
+            elif asha:
+                print(f"  {OK} الأصل المنشور {mver} = المانيفست")
+            else:
+                warnings.append(f"{app}: مفيش أصل منشور للنسخة {mver} (أو من غير بصمة) — مش قادر أقارن")
         gok, gmsg = gate_check(app, relkey, mver, msha, report_dir, local)
         print(f"  {OK if gok else BAD} {gmsg}")
         if not gok:

@@ -1,0 +1,211 @@
+#!/usr/bin/env python3
+"""سلسلة النشر: المانيفست = الأصل اللي في الريل = السيتاب اللي في دروبكس.
+
+الاستخدام:
+    python3 tools/verify-chain.py --key youtube-tools
+    python3 tools/verify-chain.py --all
+
+بيقرا:  GITHUB_TOKEN · ملف مفتاح دروبكس · ملف اعتماد دروبكس
+        (DBX_APP_KEY_FILE / DBX_CRED_FILE، أو الافتراضي /tmp/pub/dbx_key و/tmp/pub/dbx_cred.json)
+
+الخروج: 0 لو السلسلة سليمة · 1 لو حلقة مكسورة.
+"""
+import base64
+import hashlib
+import json
+import os
+import sys
+import urllib.parse
+import urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import importlib.util
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+spec = importlib.util.spec_from_file_location("cp", os.path.join(HERE, "check-publish.py"))
+cp = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(cp)
+
+OK, BAD, WARN = cp.OK, cp.BAD, cp.WARN
+API = cp.API
+TAGS_API = "https://api.github.com/repos/MR-Rimoon-Maher/app-releases/releases?per_page=100&page=%d"
+
+# relkey -> (مجلد دروبكس، بادئة اسم السيتاب)
+DROPBOX = {
+    "windows-cleaner": ("Windows Cleaner", "WindowsCleanerSetup-"),
+    "text-editor": ("محرر النصوص", "TextEditor-Setup-"),
+    "knowledgequest": ("كنوز المعرفة", "KnowledgeQuestSetup-"),
+    "knowledgequest-android": ("كنوز المعرفة", "KnowledgeQuest-Android-"),
+    "orthodox-quiz": ("المسابقة الأرثوذكسية", "OrthodoxQuizSetup-"),
+    "orthodox-quiz-android": ("المسابقة الأرثوذكسية", "OrthodoxQuiz-Android-"),
+    "qanawati-android": ("قنواتي", "Qanawati-"),
+    "isocustomizer": ("معدل الأيزو", "ISOCustomizerSetup-"),
+    "usb-doctor": ("دكتور الفلاشة", "USBDoctorSetup-"),
+    "contacts-cleaner": ("منظف جهات الاتصال", "ContactsCleanerSetup-"),
+    "vision-assistant": ("مساعد الرؤية", "VisionAssistant-"),
+    "vision-assistant-jieshuo": ("مساعد الرؤية", "VisionAssistant-JieShuo-"),
+    "youtube-tools": ("أدوات يوتيوب", "YouTubeToolsSetup-"),
+    "youtube-tools-android": ("أدوات يوتيوب", "YouTubeTools-Android-"),
+    "download-manager": ("مدير التحميل", "DownloadManagerSetup-"),
+    "iphone-companion": ("برنامج الآيفون على الويندوز", "iPhoneCompanion-Setup-"),
+    "virus-scanner": ("مضاد الفيروسات النشط", "ActiveAntivirusSetup-"),
+    "media-player": ("مشغل الوسائط", "MediaPlayerSetup-"),
+    "channel-updater": ("برنامج قنوات الريسيفر", "ChannelUpdaterSetup-"),
+    "al-rawi": ("الراوي", "Al-Rawi-Setup-"),
+    "driver-manager": ("مدير التعريفات", "DriverManagerSetup-"),
+}
+
+GH_TOKEN = os.environ.get("GITHUB_TOKEN", "")
+DBX_KEY_FILE = os.environ.get("DBX_APP_KEY_FILE", "/tmp/pub/dbx_key")
+DBX_CRED_FILE = os.environ.get("DBX_CRED_FILE", "/tmp/pub/dbx_cred.json")
+
+
+def gh(url):
+    req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json",
+                                              "Authorization": "Bearer " + GH_TOKEN,
+                                              "User-Agent": "instinct-verify-chain"})
+    return json.loads(urllib.request.urlopen(req, timeout=60).read())
+
+
+def release_assets(relkey, version):
+    """كل أصول الريل للنسخة دي: [(اسم، بصمة)] — فيها السيتاب وتقرير البوابة."""
+    for page in (1, 2, 3):
+        data = gh(TAGS_API % page)
+        if not data:
+            break
+        for rel in data:
+            tag = rel["tag_name"]
+            if not tag.startswith(relkey):
+                continue
+            if not (tag.endswith("-" + version) or tag == version):
+                continue
+            out = []
+            for asset in rel.get("assets") or []:
+                dig = (asset.get("digest") or "").lower()
+                if dig.startswith("sha256:"):
+                    out.append((asset.get("name"), dig.split(":", 1)[1]))
+            return out
+    return []
+
+
+class Dropbox:
+    def __init__(self):
+        self.key = open(DBX_KEY_FILE).read().strip()
+        self.cred = json.load(open(DBX_CRED_FILE))
+        data = urllib.parse.urlencode({"grant_type": "refresh_token",
+                                       "refresh_token": self.cred["refresh_token"]}).encode()
+        auth = base64.b64encode(f'{self.key}:{self.cred["app_secret"]}'.encode()).decode()
+        req = urllib.request.Request("https://api.dropboxapi.com/oauth2/token", data=data,
+                                     headers={"Authorization": "Basic " + auth})
+        self.tok = json.loads(urllib.request.urlopen(req, timeout=60).read())["access_token"]
+
+    def _call(self, url, arg=None, body=None, content=False):
+        hdr = {"Authorization": "Bearer " + self.tok}
+        if arg is not None:
+            hdr["Dropbox-API-Arg"] = json.dumps(arg, ensure_ascii=True)
+        if content:
+            hdr["Content-Type"] = "application/octet-stream"
+        elif body is not None:
+            hdr["Content-Type"] = "application/json"
+        req = urllib.request.Request(url, data=body, headers=hdr, method="POST")
+        return urllib.request.urlopen(req, timeout=180).read()
+
+    def ls(self, path):
+        r = json.loads(self._call("https://api.dropboxapi.com/2/files/list_folder",
+                                  body=json.dumps({"path": path, "limit": 2000}).encode()))
+        out = r["entries"]
+        while r.get("has_more"):
+            r = json.loads(self._call("https://api.dropboxapi.com/2/files/list_folder/continue",
+                                      body=json.dumps({"cursor": r["cursor"]}).encode()))
+            out += r["entries"]
+        return out
+
+    def sha256(self, path):
+        b = self._call("https://content.dropboxapi.com/2/files/download", arg={"path": path})
+        return hashlib.sha256(b).hexdigest(), len(b)
+
+
+def check(key, dbx, manifest_cache):
+    app = next((a for a, _m, _l, _f, k in cp.APPS if k == key), key)
+    manifest = next((m for a, m, _l, _f, k in cp.APPS if k == key), None)
+    if manifest is None:
+        return False, f"{key}: مش في جدول APPS"
+    if manifest not in manifest_cache:
+        manifest_cache[manifest] = cp.repo_file(manifest)
+    msha, mver = cp.manifest_facts(manifest_cache[manifest])
+    if not mver or not msha:
+        return False, f"{app}: المانيفست مش مقروء"
+    lines = [f"{app} {mver} — المانيفست {msha[:12]}"]
+    ok = True
+
+    assets = release_assets(key, mver)
+    setups = [(n, d) for n, d in assets if str(n).lower().endswith((".exe", ".apk", ".ppk", ".zip"))]
+    if not setups:
+        lines.append(f"  {WARN} مفيش أصل سيتاب في الريل للنسخة {mver}")
+    elif any(d == msha for _n, d in setups):
+        name = next(n for n, d in setups if d == msha)
+        lines.append(f"  {OK} الريل: {name} = المانيفست")
+    else:
+        ok = False
+        name, dig = setups[0]
+        lines.append(f"  {BAD} الريل: {name} بصمته {dig[:12]} ≠ المانيفست {msha[:12]}")
+    others = [n for n, _d in assets if n not in dict(setups)]
+    if others:
+        lines.append(f"  {OK} الريل: ومعاه {', '.join(others)}")
+
+    if key not in DROPBOX:
+        lines.append(f"  {WARN} مفيش مجلد دروبكس مسجّل للبرنامج ده")
+        return ok, "\n".join(lines)
+    folder, prefix = DROPBOX[key]
+    path = "/Instinct/" + folder
+    try:
+        files = [e for e in dbx.ls(path) if e.get(".tag") == "file"]
+    except Exception as exc:  # noqa: BLE001
+        return False, "\n".join(lines + [f"  {BAD} دروبكس: مش قادر أقرا {path} ({exc})"])
+    setups = [f["name"] for f in files if f["name"].startswith(prefix) and f["name"].endswith((".exe", ".apk", ".ppk"))]
+    want = [n for n in setups if mver in n]
+    if not want:
+        ok = False
+        lines.append(f"  {BAD} دروبكس: مفيش {prefix}{mver}… في {folder} (الموجود: {setups})")
+    else:
+        for name in want:
+            dsha, size = dbx.sha256(f"{path}/{name}")
+            if dsha != msha:
+                ok = False
+                lines.append(f"  {BAD} دروبكس: {name} ({size}) بصمته {dsha[:12]} ≠ المانيفست {msha[:12]}")
+            else:
+                lines.append(f"  {OK} دروبكس: {name} ({size}) = المانيفست")
+        extra = [n for n in setups if n not in want]
+        if extra:
+            lines.append(f"  {WARN} دروبكس: نسخ تانية في نفس المجلد — {extra}")
+    return ok, "\n".join(lines)
+
+
+def main():
+    argv = sys.argv[1:]
+    if not GH_TOKEN:
+        print("GITHUB_TOKEN مطلوب", file=sys.stderr)
+        return 2
+    if "--all" in argv:
+        keys = [k for _a, _m, _l, _f, k in cp.APPS if k in DROPBOX]
+    elif "--key" in argv:
+        keys = [argv[argv.index("--key") + 1]]
+    else:
+        print(__doc__)
+        return 2
+    dbx = Dropbox()
+    cache, bad = {}, 0
+    for key in keys:
+        ok, text = check(key, dbx, cache)
+        print(text)
+        bad += 0 if ok else 1
+    print()
+    if bad:
+        print(f"السلسلة مكسورة في {bad} برنامج.")
+        return 1
+    print("السلسلة سليمة: المانيفست = الريل = دروبكس.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
