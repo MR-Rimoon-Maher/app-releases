@@ -168,10 +168,12 @@ def _candidates(key, version, sha, report_dir, local):
 
 def parse_gate_report(raw):
     """يقرا تقرير البوابة (شكل release-gate-report أو JSON بسيط أو نص).
-    بيرجّع (version, sha256, verdict, program) — verdict: pass / fail / unknown."""
+    بيرجّع dict: version, sha256, verdict (pass/fail/unknown), program, schema.
+    schema=None معناها تقرير مش بشكل البوابة (نص أو JSON بسيط)."""
     text = raw.decode("utf-8", "replace") if isinstance(raw, bytes) else raw
     body = text.strip()
     version = sha = program = None
+    schema = None
     verdict = None
     if body.startswith("{"):
         try:
@@ -179,6 +181,7 @@ def parse_gate_report(raw):
         except Exception:  # noqa: BLE001
             data = None
         if isinstance(data, dict):
+            schema = data.get("schema")
             program = data.get("program_key") or data.get("program")
             version = str(data.get("version") or "") or None
             sha = str(data.get("setup_sha256") or data.get("sha256") or "").lower() or None
@@ -224,7 +227,8 @@ def parse_gate_report(raw):
             verdict = "pass"
         else:
             verdict = "unknown"
-    return version, sha, verdict, program
+    return {"version": version, "sha256": sha, "verdict": verdict,
+            "program": program, "schema": schema}
 
 
 def gate_check(app, key, version, sha, report_dir=GATE_DIR, local=False, privacy=True):
@@ -243,7 +247,15 @@ def gate_check(app, key, version, sha, report_dir=GATE_DIR, local=False, privacy
                 raw = repo_file(path)
         except Exception:  # noqa: BLE001
             continue
-        rver, rsha, verdict, program = parse_gate_report(raw)
+        rep = parse_gate_report(raw)
+        rver, rsha, verdict, program = rep["version"], rep["sha256"], rep["verdict"], rep["program"]
+        if rep["schema"]:
+            # تقرير بشكله الرسمي: كل حقل لازم يكون موجود. الناقص = رفض، مش تعدية.
+            missing = [f for f, v in (("version", rver), ("setup_sha256", rsha),
+                                      ("program", program), ("verdict", verdict)) if not v]
+            if missing:
+                return False, (f"{app}: تقرير البوابة {path} ناقص حقول {missing} — "
+                               f"الشكل مش مطابق، بلّغ البوابة (مش هعدّيه)")
         if rsha and rsha != sha:
             return False, f"{app}: تقرير البوابة {path} بصمته {rsha[:12]} والمطلوب {sha[:12]} — منع"
         if rver and _vt(rver) != _vt(version):

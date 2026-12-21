@@ -62,6 +62,19 @@ case("تقرير البوابة: فيه «مش متأكد»", False,
      {fn(KEY, VER, SHA): gate_schema(counts={"pass": 29, "violation": 0, "unsure": 2})})
 case("تقرير البوابة: بند حالته مش متأكد", False,
      {fn(KEY, VER, SHA): gate_schema(items=[{"rule": "R-14", "status": "unsure"}])})
+case("تقرير البوابة: بند unsure وcounts كلها أصفار", False,
+     {fn(KEY, VER, SHA): gate_schema(counts={"pass": 30, "violation": 0, "unsure": 0},
+                                     items=[{"rule": "R-14", "status": "unsure",
+                                             "message": "محتاج تشغيل على ويندوز"}])})
+case("تقرير البوابة: بند R-17 حالته مش متأكد", False,
+     {fn(KEY, VER, SHA): gate_schema(counts={"pass": 30, "violation": 0, "unsure": 0},
+                                     items=[{"rule": "R-17", "status": "unsure"}])})
+case("تقرير البوابة: ناقص setup_sha256", False,
+     {fn(KEY, VER, SHA): gate_schema(setup_sha256=None)})
+case("تقرير البوابة: ناقص program", False,
+     {fn(KEY, VER, SHA): gate_schema(program=None)})
+case("تقرير البوابة: ناقص version", False,
+     {fn(KEY, VER, SHA): gate_schema(version=None)})
 case("تقرير البوابة: blocked", False, {fn(KEY, VER, SHA): gate_schema(blocked=True)})
 case("تقرير البوابة: حكمه ✗", False, {fn(KEY, VER, SHA): gate_schema(verdict="fail")})
 case("تقرير البوابة: مسار /tmp جواه", False,
