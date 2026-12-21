@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.6.0",
-  "apkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.6.0/VisionAssistant-1.6.0.apk",
-  "sha256": "cc310a11a84ca926c14c336dd7deb92a0fba2fdc0124cfff0896f22f0f7b5048",
-  "notesAr": "الجديد في 1.6.0: أول ما التطبيق يفتح بيقول ويعرض: لو في أي مشكلة كلم المطور على واتساب +201228114668. وتحت السطر بقى فيه زرارين: «صفحة عيون التقنية» و«رقم المطور على واتساب».",
-  "notesEn": "New in 1.6.0: as soon as the app opens it says and shows: if anything is wrong, call the developer on WhatsApp +201228114668. Under that line there are now two buttons: the Ayon Al-Taqnia page and the developer WhatsApp number."
+  "versionCode": 11,
+  "versionName": "1.6.1",
+  "apkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.6.1/VisionAssistant-1.6.1.apk",
+  "sha256": "246d3345ebd5243a5e5e488d4d23879bd3a574a04b7a41010856eb3aae81fb7a",
+  "notesAr": "الجديد في 1.6.1: زرار «عن البرنامج» جنب زرار الواتساب، وفيه الإصدار وسطر المطور والرقم ولينك صفحة عيون التقنية، والسطر بيتقال بالـTTS لما تفتح النافذة. وعلامة اتجاه قبل الرقم وبعده عشان الـ+ ما يقفزش.",
+  "notesEn": "New in 1.6.1: an About button beside the WhatsApp button, showing the version, the developer line, the number and the Ayon Al-Taqnia page link, read aloud by TTS when the window opens; directional marks before and after the number keep the + in place."
 }
