@@ -1,0 +1,356 @@
+{
+  "schema": "release-gate-report/1",
+  "gate_version": "2026.12.25",
+  "program": "knowledge-quest",
+  "program_name_ar": "كنوز المعرفة",
+  "version": "1.0.25",
+  "verdict": "pass",
+  "blocked": false,
+  "counts": {
+    "pass": 26,
+    "fail": 0,
+    "unknown": 0,
+    "na": 5,
+    "manual": 16,
+    "uncovered": 5,
+    "static": 2
+  },
+  "coverage": "28/54",
+  "evidence": "run+static",
+  "setup_sha256": "464308748755975011acca15583cba45fc960416fd89521f0e59c02e35dd1db5",
+  "setup_size": 498600,
+  "exe_sha256": "0c97f588a3e088164a7a11806f64b7d54f75d5c91ce3d22b47a91a00f8e8d11b",
+  "exe_size": 1562624,
+  "a11y_report_sha256": "95988f6cc3251b28ffaf342135d4bdf9ebca422b7ab9fff5f059b3d80bfafcf6",
+  "items": [
+    {
+      "rule": "R-54",
+      "verdict": "pass",
+      "message": "مفيش اسم شخص في أي نص بيطلع للناس",
+      "where": ""
+    },
+    {
+      "rule": "R-01",
+      "verdict": "pass",
+      "message": "التثبيت جوه Rimoon Programs",
+      "where": "knowledgequest/win/KnowledgeQuest.nsi:11"
+    },
+    {
+      "rule": "R-02",
+      "verdict": "manual",
+      "message": "ملف setup.exe واحد من غير ZIP، وفيه واجهة تثبيت: اختيار اختصار سطح المكتب ولغة البرنامج",
+      "where": "واجهة التثبيت محتاجة ويندوز حقيقي"
+    },
+    {
+      "rule": "R-03",
+      "verdict": "manual",
+      "message": "زرار Finish يقفل نافذة الإعداد تمامًا ويفتح البرنامج، ومايفضلش أي نافذة محتاجة Close",
+      "where": "إنهاء التثبيت وفتح البرنامج محتاج ويندوز حقيقي"
+    },
+    {
+      "rule": "R-04",
+      "verdict": "pass",
+      "message": "في مصدر إصدار خارجي (VerPath) وفي مقارنة نسخ (CheckForUpdates)، وبيوصل للتنزيل والتثبيت",
+      "where": "knowledgequest/win/src/Prefs.cs:99 + knowledgequest/win/src/MainForm.cs:1625"
+    },
+    {
+      "rule": "R-05",
+      "verdict": "pass",
+      "message": "في مقارنة نسخ بتوصل لآخر إصدار (CheckForUpdates)",
+      "where": "knowledgequest/win/src/MainForm.cs:1625"
+    },
+    {
+      "rule": "R-06",
+      "verdict": "pass",
+      "message": "في مصدر إصدار خارجي (VerPath) وفي مقارنة نسخ (CheckForUpdates)، وبيوصل للتنزيل والتثبيت",
+      "where": "knowledgequest/win/src/Prefs.cs:99 + knowledgequest/win/src/MainForm.cs:1625"
+    },
+    {
+      "rule": "R-07",
+      "verdict": "pass",
+      "message": "في شاشة جديد بتتعرض لما النسخة تتغير",
+      "where": "knowledgequest/win/src/Prefs.cs:102"
+    },
+    {
+      "rule": "R-08",
+      "verdict": "pass",
+      "message": "مفيش كلمة «تجريبي»",
+      "where": ""
+    },
+    {
+      "rule": "R-09",
+      "verdict": "manual",
+      "message": "الوضع الفاتح والغامق في كل جزء من البرنامج، ولو الوضع غامق مفيش أي شاشة فاتحة",
+      "where": "إن الوضع الغامق بيغطي كل شاشة حكم بالعين"
+    },
+    {
+      "rule": "R-10",
+      "verdict": "manual",
+      "message": "رأس القائمة والشريط الفاضي والفواصل كلها بالوضع الغامق، مش جسم الشاشة بس",
+      "where": "لون رأس القائمة والفواصل حكم بالعين"
+    },
+    {
+      "rule": "R-11",
+      "verdict": "pass",
+      "message": "ALT+T معلن بـShortcutKeys ومفيش معالج مخصص لنفس المفتاح",
+      "where": "knowledgequest/win/src/MainForm.cs:1139"
+    },
+    {
+      "rule": "R-12",
+      "verdict": "manual",
+      "message": "الأسئلة والأجوبة ونص الأزرار والمعلومات كبيرة وعريضة وواضحة لضعاف البصر",
+      "where": "الخط الكبير العريض ووضوحه حكم بالعين"
+    },
+    {
+      "rule": "R-13",
+      "verdict": "pass",
+      "message": "بند قايمة بينادي «ToggleLarge» — حجم الخط إعداد",
+      "where": "knowledgequest/win/src/MainForm.cs:1142"
+    },
+    {
+      "rule": "R-14",
+      "verdict": "pass",
+      "message": "ALT+L معلن بـShortcutKeys ومفيش معالج مخصص لنفس المفتاح",
+      "where": "knowledgequest/win/src/MainForm.cs:1129"
+    },
+    {
+      "rule": "R-15",
+      "verdict": "static",
+      "message": "جدول المفاتيح الستاتيكي: 1 مفتاح مسجل، 0 تعارض — كل مفتاح ليه إجراء واحد",
+      "where": "knowledgequest/win/src/MainForm.cs:1936"
+    },
+    {
+      "rule": "R-16",
+      "verdict": "manual",
+      "message": "الاختصارات شغالة سواء الكيبورد عربي أو إنجليزي أو فرنسي",
+      "where": "الاختصارات مع لوحة مفاتيح عربي/فرنسي محتاجة جهاز حقيقي"
+    },
+    {
+      "rule": "R-17",
+      "verdict": "pass",
+      "message": "فحص الوصول نضيف (1 ملاحظة)",
+      "where": "تقرير الفحص"
+    },
+    {
+      "rule": "R-18",
+      "verdict": "pass",
+      "message": "زر الوضع: ✓ سليم | زر الصوت: ✓ سليم | زر الخط: ✓ سليم",
+      "where": "knowledgequest/win/src/MainForm.cs:389"
+    },
+    {
+      "rule": "R-19",
+      "verdict": "pass",
+      "message": "في شريط قوايم",
+      "where": "knowledgequest/win/src/MainForm.cs:1118"
+    },
+    {
+      "rule": "R-20",
+      "verdict": "pass",
+      "message": "مفيش إعداد على الشاشة، والإعدادات جوه القوايم",
+      "where": "knowledgequest/win/src/MainForm.cs:1125"
+    },
+    {
+      "rule": "R-21",
+      "verdict": "pass",
+      "message": "قائمة مساعدة فيها عن البرنامج وفحص التحديث ولينك الصفحة",
+      "where": "knowledgequest/win/src/MainForm.cs:1157"
+    },
+    {
+      "rule": "R-22",
+      "verdict": "pass",
+      "message": "سطر التواصل فيه الرقم ولينك واتساب",
+      "where": "knowledgequest/win/src/Strings.cs:624"
+    },
+    {
+      "rule": "R-23",
+      "verdict": "pass",
+      "message": "في دعوة لملاحظات جوه البرنامج",
+      "where": "knowledgequest/win/src/Strings.cs:556"
+    },
+    {
+      "rule": "R-24",
+      "verdict": "manual",
+      "message": "ملف التثبيت والبرنامج المثبت والاختصار عليهم أيقونة مميزة توضح البرنامج، مفيش أيقونة بيضا",
+      "where": "شكل الأيقونة وتمييزها حكم بالعين"
+    },
+    {
+      "rule": "R-25",
+      "verdict": "manual",
+      "message": "إزالة التثبيت تشيل مجلد البرنامج من Program Files وتسيب بيانات المستخدم في %LOCALAPPDATA%",
+      "where": "سلوك إزالة التثبيت محتاج تثبيت حقيقي"
+    },
+    {
+      "rule": "R-26",
+      "verdict": "pass",
+      "message": "كل النصوص ليها ترجمة (201 مفتاح)",
+      "where": ""
+    },
+    {
+      "rule": "R-27",
+      "verdict": "uncovered",
+      "message": "مفيش فحص آلي للقاعدة دي لسه",
+      "where": "فحص آلي في المرحلة الجاية"
+    },
+    {
+      "rule": "R-28",
+      "verdict": "pass",
+      "message": "في قائمة سياق (Shift+F10 بيفتحها افتراضيًا في ويندوز)",
+      "where": "knowledgequest/win/src/MainForm.cs:382"
+    },
+    {
+      "rule": "R-29",
+      "verdict": "uncovered",
+      "message": "مفيش فحص آلي للقاعدة دي لسه",
+      "where": "فحص آلي في المرحلة الجاية"
+    },
+    {
+      "rule": "R-30",
+      "verdict": "pass",
+      "message": "في ضبط للتركيز عند الفتح",
+      "where": "knowledgequest/win/src/UsernameDialog.cs:143"
+    },
+    {
+      "rule": "R-31",
+      "verdict": "uncovered",
+      "message": "مفيش فحص آلي للقاعدة دي لسه",
+      "where": "فحص آلي في المرحلة الجاية"
+    },
+    {
+      "rule": "R-32",
+      "verdict": "uncovered",
+      "message": "مفيش فحص آلي للقاعدة دي لسه",
+      "where": "فحص آلي في المرحلة الجاية"
+    },
+    {
+      "rule": "R-33",
+      "verdict": "pass",
+      "message": "في README بالعربي والإنجليزي",
+      "where": "README-AR.txt, README-EN.txt"
+    },
+    {
+      "rule": "R-34",
+      "verdict": "pass",
+      "message": "رقم الواتساب مكتوب في الـREADME",
+      "where": ""
+    },
+    {
+      "rule": "R-35",
+      "verdict": "manual",
+      "message": "كل البرامج مجانية وغير ربحية",
+      "where": "البرنامج مجاني: قاعدة إدارية مش في الكود"
+    },
+    {
+      "rule": "R-36",
+      "verdict": "pass",
+      "message": "مفيش اسم شخص في أسماء المشروع والملفات والمجلدات",
+      "where": ""
+    },
+    {
+      "rule": "R-37",
+      "verdict": "manual",
+      "message": "ريبو خاص لكل مشروع، وفحص الأسماء والمفاتيح قبل الرفع",
+      "where": "إعداد الريبو والفحص قبل الرفع إجراء مش في الكود"
+    },
+    {
+      "rule": "R-38",
+      "verdict": "na",
+      "message": "لو البرنامج على ويندوز وأندرويد وويب، نفس التعديل يتطبق على التلاتة",
+      "where": "مش منطبقة على البرنامج ده"
+    },
+    {
+      "rule": "R-39",
+      "verdict": "manual",
+      "message": "أي مشكلة بتتكرر في أكتر من برنامج تتصلح في كل البرامج مرة واحدة",
+      "where": "تطبيق إصلاح على كل البرامج إجراء متابعة"
+    },
+    {
+      "rule": "R-40",
+      "verdict": "manual",
+      "message": "التغييرات تتجمع كلها وتنزل في إصدار واحد",
+      "where": "تجميع التغييرات في إصدار إجراء متابعة"
+    },
+    {
+      "rule": "R-41",
+      "verdict": "manual",
+      "message": "المحتوى الجديد يوصل للتطبيقات من غير تحديث التطبيق نفسه",
+      "where": "المحتوى من غير تحديث معماري، محتاج مراجعة"
+    },
+    {
+      "rule": "R-42",
+      "verdict": "manual",
+      "message": "مصدر كل تطبيق محفوظ في أرشيف، ونسخة احتياطية من كل ملف Android keystore",
+      "where": "أرشيف المصدر والمفاتيح إجراء تخزين"
+    },
+    {
+      "rule": "R-43",
+      "verdict": "pass",
+      "message": "بند في قايمة الإعدادات وعليه علامة صح",
+      "where": "knowledgequest/win/src/MainForm.cs:1150"
+    },
+    {
+      "rule": "R-44",
+      "verdict": "na",
+      "message": "«دكتور الفلاشة» يتغير اسمه لـ«مدير التعريفات» / Driver Manager، واسم USB Doctor يفضل",
+      "where": "مش منطبقة على البرنامج ده"
+    },
+    {
+      "rule": "R-45",
+      "verdict": "na",
+      "message": "(ملغاة) كان لازم البرنامج يسأل عربي/إنجليزي عند كل فتح",
+      "where": "ملغاة في الشيت"
+    },
+    {
+      "rule": "R-46",
+      "verdict": "na",
+      "message": "(ملغاة) كان Ctrl+L يبدّل اللغة",
+      "where": "ملغاة في الشيت"
+    },
+    {
+      "rule": "R-47",
+      "verdict": "manual",
+      "message": "حل جذري لتحذير SmartScreen عشان مستخدمي البرامج مايتخضوش",
+      "where": "SmartScreen محتاج شهادة/توقيع مش فحص كود"
+    },
+    {
+      "rule": "R-48",
+      "verdict": "uncovered",
+      "message": "مفيش فحص آلي للقاعدة دي لسه",
+      "where": "فحص آلي في المرحلة الجاية"
+    },
+    {
+      "rule": "R-49",
+      "verdict": "pass",
+      "message": "مفيش حرف مسجل مرتين (1 اختصار)",
+      "where": ""
+    },
+    {
+      "rule": "R-50",
+      "verdict": "static",
+      "message": "جدول المفاتيح الستاتيكي: 1 مفتاح مسجل، 0 تعارض — كل مفتاح ليه إجراء واحد",
+      "where": "knowledgequest/win/src/MainForm.cs:1936"
+    },
+    {
+      "rule": "R-51",
+      "verdict": "na",
+      "message": "البرنامج مايعرضش ولا ينفّذ فورمات عميق (format) على أي قرص، عشان مايمسحش قرص غلط",
+      "where": "مش منطبقة على البرنامج ده"
+    },
+    {
+      "rule": "R-52",
+      "verdict": "manual",
+      "message": "الشاشة بالعربي بتترسم صح، ومفيش نص مقطوع ولا أزرار متراكبة بعد تبديل اللغة",
+      "where": "رسم الشاشة العربي (RTL) وقطع النص حكم بالعين"
+    },
+    {
+      "rule": "R-53",
+      "verdict": "pass",
+      "message": "عنوان النافذة وأسماء العناصر من غير رقم نسخة",
+      "where": "knowledgequest/win/src/MainForm.cs:318"
+    }
+  ],
+  "notes": [
+    "البرنامج القديم 1.0.22 مش بيفتح، فالتحديث الذاتي مش هينفع: ريمون لازم يشغّل السيتاب بإيده من دروبكس.",
+    "R-58: 0 مفتاح مكرر في أي قاموس (tools/check-dict-keys.py).",
+    "R-59: تقرير فحص الوصول مربوط ببصمة الملف: 0c97f588a3e088164a7a11806f64b7d54f75d5c91ce3d22b47a91a00f8e8d11b"
+  ]
+}
