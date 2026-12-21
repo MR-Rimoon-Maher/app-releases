@@ -23,24 +23,29 @@ TALLY = "https://tally.so/r/"
 
 # app, manifest, latest files, tally form code (or None)
 APPS = [
-    ("Windows Cleaner", "windows-cleaner-version.txt", ["WindowsCleanerSetup-latest.exe"], None),
-    ("Text Editor", "TextEditor-version.txt", ["TextEditor-Setup-latest.exe"], None),
-    ("Knowledge Quest", "knowledgequest-version.txt", ["KnowledgeQuestSetup-latest.exe"], None),
-    ("Knowledge Quest Android", "knowledgequest-android-version.txt", ["KnowledgeQuest-Android-latest.apk"], None),
-    ("Orthodox Quiz", "orthodox-quiz-version.txt", ["OrthodoxQuizSetup-latest.exe"], None),
-    ("Orthodox Quiz Android", "orthodox-quiz-android-version.txt", ["OrthodoxQuiz-Android-latest.apk"], None),
-    ("Orthodox Quiz PK", "orthodox-quiz-pk-version.txt", ["OrthodoxQuizPKSetup-latest.exe"], None),
-    ("Orthodox Quiz PK Android", "orthodox-quiz-pk-android-version.txt", ["OrthodoxQuizPK-Android-latest.apk"], None),
-    ("Qanawati Android", "qanawati-android-version.txt", ["Qanawati-Android-latest.apk"], None),
-    ("ISO Customizer", "ISOCustomizer-version.txt", ["ISOCustomizerSetup-latest.exe"], None),
-    ("USB Doctor", "usb-doctor-version.txt", ["USBDoctorSetup-latest.exe"], "0Vxvbj"),
-    ("Contacts Cleaner", "contacts-cleaner/version.txt", ["ContactsCleanerSetup-latest.exe"], "Vp0Vey"),
-    ("Vision Assistant", "vision-assistant.json", ["VisionAssistant-latest.apk"], "vXyd0l"),
-    ("Vision Assistant Add-on", "vision-assistant-jieshuo.json", ["VisionAssistant-JieShuo-latest.ppk"], "0VMbBP"),
-    ("YouTube Tools Android", "youtube-tools-android/latest.json", ["YouTubeTools-Android-latest.apk"], None),
-    ("YouTube Tools", "youtube-tools/latest.json", [], "M1bL4A"),
-    ("Download Manager", "download-manager/latest.json", [], None),
-    ("iPhone Companion", "iphone-companion/latest.json", [], None),
+    ("Windows Cleaner", "windows-cleaner-version.txt", ["WindowsCleanerSetup-latest.exe"], None, "windows-cleaner"),
+    ("Text Editor", "TextEditor-version.txt", ["TextEditor-Setup-latest.exe"], None, "text-editor"),
+    ("Knowledge Quest", "knowledgequest-version.txt", ["KnowledgeQuestSetup-latest.exe"], None, "knowledgequest"),
+    ("Knowledge Quest Android", "knowledgequest-android-version.txt", ["KnowledgeQuest-Android-latest.apk"], None, "knowledgequest-android"),
+    ("Orthodox Quiz", "orthodox-quiz-version.txt", ["OrthodoxQuizSetup-latest.exe"], None, "orthodox-quiz"),
+    ("Orthodox Quiz Android", "orthodox-quiz-android-version.txt", ["OrthodoxQuiz-Android-latest.apk"], None, "orthodox-quiz-android"),
+    ("Orthodox Quiz PK", "orthodox-quiz-pk-version.txt", ["OrthodoxQuizPKSetup-latest.exe"], None, "orthodox-quiz-pk"),
+    ("Orthodox Quiz PK Android", "orthodox-quiz-pk-android-version.txt", ["OrthodoxQuizPK-Android-latest.apk"], None, "orthodox-quiz-pk-android"),
+    ("Qanawati Android", "qanawati-android-version.txt", ["Qanawati-Android-latest.apk"], None, "qanawati-android"),
+    ("ISO Customizer", "ISOCustomizer-version.txt", ["ISOCustomizerSetup-latest.exe"], None, "isocustomizer"),
+    ("USB Doctor", "usb-doctor-version.txt", ["USBDoctorSetup-latest.exe"], "0Vxvbj", "usb-doctor"),
+    ("Contacts Cleaner", "contacts-cleaner/version.txt", ["ContactsCleanerSetup-latest.exe"], "Vp0Vey", "contacts-cleaner"),
+    ("Vision Assistant", "vision-assistant.json", ["VisionAssistant-latest.apk"], "vXyd0l", "vision-assistant"),
+    ("Vision Assistant Add-on", "vision-assistant-jieshuo.json", ["VisionAssistant-JieShuo-latest.ppk"], "0VMbBP", "vision-assistant-jieshuo"),
+    ("YouTube Tools Android", "youtube-tools-android/latest.json", ["YouTubeTools-Android-latest.apk"], None, "youtube-tools-android"),
+    ("YouTube Tools", "youtube-tools/latest.json", [], "M1bL4A", "youtube-tools"),
+    ("Download Manager", "download-manager/latest.json", [], None, "download-manager"),
+    ("iPhone Companion", "iphone-companion/latest.json", [], None, "iphone-companion"),
+    ("Virus Scanner", "virus-scanner/latest.json", [], None, "virus-scanner"),
+    ("Media Player", "media-player.json", [], None, "media-player"),
+    ("Channel Updater", "channel-updater/version.txt", [], None, "channel-updater"),
+    ("Al-Rawi", "al-rawi/latest.json", [], None, "al-rawi"),
+    ("Driver Manager", "driver-doctor-version.json", [], None, "driver-manager"),
 ]
 
 OK, BAD, WARN = "✓", "✗", "⚠"
@@ -80,6 +85,30 @@ def repo_file(path):
     return base64.b64decode(blob["content"])
 
 
+def newest_tags():
+    """أحدث تاج لكل برنامج من الـAPI (مش raw)، عشان نقارن المانيفست بالمنشور الحقيقي."""
+    tags = {}
+    for page in (1, 2, 3):
+        data = json.loads(fetch(
+            "https://api.github.com/repos/MR-Rimoon-Maher/app-releases/releases?per_page=100&page=%d" % page,
+            headers={"Accept": "application/vnd.github+json",
+                     "Authorization": "Bearer " + os.environ.get("GITHUB_TOKEN", "")}))
+        if not data:
+            break
+        for rel in data:
+            m = re.match(r"^(.*?)-?v?(\d+(?:\.\d+)*)$", rel["tag_name"])
+            if not m:
+                continue
+            key, ver = m.group(1), m.group(2)
+            if key not in tags or _vt(ver) > _vt(tags[key]):
+                tags[key] = ver
+    return tags
+
+
+def _vt(v):
+    return tuple(int(x) for x in re.findall(r"\d+", v)[:3])
+
+
 def manifest_facts(body):
     text = body.decode("utf-8", "replace")
     sha = re.search(r"\b([0-9a-f]{64})\b", text)
@@ -93,7 +122,10 @@ def manifest_facts(body):
 
 def main():
     errors, warnings = [], []
-    for app, manifest, latest_files, form in APPS:
+    tags = newest_tags() if os.environ.get("GITHUB_TOKEN") else {}
+    if not tags:
+        warnings.append("من غير GITHUB_TOKEN مش بقدر أقارن المانيفست بأحدث تاج ريلز — الفحص ناقص")
+    for app, manifest, latest_files, form, relkey in APPS:
         if not os.environ.get("GITHUB_TOKEN") and not WARNED:
             print(f"{WARN} من غير GITHUB_TOKEN: الفحص بيقرا raw، وممكن يقرا نسخة قديمة لحد ٥ دقايق.\n")
             WARNED = True
@@ -103,6 +135,9 @@ def main():
             errors.append(f"{app}: المانيفست {manifest} مش مقروء ({exc})")
             continue
         print(f"{app}: manifest {mver or '?'} {msha[:12] if msha else '?'}")
+        if tags and mver and relkey in tags and _vt(tags[relkey]) != _vt(mver):
+            errors.append(f"{app}: المانيفست {mver} وأحدث ريلز {tags[relkey]} — التطبيق مش هيعرض التحديث")
+            print(f"  {BAD} manifest {mver} < newest release {tags[relkey]}")
         for name in latest_files:
             try:
                 body = repo_file(name)
