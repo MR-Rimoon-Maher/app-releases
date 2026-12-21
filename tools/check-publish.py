@@ -287,7 +287,7 @@ def _vnum(v):
     return tuple(int(x) for x in re.findall(r"\d+", str(v))[:4])
 
 
-def gate_check(app, key, version, sha, report_dir=GATE_DIR, local=False, privacy=True):
+def gate_check(app, key, version, sha, report_dir=GATE_DIR, local=False, privacy=True, enforce_floor=False):
     """(ok, message). ok=False معناها: مفيش نشر.
     البصمة اللي جوه التقرير هي اللي بتربطه بالملف؛ الاسم مش حجّة."""
     if not version or not sha:
@@ -330,7 +330,7 @@ def gate_check(app, key, version, sha, report_dir=GATE_DIR, local=False, privacy
         if not _program_matches(app, key, program):
             best = best or f"{app}: تقرير البوابة {path} لبرنامج تاني ({program}) — منع"
             continue
-        floor = latest_gate_version()
+        floor = latest_gate_version() if enforce_floor else None
         if floor and rep.get("schema") == GATE_SCHEMA and rep.get("gate_version") \
                 and _vnum(rep["gate_version"]) < _vnum(floor):
             return False, (f"{app}: تقرير البوابة {path} من بوابة {rep['gate_version']} "
@@ -485,7 +485,7 @@ def main():
         app = next((a for a, _m, _l, _f, k in APPS if k == key), key)
         with open(setup, "rb") as fh:
             sha = hashlib.sha256(fh.read()).hexdigest()
-        ok, msg = gate_check(app, key, version, sha, report_dir, local or True)
+        ok, msg = gate_check(app, key, version, sha, report_dir, local or True, enforce_floor=True)
         print(f"{OK if ok else BAD} {msg}")
         if not ok:
             print("\nالنشر مرفوض: مفيش تقرير بوابة مطابق.")

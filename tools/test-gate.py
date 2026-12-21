@@ -48,8 +48,8 @@ def gate_schema(**over):
 CASES = []
 
 
-def case(name, expect_ok, files, version=VER, sha=SHA, app=APP, key=KEY):
-    CASES.append((name, expect_ok, files, version, sha, app, key))
+def case(name, expect_ok, files, version=VER, sha=SHA, app=APP, key=KEY, enforce_floor=False):
+    CASES.append((name, expect_ok, files, version, sha, app, key, enforce_floor))
 
 
 def fn(k, v, s, ext="json"):
@@ -94,8 +94,8 @@ case("تقرير البوابة: مسار /tmp جواه", False,
                                              "where": "/tmp/build/setup.exe:1"}])})
 case("تقرير البوابة: مسار /home باسم مستخدم", False,
      {fn(KEY, VER, SHA): gate_schema(setup_file="/home/rimoon/build/x.exe")})
-case("تقرير البوابة: من بوابة أقدم من الحد الأدنى", False,
-     {fn(KEY, VER, SHA): gate_schema(gate_version="2026.1.1")})
+case("تقرير البوابة: من بوابة أقدم من الحد الأدنى — بيترفض وقت النشر بس", False,
+     {fn(KEY, VER, SHA): gate_schema(gate_version="2026.1.1")}, enforce_floor=True)
 case("تقرير البوابة: من غير gate_version", False, {fn(KEY, VER, SHA): gate_schema(gate_version=None)})
 case("تقرير البوابة: من غير counts", False, {fn(KEY, VER, SHA): gate_schema(counts=None)})
 case("تقرير البوابة: من غير items", False, {fn(KEY, VER, SHA): gate_schema(items=[])})
@@ -122,12 +122,12 @@ case("تقرير نصي من غير schema — يترفض", False,
 case("نسخة على خط الأساس من غير تقرير", True, {}, version=cp.GATE_BASELINE[KEY])
 
 fails = 0
-for name, expect_ok, files, version, sha, app, key in CASES:
+for name, expect_ok, files, version, sha, app, key, enforce_floor in CASES:
     with tempfile.TemporaryDirectory() as d:
         for fname, body in files.items():
             with open(os.path.join(d, fname), "w", encoding="utf-8") as fh:
                 fh.write(body)
-        ok, msg = cp.gate_check(app, key, version, sha, d, local=True)
+        ok, msg = cp.gate_check(app, key, version, sha, d, local=True, enforce_floor=enforce_floor)
     good = ok == expect_ok
     fails += 0 if good else 1
     print(f"{cp.OK if good else cp.BAD} {name}: {'مسموح' if ok else 'مرفوض'} — {msg}")
