@@ -32,20 +32,20 @@ APPS = [
     ("Orthodox Quiz PK", "orthodox-quiz-pk-version.txt", ["OrthodoxQuizPKSetup-latest.exe"], None, "orthodox-quiz-pk"),
     ("Orthodox Quiz PK Android", "orthodox-quiz-pk-android-version.txt", ["OrthodoxQuizPK-Android-latest.apk"], None, "orthodox-quiz-pk-android"),
     ("Qanawati Android", "qanawati-android-version.txt", ["Qanawati-Android-latest.apk"], None, "qanawati-android"),
-    ("ISO Customizer", "ISOCustomizer-version.txt", ["ISOCustomizerSetup-latest.exe"], None, "isocustomizer"),
+    ("ISO Customizer", "ISOCustomizer-version.txt", ["ISOCustomizerSetup-latest.exe", "ISOCustomizerSetup.exe"], None, "isocustomizer"),
     ("USB Doctor", "usb-doctor-version.txt", ["USBDoctorSetup-latest.exe"], "0Vxvbj", "usb-doctor"),
     ("Contacts Cleaner", "contacts-cleaner/version.txt", ["ContactsCleanerSetup-latest.exe"], "Vp0Vey", "contacts-cleaner"),
     ("Vision Assistant", "vision-assistant.json", ["VisionAssistant-latest.apk"], "vXyd0l", "vision-assistant"),
     ("Vision Assistant Add-on", "vision-assistant-jieshuo.json", ["VisionAssistant-JieShuo-latest.ppk"], "0VMbBP", "vision-assistant-jieshuo"),
     ("YouTube Tools Android", "youtube-tools-android/latest.json", ["YouTubeTools-Android-latest.apk"], None, "youtube-tools-android"),
     ("YouTube Tools", "youtube-tools/latest.json", [], "M1bL4A", "youtube-tools"),
-    ("Download Manager", "download-manager/latest.json", [], None, "download-manager"),
+    ("Download Manager", "download-manager/latest.json", ["DownloadManagerSetup.exe"], None, "download-manager"),
     ("iPhone Companion", "iphone-companion/latest.json", [], None, "iphone-companion"),
     ("Virus Scanner", "virus-scanner/latest.json", [], None, "virus-scanner"),
     ("Media Player", "media-player.json", ["MediaPlayerSetup.exe"], None, "media-player"),
     ("Channel Updater", "channel-updater/version.txt", [], None, "channel-updater"),
     ("Al-Rawi", "al-rawi/latest.json", [], None, "al-rawi"),
-    ("Driver Manager", "driver-doctor-version.json", [], None, "driver-manager"),
+    ("Driver Manager", "driver-doctor-version.json", ["DriverManagerSetup.exe"], None, "driver-manager"),
 ]
 
 OK, BAD, WARN = "✓", "✗", "⚠"
