@@ -56,6 +56,7 @@ OK, BAD, WARN = "✓", "✗", "⚠"
 # وبيتأرشف في gate-reports/ جوه الريبو نفسه — يعني في نفس تاريخ النسخة، ومحدش
 # محتاج يفتكر إنه اتعمل.
 GATE_DIR = "gate-reports"
+GATE_SCHEMA = "release-gate-report/1"
 
 # خط الأساس: النسخ اللي اتنشرت قبل ٢١ ديسمبر ٢٠٢٦، قبل ما التقرير يبقى شرط نشر.
 # دي مسجّلة صريحة عشان الفحص يبقى أخضر من غير ما نكدب على نفسه؛ وأي نسخة أحدث
@@ -263,6 +264,13 @@ def gate_check(app, key, version, sha, report_dir=GATE_DIR, local=False, privacy
         rep = parse_gate_report(raw)
         rver, rsha, verdict, program = rep["version"], rep["sha256"], rep["verdict"], rep["program"]
         about_this_file = 1 if (rsha and rsha == sha) else 0
+        if rep["schema"] != GATE_SCHEMA:
+            # شكل مش معروف = خطر. الحقول الزيادة بتتعدّى، الشكل الغلط لأ.
+            reason = (f"{app}: تقرير البوابة {path} شكله {rep['schema']!r} مش {GATE_SCHEMA} — "
+                      f"منع (الحقول الزيادة عادي، الشكل الغلط لأ)")
+            if about_this_file and best is None:
+                best = reason
+            continue
         if rep["schema"]:
             missing = [f for f, v in (("version", rver), ("setup_sha256", rsha),
                                       ("program", program), ("verdict", verdict)) if not v]

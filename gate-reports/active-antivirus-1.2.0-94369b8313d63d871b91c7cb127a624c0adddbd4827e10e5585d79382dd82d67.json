@@ -1,6 +1,6 @@
 {
   "schema": "release-gate-report/1",
-  "gate_version": "2026.12.51",
+  "gate_version": "2026.12.52",
   "program": "active-antivirus",
   "version": "1.2.0",
   "release_basis": "published",
@@ -9,7 +9,7 @@
   "setup_file": "ActiveAntivirusSetup-1.2.0.exe",
   "setup_sha256": "94369b8313d63d871b91c7cb127a624c0adddbd4827e10e5585d79382dd82d67",
   "setup_size": 22734848,
-  "judged_at": "2026-12-21T14:43:35+02:00",
+  "judged_at": "2026-12-21T14:54:59+02:00",
   "verdict": "fail",
   "verdict_ar": "✗ متوقف",
   "blocked": true,
@@ -25,6 +25,11 @@
   "notes": {
     "fail": 1,
     "unknown": 2
+  },
+  "tree_provenance": {
+    "method": "build_txt",
+    "matched": true,
+    "detail": "بصمة السيتاب في BUILD.txt مطابقة للملف اللي اتحكم عليه — ده وصف من الباني، مش إعادة بناء"
   },
   "windows_run_verified": false,
   "windows_run_note": "التشغيل على ويندوز: مش متحقق (R-14، R-17 محتاجة جهاز)",
