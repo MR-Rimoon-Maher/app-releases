@@ -26,7 +26,7 @@ OTHER = "b" * 64
 def gate_schema(**over):
     """شكل البوابة الحقيقي: release-gate-report/1."""
     data = {
-        "schema": cp.GATE_SCHEMA, "gate_version": "2026.12.52",
+        "schema": cp.GATE_SCHEMA, "gate_version": "2026.12.99",
         "program": "driver-manager", "version": VER, "release_basis": "candidate",
         "published_version": "1.0.10", "tree_name": "driver-manager-1.0.11",
         "setup_file": "DriverManagerSetup-1.0.11.exe",
@@ -94,6 +94,8 @@ case("تقرير البوابة: مسار /tmp جواه", False,
                                              "where": "/tmp/build/setup.exe:1"}])})
 case("تقرير البوابة: مسار /home باسم مستخدم", False,
      {fn(KEY, VER, SHA): gate_schema(setup_file="/home/rimoon/build/x.exe")})
+case("تقرير البوابة: من بوابة أقدم من الحد الأدنى", False,
+     {fn(KEY, VER, SHA): gate_schema(gate_version="2026.1.1")})
 case("تقرير البوابة: من غير gate_version", False, {fn(KEY, VER, SHA): gate_schema(gate_version=None)})
 case("تقرير البوابة: من غير counts", False, {fn(KEY, VER, SHA): gate_schema(counts=None)})
 case("تقرير البوابة: من غير items", False, {fn(KEY, VER, SHA): gate_schema(items=[])})

@@ -58,6 +58,7 @@ OK, BAD, WARN = "✓", "✗", "⚠"
 # محتاج يفتكر إنه اتعمل.
 GATE_DIR = "gate-reports"
 GATE_SCHEMA = "release-gate-report/1"
+GATE_MARKER = GATE_DIR + "/LATEST_GATE"
 
 # خط الأساس: النسخ اللي اتنشرت قبل ٢١ ديسمبر ٢٠٢٦، قبل ما التقرير يبقى شرط نشر.
 # دي مسجّلة صريحة عشان الفحص يبقى أخضر من غير ما نكدب على نفسه؛ وأي نسخة أحدث
@@ -269,7 +270,21 @@ def parse_gate_report(raw):
     return {"version": version, "sha256": sha, "verdict": verdict,
             "program": program, "schema": schema,
             "unknowns": locals().get("unknowns", []),
-            "struct_missing": locals().get("struct_missing", [])}
+            "struct_missing": locals().get("struct_missing", []),
+            "gate_version": locals().get("gv")}
+
+
+def latest_gate_version():
+    """أقل إصدار بوابة مقبول — بيتحدّث لما تقرير أحدث يتأرشف."""
+    try:
+        with open(GATE_MARKER, encoding="utf-8") as fh:
+            return fh.read().strip() or None
+    except OSError:
+        return None
+
+
+def _vnum(v):
+    return tuple(int(x) for x in re.findall(r"\d+", str(v))[:4])
 
 
 def gate_check(app, key, version, sha, report_dir=GATE_DIR, local=False, privacy=True):
@@ -315,6 +330,11 @@ def gate_check(app, key, version, sha, report_dir=GATE_DIR, local=False, privacy
         if not _program_matches(app, key, program):
             best = best or f"{app}: تقرير البوابة {path} لبرنامج تاني ({program}) — منع"
             continue
+        floor = latest_gate_version()
+        if floor and rep.get("schema") == GATE_SCHEMA and rep.get("gate_version") \
+                and _vnum(rep["gate_version"]) < _vnum(floor):
+            return False, (f"{app}: تقرير البوابة {path} من بوابة {rep['gate_version']} "
+                           f"وأقل حاجة {floor} — تقرير قديم، منع")
         if rep.get("struct_missing"):
             return False, (f"{app}: تقرير البوابة {path} ناقص {rep['struct_missing']} — "
                            f"ده مش تقرير بوابة، ده ورقة فيها كلمة. منع")
