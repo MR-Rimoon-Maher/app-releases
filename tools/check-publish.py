@@ -222,10 +222,27 @@ def parse_gate_report(raw):
                     bad_items += 1
                 elif any(b in st for b in ("unsure", "unknown", "مش متأكد")):
                     unknowns.append(label)
+            # تقرير البوابة الحقيقي بيقول مين حكم وإمتى وبكام بند.
+            # ورقة فيها "pass" وبس مش تقرير — مفيش حاجة تثبت إن بوابة فحصتها.
+            gv = str(data.get("gate_version") or "").strip()
+            judged = str(data.get("judged_at") or "").strip()
+            cnt = data.get("counts")
+            its = data.get("items")
+            struct_missing = []
+            if not re.match(r"^\d", gv):
+                struct_missing.append("gate_version")
+            if not isinstance(cnt, dict) or not cnt:
+                struct_missing.append("counts")
+            if not isinstance(its, list) or not its:
+                struct_missing.append("items")
+            if not judged:
+                struct_missing.append("judged_at")
             viol = data.get("violations")
             if v in ("pass", "ok", "✓", "success") and blocked is not True \
                     and not bad_counts and not bad_items and not viol:
                 verdict = "pass"
+            elif struct_missing:
+                verdict = "fail"
             elif v in ("fail", "✗", "failed", "blocked") or blocked is True \
                     or bad_counts or bad_items or viol:
                 verdict = "fail"
@@ -250,7 +267,8 @@ def parse_gate_report(raw):
             verdict = "unknown"
     return {"version": version, "sha256": sha, "verdict": verdict,
             "program": program, "schema": schema,
-            "unknowns": locals().get("unknowns", [])}
+            "unknowns": locals().get("unknowns", []),
+            "struct_missing": locals().get("struct_missing", [])}
 
 
 def gate_check(app, key, version, sha, report_dir=GATE_DIR, local=False, privacy=True):
@@ -296,6 +314,9 @@ def gate_check(app, key, version, sha, report_dir=GATE_DIR, local=False, privacy
         if not _program_matches(app, key, program):
             best = best or f"{app}: تقرير البوابة {path} لبرنامج تاني ({program}) — منع"
             continue
+        if rep.get("struct_missing"):
+            return False, (f"{app}: تقرير البوابة {path} ناقص {rep['struct_missing']} — "
+                           f"ده مش تقرير بوابة، ده ورقة فيها كلمة. منع")
         if verdict != "pass":
             best = best or (f"{app}: تقرير البوابة {path} حكمه {verdict} "
                             f"(blocked/counts/items) — منع")

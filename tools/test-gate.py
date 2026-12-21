@@ -94,6 +94,13 @@ case("تقرير البوابة: مسار /tmp جواه", False,
                                              "where": "/tmp/build/setup.exe:1"}])})
 case("تقرير البوابة: مسار /home باسم مستخدم", False,
      {fn(KEY, VER, SHA): gate_schema(setup_file="/home/rimoon/build/x.exe")})
+case("تقرير البوابة: من غير gate_version", False, {fn(KEY, VER, SHA): gate_schema(gate_version=None)})
+case("تقرير البوابة: من غير counts", False, {fn(KEY, VER, SHA): gate_schema(counts=None)})
+case("تقرير البوابة: من غير items", False, {fn(KEY, VER, SHA): gate_schema(items=[])})
+case("تقرير البوابة: من غير judged_at", False, {fn(KEY, VER, SHA): gate_schema(judged_at=None)})
+case("ورقة فيها pass وبس — مش تقرير", False,
+     {fn(KEY, VER, SHA): json.dumps({"schema": cp.GATE_SCHEMA, "program": KEY, "version": VER,
+                                     "setup_sha256": SHA, "verdict": "pass", "blocked": False})})
 case("تقرير البوابة: ناقص setup_sha256", False, {fn(KEY, VER, SHA): gate_schema(setup_sha256=None)})
 case("تقرير البوابة: ناقص program", False, {fn(KEY, VER, SHA): gate_schema(program=None)})
 case("تقرير البوابة: ناقص version", False, {fn(KEY, VER, SHA): gate_schema(version=None)})
