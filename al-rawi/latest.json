@@ -1,10 +1,15 @@
 {
- "version": "0.2.19",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.19/Al-Rawi-Setup-0.2.19.exe",
- "sha256": "be82e164d74957566c01812afca6d0dda94dd9920d1958357284f5d8dda36ecc",
- "size": 4015008,
+ "version": "0.2.20",
+ "url": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.20.exe",
+ "url_win": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.20.exe",
+ "sha256": "205ca00a5aeacb39f78cb40f3fadf5f8b45e27ef7a988fec0216020d9ea5da11",
+ "sha256_win": "205ca00a5aeacb39f78cb40f3fadf5f8b45e27ef7a988fec0216020d9ea5da11",
+ "size": 4069660,
+ "url_android": "https://al-rawi.pages.dev/download/Rawi-0.2.20.apk",
+ "sha256_android": "2ab5c2a5380e30c0377acfe4d87060650b1d3bbe2a06b7b3f418157b61a8ca3e",
+ "size_android": 5676072,
  "notes": {
-  "ar": "إصلاح الاستماع في نسخة ويندوز: كان بيقرا أول سطر ويسكت.\nنهاية الفصل بقت تنطق «انتهى الفصل. للفصل التالي اضغط Alt+N».\nالتثبيت بقى في Program Files داخل Rimoon Programs.\nفحص التحديث بقى بيجيب آخر رقم منشور دايمًا.",
-  "en": "Fixed listening in the Windows build: it read the first line and then went silent.\nThe end of a chapter now says \"End of chapter. For the next chapter press Alt+N.\"\nThe program installs into Program Files under Rimoon Programs.\nThe update check always reads the newest published number now."
+  "ar": "البرنامج بقى له شريط قوايم فوق: البرنامج، والإعدادات، ومساعدة. كل بند بيقول حالته واللي هيحصل لما تدوس عليه ومفتاحه، وشريط الأدوات ومفاتيح Alt زي ما هما.\nوفي الإعدادات خيار «يبدأ مع ويندوز»، ومقفول لحد ما تشغله إنت.\nوفي مساعدة بند «ابعت لنا ملاحظات» بيفتح واتساب ورسالة فيها رقم الإصدار جاهزة، تكتب ملاحظتك وتبعت.\nالاستماع بقى يشتغل بأي صوت عندك: البرنامج بيعرض كل أصوات ويندوز بأسمائها ولغاتها، ومش بيرفض صوت لأنه مش معرّف كعربي. والقراءة بقت فقرة فقرة، فلو فقرة فيها مشكلة الفصل بيكمل لحد آخره بدل ما يسكت.\nلما الفصل يخلص، البرنامج بيقول «انتهى الفصل. للفصل التالي اضغط Alt+N» ويستنى.\nشاشة المساعدة (Alt+H) بتعرض أصوات الجهاز كلها: اسم الصوت، لغته، ومصدره، سطر لكل صوت.",
+  "en": "The program now has a menu bar at the top: Program, Settings and Help. Every item says its state, what pressing it does and its key, and the toolbar and Alt keys stay exactly as they were.\nSettings has a \"Start with Windows\" option, off until you turn it on.\nHelp has \"Send us feedback\", which opens WhatsApp with the version already written in the message.\nListening works with whatever voice you have: the app lists every Windows voice with its name and language and no longer refuses one for not reporting an Arabic culture. Reading is paragraph by paragraph, so one bad paragraph no longer ends the chapter.\nAt the end of a chapter the app says «End of chapter, press Alt N for the next one» and waits.\nHelp (Alt+H) lists the machine's voices: name, language and source, one per line."
  }
 }
