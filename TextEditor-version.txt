@@ -1,5 +1,5 @@
-version=1.15.2
-url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.15.2/TextEditor-Setup-1.15.2.exe
-sha256=763a7934710bba628875b15cc90677ccdc6a1800189007fb2c86a4833a2befb0
-notes_ar=التثبيت بقى يقول الحقيقة: لو اختصار ماتعملش، صفحة النهاية بتقول كده بدل ما تقول إنه موجود، والتفاصيل في install-report.txt جوه مجلد البرنامج. ومفتاح الإزالة بقى في HKLM للنسخة الحالية، والقديم بيتشال. وفحص الوصول مابقاش يقول «نجح» عن شاشة مافحصهاش.
-notes_en=The installer now tells the truth: if a shortcut was not created, the finish page says so instead of claiming it exists, with details in install-report.txt inside the program folder. The uninstall entry is under HKLM for the current version and the old one is removed.
+version=1.15.3
+url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.15.3.exe
+sha256=dea5ad8c09f9acfeef8b6e6ba10c4aa4aac49606290bd5fa71475d6dd791c048
+notes_ar=حجم الخط بقى بخطوات محددة، ولو كان ظابطه على رقم بينهم هيلاقيه اتقرّب لأقرب خطوة. وقايمة حجم الخط فيها ست خطوات بنسبتها: صغير (80%)، عادي (100%)، كبير (125%)، كبير جدًا (150%)، أكبر (175%)، الأقصى (200%)، فكل خطوة بتتقال باسمها ونسبتها واللي بيسمع بيعرف هو واقف فين. والاختصار اللي بيغيّر الحجم بينقل بين الخطوات دي واحدة واحدة، وفتح الإعدادات ودوس OK من غير ما تلمس خانة الحجم مابقاش بيرجّع الحجم لقيمة تانية. وتقرير فحص الوصول بقى فيه بصمة البرنامج في أوله، فالتقرير بيربط نفسه بالبناء.
+notes_en=The text size now moves in fixed steps, and a size set between them lands on the nearest one. The size box holds six steps with their real percentage: Small (80%), Normal (100%), Large (125%), Very large (150%), Larger (175%), Largest (200%), so every step says its own name and percentage and whoever is listening knows where it stands. The shortcut that changes the size steps through those six, one at a time, and opening Settings and pressing OK without touching the size box no longer puts the size back to another value. The accessibility report now opens with the program's fingerprint, so it ties to the build by itself.
