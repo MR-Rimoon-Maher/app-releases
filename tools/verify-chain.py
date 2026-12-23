@@ -52,6 +52,7 @@ DROPBOX = {
     "virus-scanner": ("Active Antivirus", "ActiveAntivirusSetup-"),
     "media-player": ("Media Player", "MediaPlayerSetup-"),
     "channel-updater": ("Channel Updater", "ChannelUpdaterSetup-"),
+    "pc-speed-up": ("PC Speed Up", "PCSpeedUpSetup-"),
     "al-rawi": ("Al-Rawi", "Al-Rawi-Setup-"),
     "driver-manager": ("Driver Manager", "DriverManagerSetup-"),
 }
