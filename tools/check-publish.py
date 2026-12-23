@@ -498,6 +498,31 @@ def manifest_facts(body):
     return (sha.group(1) if sha else None), (ver.group(1) if ver else None)
 
 
+SHARED_VERSIONS_URL = ("https://github.com/MR-Rimoon-Maher/app-releases/"
+                      "releases/download/versions/versions.json")
+
+
+def shared_versions_check():
+    """الأصل versions.json في الريل الثابت `versions` لازم يطابق versions.json في main.
+    البرامج بتقرا التحديثات من الرابط الثابت ده، فلو اتنشر ريل ونسي يحدّثه، كل البرامج
+    بتشوف قايمة قديمة. (ok, msg)."""
+    try:
+        want = repo_file("versions.json")
+    except Exception as exc:  # noqa: BLE001
+        return False, f"versions.json في الريبو مش مقروء ({exc}) — مش هقدر أطابق الأصل المشترك"
+    try:
+        got = fetch(SHARED_VERSIONS_URL + "?cb=check")
+    except Exception as exc:  # noqa: BLE001
+        return False, (f"الأصل المشترك versions.json مش موجود على {SHARED_VERSIONS_URL} ({exc}) — "
+                       f"البرامج اللي بتقرا منه مش هتلاقي حاجة")
+    if got != want:
+        wsha = hashlib.sha256(want).hexdigest()
+        gsha = hashlib.sha256(got).hexdigest()
+        return False, (f"الأصل المشترك versions.json ({len(got)} بايت · {gsha[:12]}) مش مطابق "
+                       f"لـmain ({len(want)} بايت · {wsha[:12]}) — النشر ناقص، حدّث الريل `versions`")
+    return True, f"الأصل المشترك versions.json مطابق لـmain ({len(want)} بايت)"
+
+
 def main():
     global WARNED
     argv = sys.argv[1:]
@@ -539,6 +564,10 @@ def main():
         print("\nالنشر مسموح: التقرير مطابق.")
         return 0
     errors, warnings = [], []
+    sv_ok, sv_msg = shared_versions_check()
+    print(f"{OK if sv_ok else BAD} {sv_msg}")
+    if not sv_ok:
+        errors.append(sv_msg)
     tags, rel_assets = newest_tags() if os.environ.get("GITHUB_TOKEN") else ({}, {})
     if not tags:
         warnings.append("من غير GITHUB_TOKEN مش بقدر أقارن المانيفست بأحدث تاج ريلز — الفحص ناقص")
