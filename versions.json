@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T01:06:14+02:00",
+  "updated": "2026-12-24T01:06:28+02:00",
   "apps": [
     {
       "id": "al-rawi",
@@ -40,9 +40,9 @@
     },
     {
       "id": "iphone-companion",
-      "version": "1.4.4",
-      "sha256": "a847c96b2d0efe74ce0fd765b031cd9126fad69cb47e57b9a970cb09b8908471",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/iphone-companion-1.4.4/iPhoneCompanion-Setup-1.4.4.exe",
+      "version": "1.4.5",
+      "sha256": "27b309b683912a91563bb5035aadc0824d9c72b0768024ce00b524b335d257ee",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/iphone-companion-1.4.5/iPhoneCompanion-Setup-1.4.5.exe",
       "manifest": "iphone-companion/latest.json"
     },
     {
