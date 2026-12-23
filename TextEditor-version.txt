@@ -1,5 +1,5 @@
 version=1.15.5
-url=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.15.5.exe
+url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.15.5/TextEditor-Setup-1.15.5.exe
 sha256=19264a4a5c4aeeca308242e4546507f57a7cbff622e187e041cccd350c50d253
 notes_ar=كل بند في القوائم بقى له مفتاح مسجّل عليه فعلًا: الاختصارات اللي كانت مكتوبة في اسم البند بس (اقرأ النص، وقّف القراءة) بقت مسجّلة في عمود الاختصارات، وقوايم الصوت والسرعة ومستوى الصوت واللغة بقى لكل بند فيها مفتاح وصول خاص بيه ومختلف عن اللي جنبه، والأسماء اللي بتتقال ما اتغيرتش. وأداة فحص الوصول بقت تشتغل بالعربي وبالإنجليزي وتقريرها بيفصل اسم العنصر عن قيمته.
 notes_en=Every menu item now has its key registered on the item itself: the shortcuts that were only written in the label (Read the text, Stop reading) are registered in the accelerator column, and every item in the voice, speed, volume and language lists has its own access key, different from the item beside it, with the spoken names unchanged. The accessibility audit runs in Arabic and in English, and its report keeps an element's name apart from its value.
