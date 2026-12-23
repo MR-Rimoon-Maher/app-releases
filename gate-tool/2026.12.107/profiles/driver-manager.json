@@ -1,0 +1,48 @@
+{
+ "program": "driver-manager",
+ "phone_digits": "201228114668",
+ "forbidden_in_name": [
+  "اضغط",
+  "الوضع الحالي",
+  "حجم الخط الحالي",
+  "الصوت الحالي",
+  "مفعّل",
+  "متوقف",
+  "محدد",
+  "شغال",
+  "مقفول"
+ ],
+ "na_rules": [],
+ "name_ar": "مدير التعريفات",
+ "readmes": [
+  "README-AR.txt",
+  "README-EN.txt"
+ ],
+ "language": {
+  "kind": "cs_dict",
+  "def_file": "Loc.cs"
+ },
+ "key_registrations": [
+  "RegisterAlt\\(\\s*'(?P<key>[A-Z])'",
+  "\\((?P<combo>Keys\\.Alt[^)]*)\\)",
+  "Alt\\(Keys\\.(?P<key>[A-Z])\\b"
+ ],
+ "labels": [
+  {
+   "id": "dark",
+   "toggle": true,
+   "name_ar": "زر الوضع",
+   "files": [
+    "MainForm.cs"
+   ],
+   "pair": [
+    "item.themeDark",
+    "item.themeLight"
+   ]
+  }
+ ],
+ "title_version_patterns": [
+  "Text\\s*=\\s*Loc\\.T\\(\"app\\.name\"\\)[^;]*Version"
+ ],
+ "onscreen_settings": []
+}
