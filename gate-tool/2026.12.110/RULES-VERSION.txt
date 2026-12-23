@@ -1,0 +1,6 @@
+قواعد التطبيقات — الإصدار المرجعي
+rules_stamp: e57366e307f8b9e6faa59e78ed051cc04807daf2cd483cacc47ba071b488950b
+rules_count: 65
+synced_at: 2026-12-23 12:55
+الملف المرجعي: rules.json (البوابة بتقرا ده). الشيت: rules-sheet.csv.
+لو النسخة اللي في إيدك rules_stamp بتاعها مختلف، نسختك قديمة: شغّل python3 gate.py --check-rules <مسار rules.json>

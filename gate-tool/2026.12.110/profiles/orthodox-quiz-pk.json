@@ -1,0 +1,69 @@
+{
+ "program": "orthodox-quiz-pk",
+ "name_ar": "المسابقة الأرثوذكسية — باكستان",
+ "phone_digits": "201228114668",
+ "forbidden_in_name": [
+  "اضغط",
+  "الحالة الحالية",
+  "القيمة الحالية",
+  "مفعّل",
+  "متوقف"
+ ],
+ "readmes": [
+  "README-AR.txt",
+  "README-EN.txt"
+ ],
+ "language": {
+  "kind": "cs_en_dict",
+  "file": "Strings.cs"
+ },
+ "key_registrations": [
+  "case\\s+'(?P<key>[A-Za-z])'\\s*:"
+ ],
+ "labels": [
+  {
+   "id": "theme",
+   "toggle": true,
+   "name_ar": "زر الوضع",
+   "files": [
+    "Application.cs"
+   ],
+   "pair": [
+    "Dark theme",
+    "Light theme"
+   ]
+  },
+  {
+   "id": "font",
+   "toggle": true,
+   "name_ar": "زر حجم الخط",
+   "files": [
+    "Application.cs"
+   ],
+   "pair": [
+    "Bigger text",
+    "Smaller text"
+   ]
+  }
+ ],
+ "presence": {
+  "font": {
+   "files": [
+    "Application.cs"
+   ],
+   "pattern": "Bigger text|Theme.Large",
+   "msg_ok": "حجم الخط إعداد (نص كبير عريض)",
+   "msg_fail": "مفيش إعداد حجم خط"
+  },
+  "whatsnew": {
+   "files": [
+    "Application.cs"
+   ],
+   "pattern": "whats|What's new|الجديد",
+   "msg_ok": "في شاشة جديد",
+   "msg_fail": "مفيش شاشة جديد"
+  }
+ },
+ "onscreen_settings": [],
+ "title_version_patterns": []
+}

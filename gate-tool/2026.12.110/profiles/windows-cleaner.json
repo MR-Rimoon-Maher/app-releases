@@ -1,0 +1,72 @@
+{
+ "program": "windows-cleaner",
+ "name_ar": "منظف ويندوز",
+ "readmes": [
+  "README-AR.txt",
+  "README-EN.txt"
+ ],
+ "phone_digits": "201228114668",
+ "language": {
+  "kind": "cs_en_dict",
+  "file": "Strings.cs"
+ },
+ "key_registrations": [
+  "RegisterAlt\\(\\s*'(?P<key>[A-Z])'"
+ ],
+ "title_decl": [
+  "\\bText\\s*=\\s*T\\("
+ ],
+ "labels": [
+  {
+   "id": "dark",
+   "toggle": true,
+   "name_ar": "زر الوضع",
+   "files": [
+    "Application.cs"
+   ],
+   "locate": [
+    "darkPick=new CheckBox"
+   ],
+   "name_fields": [
+    "AccessibleName\\s*=\\s*([^,}]+)"
+   ]
+  },
+  {
+   "id": "startup",
+   "name_ar": "بدء ويندوز",
+   "files": [
+    "Application.cs"
+   ],
+   "locate": [
+    "startupPick=new CheckBox"
+   ],
+   "name_fields": [
+    "AccessibleName\\s*=\\s*([^,}]+)"
+   ]
+  }
+ ],
+ "presence": {
+  "font": {
+   "files": [
+    "Application.cs"
+   ],
+   "pattern": "settingsMenu\\.DropDownItems\\.Add\\(fontMenu\\)",
+   "msg_ok": "حجم الخط إعداد جوه قائمة الإعدادات",
+   "msg_fail": "حجم الخط مش موجود جوه قائمة الإعدادات"
+  },
+  "startup": {
+   "files": [
+    "Application.cs"
+   ],
+   "pattern": "startupPick=new CheckBox",
+   "msg_ok": "في تشيك بوكس للبدء مع ويندوز",
+   "msg_fail": "مفيش تشيك بوكس للبدء مع ويندوز"
+  }
+ },
+ "na_rules": [],
+ "title_version_patterns": [
+  "Text\\s*=\\s*T\\(\"منظف ويندوز\"\\)[^;]*AppVersion"
+ ],
+ "onscreen_settings": [],
+ "forbidden_in_name": []
+}
