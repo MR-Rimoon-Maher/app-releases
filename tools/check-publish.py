@@ -41,7 +41,7 @@ APPS = [
     ("YouTube Tools", "youtube-tools/latest.json", [], "M1bL4A", "youtube-tools"),
     ("Download Manager", "download-manager/latest.json", ["DownloadManagerSetup.exe"], None, "download-manager"),
     ("iPhone Companion", "iphone-companion/latest.json", [], None, "iphone-companion"),
-    ("Virus Scanner", "virus-scanner/latest.json", [], None, "virus-scanner"),
+    ("Virus Scanner", "virus-scanner/latest.json", ["ActiveAntivirusSetup-latest.exe"], None, "virus-scanner"),
     ("Media Player", "media-player.json", ["MediaPlayerSetup.exe"], None, "media-player"),
     ("Channel Updater", "channel-updater/version.txt", ["ChannelUpdaterSetup-latest.exe"], None, "channel-updater"),
     ("Al-Rawi", "al-rawi/latest.json", [], None, "al-rawi"),
