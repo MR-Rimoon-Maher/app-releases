@@ -1,0 +1,91 @@
+{
+ "program": "knowledge-quest",
+ "phone_digits": "201228114668",
+ "forbidden_in_name": [
+  "اضغط",
+  "الوضع الحالي",
+  "حجم الخط الحالي",
+  "الصوت الحالي",
+  "مفعّل",
+  "متوقف",
+  "محدد",
+  "شغال",
+  "مقفول"
+ ],
+ "na_rules": [],
+ "name_ar": "كنوز المعرفة",
+ "readmes": [
+  "README-AR.txt",
+  "README-EN.txt"
+ ],
+ "language": {
+  "kind": "cs_en_dict_array",
+  "file": "Strings.cs"
+ },
+ "key_registrations": [
+  "RegisterAlt\\(\\s*'(?P<key>[A-Z])'",
+  "\\((?P<combo>Keys\\.Alt[^)]*)\\)",
+  "Alt\\(Keys\\.(?P<key>[A-Z])\\b"
+ ],
+ "labels": [
+  {
+   "id": "dark",
+   "toggle": true,
+   "name_ar": "زر الوضع",
+   "files": [
+    "MainForm.cs"
+   ],
+   "pair": [
+    "الوضع الغامق",
+    "الوضع الفاتح"
+   ]
+  },
+  {
+   "id": "sound",
+   "toggle": true,
+   "name_ar": "زر الصوت",
+   "files": [
+    "MainForm.cs"
+   ],
+   "pair": [
+    "كتم الصوت",
+    "تشغيل الصوت"
+   ]
+  },
+  {
+   "id": "font",
+   "toggle": true,
+   "name_ar": "زر الخط",
+   "files": [
+    "MainForm.cs"
+   ],
+   "pair": [
+    "تكبير الخط",
+    "تصغير الخط"
+   ]
+  }
+ ],
+ "title_version_patterns": [
+  "Text\\s*=\\s*T\\(\"كنوز المعرفة[^\"]*\\d+\\.\\d+"
+ ],
+ "onscreen_settings": [
+  "themeBtn",
+  "largeBtn",
+  "langBtn",
+  "startupBox"
+ ],
+ "rules": {
+  "R-04": {
+   "symbols": [
+    "FetchManifest",
+    "KickSelfUpdate",
+    "CompareVersions"
+   ]
+  },
+  "R-05": {
+   "symbols": [
+    "CompareVersions"
+   ]
+  }
+ }
+}

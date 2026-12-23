@@ -1,0 +1,61 @@
+{
+ "program": "active-antivirus",
+ "phone_digits": "201228114668",
+ "forbidden_in_name": [
+  "اضغط",
+  "الوضع الحالي",
+  "حجم الخط الحالي",
+  "الصوت الحالي",
+  "مفعّل",
+  "متوقف",
+  "محدد",
+  "شغال",
+  "مقفول"
+ ],
+ "na_rules": [],
+ "name_ar": "مضاد الفيروسات",
+ "readmes": [
+  "setup/README-AR.tmpl",
+  "setup/README-EN.tmpl"
+ ],
+ "language": {
+  "kind": "resx_keys",
+  "def_file": "L.cs"
+ },
+ "key_registrations": [
+  "RegisterAlt\\(\\s*'(?P<key>[A-Z])'",
+  "\\((?P<combo>Keys\\.Alt[^)]*)\\)",
+  "Alt\\(Keys\\.(?P<key>[A-Z])\\b"
+ ],
+ "labels": [
+  {
+   "id": "dark",
+   "toggle": true,
+   "name_ar": "زر الوضع",
+   "files": [
+    "MainForm.cs"
+   ],
+   "pair": [
+    "menu.view.dark",
+    "menu.view.light"
+   ]
+  },
+  {
+   "id": "font",
+   "toggle": true,
+   "name_ar": "زر الخط",
+   "files": [
+    "MainForm.cs"
+   ],
+   "pair": [
+    "تكبير الخط",
+    "تصغير الخط"
+   ]
+  }
+ ],
+ "title_version_patterns": [],
+ "title_decl": [
+  "Text\\s*=\\s*L\\.T\\(\"app\\.title\"\\)"
+ ],
+ "onscreen_settings": []
+}

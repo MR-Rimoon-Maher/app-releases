@@ -59,6 +59,7 @@ OK, BAD, WARN = "✓", "✗", "⚠"
 GATE_DIR = "gate-reports"
 GATE_SCHEMA = "release-gate-report/1"
 GATE_MARKER = GATE_DIR + "/LATEST_GATE"
+GATE_ZIP = "gate-tool/release-gate-latest.zip"
 
 # خط الأساس: النسخ اللي اتنشرت قبل ٢١ ديسمبر ٢٠٢٦، قبل ما التقرير يبقى شرط نشر.
 # دي مسجّلة صريحة عشان الفحص يبقى أخضر من غير ما نكدب على نفسه؛ وأي نسخة أحدث
@@ -141,9 +142,11 @@ def list_reports(report_dir=GATE_DIR, local=False):
         except OSError:
             return []
     try:
-        data = json.loads(fetch(API + report_dir + "?ref=main",
-                                headers={"Accept": "application/vnd.github+json",
-                                         "Authorization": "Bearer " + os.environ.get("GITHUB_TOKEN", "")}))
+        hdrs = {"Accept": "application/vnd.github+json"}
+        _tok = os.environ.get("GITHUB_TOKEN")
+        if _tok:
+            hdrs["Authorization"] = "Bearer " + _tok
+        data = json.loads(fetch(API + report_dir + "?ref=main", headers=hdrs))
         return sorted(item["name"] for item in data if item.get("type") == "file")
     except Exception:  # noqa: BLE001
         return []
@@ -151,9 +154,16 @@ def list_reports(report_dir=GATE_DIR, local=False):
 
 def gate_report_paths(key, version, sha, report_dir=GATE_DIR):
     """الأسماء المتوقعة لتقرير البوابة (بالبصمة، عشان أي ملف تاني مايلزمش)."""
-    return [f"{report_dir}/{key}-{version}-{sha}.json",
-            f"{report_dir}/{key}-{version}-{sha}.txt",
-            f"{report_dir}/{key}-{version}-{sha}.md"]
+    names = [key]
+    alias = GATE_ALIASES.get(key)
+    if alias:
+        names.append(re.sub(r"[^a-z0-9]+", "-", alias.lower()).strip("-"))
+    out = []
+    for n in names:
+        out += [f"{report_dir}/{n}-{version}-{sha}.json",
+                f"{report_dir}/{n}-{version}-{sha}.txt",
+                f"{report_dir}/{n}-{version}-{sha}.md"]
+    return out
 
 
 def _candidates(key, version, sha, report_dir, local):
@@ -274,13 +284,32 @@ def parse_gate_report(raw):
             "gate_version": locals().get("gv")}
 
 
+_GATE_VER_CACHE = []
+
+
 def latest_gate_version():
-    """أقل إصدار بوابة مقبول — بيتحدّث لما تقرير أحدث يتأرشف."""
+    """أقل إصدار بوابة مقبول — بيتقري من `gate-tool/release-gate-latest.zip` المنشور
+    نفسه وقت الفحص، مش من ملف محلي، عشان وكيلين مايختلفوش على أنهي بوابة هي الحالية.
+    لو الـzip مش متاح (شبكة/توكن)، بيرجع لملف `gate-reports/LATEST_GATE`."""
+    if _GATE_VER_CACHE:
+        return _GATE_VER_CACHE[0]
+    ver = None
     try:
-        with open(GATE_MARKER, encoding="utf-8") as fh:
-            return fh.read().strip() or None
-    except OSError:
-        return None
+        import io
+        import zipfile
+        blob = repo_file(GATE_ZIP)
+        with zipfile.ZipFile(io.BytesIO(blob)) as z:
+            ver = z.read("VERSION").decode("utf-8", "replace").strip() or None
+    except Exception:  # noqa: BLE001
+        ver = None
+    if not ver:
+        try:
+            with open(GATE_MARKER, encoding="utf-8") as fh:
+                ver = fh.read().strip() or None
+        except OSError:
+            ver = None
+    _GATE_VER_CACHE.append(ver)
+    return ver
 
 
 def _vnum(v):
@@ -306,7 +335,10 @@ def gate_check(app, key, version, sha, report_dir=GATE_DIR, local=False, privacy
             continue
         rep = parse_gate_report(raw)
         rver, rsha, verdict, program = rep["version"], rep["sha256"], rep["verdict"], rep["program"]
-        about_this_file = 1 if (rsha and rsha == sha) else 0
+        # تقرير نصي بيسمّي بصمة السيتاب وبصمة البرنامج مع بعض؛ المطابقة بأي بصمة
+        # جوه التقرير مقبولة، لأن السيتاب هو اللي بينشر. الاسم مش حجّة، البصمة هي.
+        _shas = {x.lower() for x in re.findall(r"[0-9a-fA-F]{64}", raw.decode("utf-8", "replace"))}
+        about_this_file = 1 if sha.lower() in _shas else 0
         if rep["schema"] != GATE_SCHEMA:
             # شكل مش معروف = خطر. الحقول الزيادة بتتعدّى، الشكل الغلط لأ.
             reason = (f"{app}: تقرير البوابة {path} شكله {rep['schema']!r} مش {GATE_SCHEMA} — "

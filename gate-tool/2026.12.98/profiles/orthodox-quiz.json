@@ -1,0 +1,60 @@
+{
+ "program": "orthodox-quiz",
+ "phone_digits": "201228114668",
+ "forbidden_in_name": [
+  "اضغط",
+  "الوضع الحالي",
+  "حجم الخط الحالي",
+  "الصوت الحالي",
+  "مفعّل",
+  "متوقف",
+  "محدد",
+  "شغال",
+  "مقفول"
+ ],
+ "na_rules": [],
+ "name_ar": "الكويز الأرثوذكسي",
+ "readmes": [
+  "setup/README-AR.txt",
+  "setup/README-EN.txt"
+ ],
+ "language": {
+  "kind": "cs_en_dict_array",
+  "file": "Strings.cs"
+ },
+ "key_registrations": [
+  "RegisterAlt\\(\\s*'(?P<key>[A-Z])'",
+  "\\((?P<combo>Keys\\.Alt[^)]*)\\)",
+  "Alt\\(Keys\\.(?P<key>[A-Z])\\b"
+ ],
+ "labels": [
+  {
+   "id": "dark",
+   "toggle": true,
+   "name_ar": "زر الوضع",
+   "files": [
+    "Application.cs"
+   ],
+   "pair": [
+    "الوضع الغامق",
+    "الوضع الفاتح"
+   ]
+  },
+  {
+   "id": "font",
+   "toggle": true,
+   "name_ar": "زر الخط",
+   "files": [
+    "Application.cs"
+   ],
+   "pair": [
+    "تكبير الخط",
+    "تصغير الخط"
+   ]
+  }
+ ],
+ "title_version_patterns": [
+  "Text\\s*=\\s*T\\(\"المسابقة الأرثوذكسية[^\"]*\\d+\\.\\d+"
+ ],
+ "onscreen_settings": []
+}
