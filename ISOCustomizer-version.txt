@@ -1,7 +1,7 @@
-1.2.8
-2b90222d2594e0b200f2989d3d4e25a6da29c5f616d6acb0743d2e1d1abee0af
-https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.8/ISOCustomizerSetup-1.2.8.exe
-sha256=2b90222d2594e0b200f2989d3d4e25a6da29c5f616d6acb0743d2e1d1abee0af
-url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.8/ISOCustomizerSetup-1.2.8.exe
+1.2.11
+e01c21a561935ef9d98011a51d048bad68de544f299dd5b4cdee80e3d6455df3
+https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.11/ISOCustomizerSetup-1.2.11.exe
+sha256=e01c21a561935ef9d98011a51d048bad68de544f299dd5b4cdee80e3d6455df3
+url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.11/ISOCustomizerSetup-1.2.11.exe
 portable_sha256=949d10dd9ac7a7bf3e19a3424e2fb063a30174f95fe7685aa248cf6423b0bbf4
 portable_url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.8/ISOCustomizer-Portable-1.2.8.zip
