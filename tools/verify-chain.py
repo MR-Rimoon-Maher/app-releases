@@ -39,6 +39,7 @@ DROPBOX = {
     "orthodox-quiz": ("Orthodox Quiz", "OrthodoxQuizSetup-"),
     "orthodox-quiz-android": ("Orthodox Quiz", "OrthodoxQuiz-Android-"),
     "qanawati-android": ("Qanawati", "Qanawati-"),
+    "orthodox-quiz-pk": ("Orthodox Quiz Pakistan", "OrthodoxQuizPKSetup-"),
     "isocustomizer": ("ISO Customizer", "ISOCustomizerSetup-"),
     "usb-doctor": ("USB Doctor", "USBDoctorSetup-"),
     "contacts-cleaner": ("Contacts Cleaner", "ContactsCleanerSetup-"),
