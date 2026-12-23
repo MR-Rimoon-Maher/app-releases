@@ -95,6 +95,7 @@ GATE_ALIASES = {
     "virus-scanner": "active antivirus",
     "driver-manager": "driver manager",
     "iphone-companion": "iphone companion",
+    "text-editor": "محرر النصوص",
 }
 
 # مسارات مطلقة بتفضح اسم مستخدم أو مجلد مؤقت — التقرير بيروح ريلز عامة
