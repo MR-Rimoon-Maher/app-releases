@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "updated": "2026-12-24T01:01:52+02:00",
+  "apps": [
+    {
+      "id": "windows-cleaner",
+      "version": "0.9.49",
+      "sha256": "5f61f1a1099c6edd1db55ebef39eab3efc4d688c5687a6c2d7b550365d996965",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/windows-cleaner-0.9.49/WindowsCleanerSetup.exe",
+      "manifest": "windows-cleaner-version.txt",
+      "size": 342015
+    }
+  ]
+}
