@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T01:10:06+02:00",
+  "updated": "2026-12-24T01:14:32+02:00",
   "apps": [
     {
       "id": "al-rawi",
@@ -94,7 +94,7 @@
       "id": "text-editor",
       "version": "1.15.5",
       "sha256": "19264a4a5c4aeeca308242e4546507f57a7cbff622e187e041cccd350c50d253",
-      "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/TextEditor-Setup-1.15.5.exe",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.15.5/TextEditor-Setup-1.15.5.exe",
       "manifest": "TextEditor-version.txt"
     },
     {
