@@ -43,10 +43,10 @@ APPS = [
     ("iPhone Companion", "iphone-companion/latest.json", [], None, "iphone-companion"),
     ("Virus Scanner", "virus-scanner/latest.json", [], None, "virus-scanner"),
     ("Media Player", "media-player.json", ["MediaPlayerSetup.exe"], None, "media-player"),
-    ("Channel Updater", "channel-updater/version.txt", [], None, "channel-updater"),
+    ("Channel Updater", "channel-updater/version.txt", ["ChannelUpdaterSetup-latest.exe"], None, "channel-updater"),
     ("Al-Rawi", "al-rawi/latest.json", [], None, "al-rawi"),
     ("Driver Manager", "driver-doctor-version.json", ["DriverManagerSetup.exe"], None, "driver-manager"),
-    ("PC Speed Up", "pc-speed-up-version.txt", [], "X5GM04", "pc-speed-up"),
+    ("PC Speed Up", "pc-speed-up-version.txt", ["PCSpeedUpSetup-latest.exe"], "X5GM04", "pc-speed-up"),
 ]
 
 OK, BAD, WARN = "✓", "✗", "⚠"
