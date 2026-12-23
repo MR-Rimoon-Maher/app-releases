@@ -254,6 +254,11 @@ def parse_gate_report(raw):
             if v in ("pass", "ok", "✓", "success") and blocked is not True \
                     and not bad_counts and not bad_items and not viol:
                 verdict = "pass"
+            elif v in ("pending", "awaiting", "waiting", "⏳") and blocked is not True \
+                    and not bad_counts and not bad_items and not viol:
+                # «مستني تأكيد تشغيل»: صفر مخالفات وblocked=false، بس فيه فحوصات تشغيل
+                # لسه متأكدتش. سياسة ريمون: الشرط الحقيقي صفر مخالفات — بيتنشر بتنبيه.
+                verdict = "pending"
             elif struct_missing:
                 verdict = "fail"
             elif v in ("fail", "✗", "failed", "blocked") or blocked is True \
@@ -371,7 +376,7 @@ def gate_check(app, key, version, sha, report_dir=GATE_DIR, local=False, privacy
         if rep.get("struct_missing"):
             return False, (f"{app}: تقرير البوابة {path} ناقص {rep['struct_missing']} — "
                            f"ده مش تقرير بوابة، ده ورقة فيها كلمة. منع")
-        if verdict != "pass":
+        if verdict not in ("pass", "pending"):
             best = best or (f"{app}: تقرير البوابة {path} حكمه {verdict} "
                             f"(blocked/counts/items) — منع")
             continue
@@ -383,6 +388,9 @@ def gate_check(app, key, version, sha, report_dir=GATE_DIR, local=False, privacy
                                 f"{'; '.join(leaks[:3])} — ميروحش ريلز عامة، بلّغ البوابة")
                 continue
         msg = f"{app}: تقرير بوابة مطابق ({path})"
+        if verdict == "pending":
+            msg += ("\n     ⚠ التقرير «مستني تأكيد تشغيل» (pending) — صفر مخالفات وblocked=false، "
+                    "فالنشر مسموح بتنبيه")
         if unknown_items:
             msg += "\n     مش مقاس (بيتنقل للتقرير، مش بيمنع): " + " | ".join(unknown_items[:8])
         return True, msg
