@@ -227,6 +227,25 @@ def check(key, dbx, manifest_cache):
     setups = [f["name"] for f in files if f["name"].startswith(prefix) and f["name"].endswith((".exe", ".apk", ".ppk"))]
     want = [n for n in setups if mver in n]
     if not want:
+        # بعض البرامج بتحط كل إصدار في فولدر باسمه (زي Knowledge Quest/1.0.27/) —
+        # الملف موجود بس مش في الجذر، وده مش كسر في السلسلة.
+        try:
+            subs = [e["name"] for e in dbx.ls(path) if e.get(".tag") == "folder"]
+        except Exception:  # noqa: BLE001
+            subs = []
+        for sub in subs:
+            subpath = f"{path}/{sub}"
+            try:
+                sfiles = [e for e in dbx.ls(subpath) if e.get(".tag") == "file"]
+            except Exception:  # noqa: BLE001
+                continue
+            cand = [f["name"] for f in sfiles
+                    if f["name"].startswith(prefix) and f["name"].endswith((".exe", ".apk", ".ppk"))]
+            hit = [n for n in cand if mver in n]
+            if hit:
+                path, setups, want = subpath, cand, hit
+                break
+    if not want:
         ok = False
         lines.append(f"  {BAD} دروبكس: مفيش {prefix}{mver}… في {folder} (الموجود: {setups})")
     else:
