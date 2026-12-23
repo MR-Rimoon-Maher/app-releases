@@ -1,0 +1,73 @@
+{
+ "program": "al-rawi",
+ "name_ar": "الراوي",
+ "phone_digits": "201228114668",
+ "forbidden_in_name": [
+  "اضغط",
+  "الوضع الحالي",
+  "حجم الخط الحالي",
+  "الصوت الحالي",
+  "مفعّل",
+  "متوقف",
+  "محدد",
+  "شغال"
+ ],
+ "na_rules": [],
+ "readmes": [],
+ "language": {
+  "kind": "cs_switch_cases",
+  "def_file": "MainForm.cs"
+ },
+ "key_registrations": [
+  "case\\s+Keys\\.(?P<key>[A-Z0-9])\\s*:"
+ ],
+ "labels": [
+  {
+   "id": "theme",
+   "toggle": true,
+   "name_ar": "زر الوضع",
+   "files": [
+    "MainForm.cs"
+   ],
+   "pair": [
+    "themeLight",
+    "themeDark"
+   ]
+  },
+  {
+   "id": "font",
+   "toggle": true,
+   "name_ar": "زر حجم الخط",
+   "files": [
+    "MainForm.cs"
+   ],
+   "pair": [
+    "fontUp",
+    "fontDown"
+   ]
+  }
+ ],
+ "presence": {
+  "font": {
+   "files": [
+    "MainForm.cs"
+   ],
+   "pattern": "case \"fontSize\"",
+   "msg_ok": "حجم الخط إعداد في البرنامج",
+   "msg_fail": "مفيش إعداد حجم خط"
+  },
+  "whatsnew": {
+   "files": [
+    "MainForm.cs"
+   ],
+   "pattern": "whatsnewTitle",
+   "msg_ok": "في شاشة «الجديد في هذا الإصدار»",
+   "msg_fail": "مفيش شاشة جديد"
+  }
+ },
+ "onscreen_settings": [],
+ "title_version_patterns": [],
+ "help": {
+  "entry": "MakeTool\\(\\s*S\\(\"help\"\\)|ShowView\\(\"help\"\\)|BuildHelp\\("
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "program": "text-editor",
+ "name_ar": "محرر النصوص",
+ "phone_digits": "201228114668",
+ "readmes": [
+  "README-AR.txt",
+  "README-EN.txt"
+ ],
+ "version_placeholders": [
+  "0.0.0"
+ ],
+ "forbidden_in_name": [
+  "اضغط",
+  "الوضع الحالي",
+  "حجم الخط الحالي",
+  "الصوت الحالي",
+  "مفعّل",
+  "متوقف",
+  "محدد",
+  "شغال",
+  "مقفول",
+  "معلمة",
+  "غير معلمة"
+ ],
+ "language": {
+  "kind": "go_tr2",
+  "file": "strings.go"
+ },
+ "key_registrations": [
+  "case '(?P<key>[A-Z])':"
+ ],
+ "labels": [
+  {
+   "id": "dark",
+   "toggle": true,
+   "name_ar": "زر الوضع",
+   "files": [
+    "dialogs.go"
+   ],
+   "pair": [
+    "chkDarkOn",
+    "chkDarkOff"
+   ]
+  },
+  {
+   "id": "lang",
+   "toggle": true,
+   "name_ar": "زر اللغة",
+   "files": [
+    "gui_windows.go"
+   ],
+   "pair": [
+    "toAr",
+    "toEn"
+   ]
+  }
+ ],
+ "presence": {
+  "font": {
+   "files": [
+    "dialogs.go"
+   ],
+   "pattern": "FontScale",
+   "msg_ok": "حجم الخط إعداد جوه شاشة الإعدادات",
+   "msg_fail": "مفيش إعداد لحجم الخط في الإعدادات"
+  },
+  "startup": {
+   "files": [
+    "dialogs.go"
+   ],
+   "pattern": "chkStart\\s*:=\\s*a\\.check\\(h, a\\.startLabel\\(\\)",
+   "msg_ok": "في خيار للبدء مع ويندوز في الإعدادات",
+   "msg_fail": "مفيش خيار للبدء مع ويندوز في الإعدادات"
+  }
+ },
+ "onscreen_settings": [],
+ "title_decl": [
+  "setText\\(a\\.hwnd, a\\.T\\(\"title\"\\)"
+ ],
+ "title_version_patterns": [],
+ "ui": {
+  "menu_bar": "pCreateMenu\\.Call\\(\\)|pCreatePopupMenu\\.Call\\(\\)",
+  "settings_menu": "menuItem\\(tools, cmdSettings|menuPopup\\(m, tools",
+  "shift_f10": "WM_CONTEXTMENU|vkApps|VK_APPS|TrackPopupMenu"
+ },
+ "help": {
+  "menu": "menuHelp|miHelp",
+  "about": "miAbout|عن البرنامج",
+  "update": "miCheckUpdate|فحص التحديث",
+  "site": "miDevPage|https?://",
+  "feedback": "miFeedback|ملاحظات"
+ },
+ "na_rules": [],
+ "key_map_function": "altKey",
+ "update": {
+  "install": "downloadSetup|runInstallerElevated|ShellExecute",
+  "compare": "newerVersion|parseUpdate"
+ }
+}
