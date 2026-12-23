@@ -1,8 +1,8 @@
 {
   "app": "iphone-companion",
-  "version": "1.4.5",
+  "version": "1.4.6",
   "build_date": "2026-12-24",
-  "setup_url": "https://api.github.com/repositories/1464261797/releases/assets/930995711",
-  "sha256": "27b309b683912a91563bb5035aadc0824d9c72b0768024ce00b524b335d257ee",
-  "size": 5494408
+  "setup_url": "https://api.github.com/repositories/1464261797/releases/assets/931074623",
+  "sha256": "5205ddab5604e6487abe3b3291a6bf7fa670d49f83af005ba4173eedc35079f7",
+  "size": 6589703
 }
