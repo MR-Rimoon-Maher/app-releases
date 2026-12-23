@@ -23,7 +23,7 @@ TALLY = "https://tally.so/r/"
 
 # app, manifest, latest files, tally form code (or None)
 APPS = [
-    ("Windows Cleaner", "windows-cleaner-version.txt", ["WindowsCleanerSetup-latest.exe"], None, "windows-cleaner"),
+    ("Windows Cleaner", "windows-cleaner-version.txt", ["WindowsCleanerSetup-latest.exe"], "1WV5zL", "windows-cleaner"),
     ("Text Editor", "TextEditor-version.txt", ["TextEditor-Setup-latest.exe"], None, "text-editor"),
     ("Knowledge Quest", "knowledgequest-version.txt", ["KnowledgeQuestSetup-latest.exe"], "X5W2MP", "knowledgequest"),
     ("Knowledge Quest Android", "knowledgequest-android-version.txt", ["KnowledgeQuest-Android-latest.apk"], None, "knowledgequest-android"),
