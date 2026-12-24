@@ -1,15 +1,15 @@
 {
- "version": "0.2.24",
- "url": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.24.exe",
- "url_win": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.24.exe",
- "sha256": "93e02284ee519965e2786c4b4071d4efdf95375a1237975bbc707dd00431f818",
- "sha256_win": "93e02284ee519965e2786c4b4071d4efdf95375a1237975bbc707dd00431f818",
- "size": 4356048,
- "url_android": "https://al-rawi.pages.dev/download/Rawi-0.2.24.apk",
- "sha256_android": "c9cdc6f276fc5df456ba24ce76a25085e5094415286afed5b2da86e5cb6a8dab",
+ "version": "0.2.26",
+ "url": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.26.exe",
+ "url_win": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.26.exe",
+ "sha256": "a4826f25e548766260f4a2562fb0a6588172c019844d73543fd046a6cb0856e7",
+ "sha256_win": "a4826f25e548766260f4a2562fb0a6588172c019844d73543fd046a6cb0856e7",
+ "size": 4357420,
+ "url_android": "https://al-rawi.pages.dev/download/Rawi-0.2.26.apk",
+ "sha256_android": "2252f7da5e95b0e508602e8703fb60cf77e998c8505277d75c8385ca3cdca749",
  "size_android": 6097960,
  "notes": {
-  "ar": "زرار الوضع وانت على الفاتح بيقول «الوضع الغامق»، ولما تدوس بيقول «الوضع الفاتح».\nزرار الخط وانت على العريض بيقول «الخط العادي»، ولما تدوس يرجع «الخط العريض».\n«خلفية القراءة» بتقول الخلفية اللي جاية، و«صوت القراءة» بتقول اسم الصوت اللي بعده، و«سرعة القراءة» بتقول السرعة اللي بعدها.\n«استمع للفصل» و«إيقاف الاستماع» بدل «الاستماع شغال، اضغط للإيقاف». نفس الحاجة في القايمة زي الشريط، واللغة و«يبدأ مع ويندوز» بقوا بنفس الطريقة.",
-  "en": "The mode button while he is on light says \"Dark mode\", and after pressing it says \"Light mode\".\nThe text button while the text is bold says \"Regular text\", and after pressing it says \"Bold text\".\n\"Reading background\" names the background it moves to, \"Reading voice\" names the next voice, and \"Reading speed\" names the next speed.\n\"Listen to the chapter\" and \"Stop listening\" instead of \"Listening is on, press to stop\". The menu says the same as the toolbar, and language and \"Start with Windows\" follow the same rule."
+  "ar": "الاختصار بيتعمل فعلًا، وبيتأكد إنه على القرص بعده: قائمة ابدأ وسطح المكتب، لكل المستخدمين الأول، ولو المجلد مش قابل للكتابة بيتعمل للمستخدم اللي بيثبّت. الاسم العربي الأول، ولو ما اتكتبش بيتعمل بالاسم اللاتيني Al-Rawi.\nمسار كل اختصار بيتكتب في setup.log بسطر واضح (start-menu و desktop)، فتقدر تشوفه بعينك مش تستنتجه.\nالإزالة بتشيل الاختصارين بالاسمين.\nالخط الكبير بقى بيكبّر كل حاجة معاه: العنوان وسطر الحالة والقايمة.\nالنافذة بتفتح على قد الشاشة اللي بتشتغل عليها.\nأمر --self-test بيطبع بصمة",
+  "en": "The shortcut is really made, and checked on disk after it is made: Start Menu and desktop, all users first, and for the installing user when that folder cannot be written. The Arabic name first, the Latin name Al-Rawi if the Arabic one cannot be written.\nEvery shortcut path is written into setup.log on its own line (start-menu and desktop), so it can be looked at instead of guessed.\nUninstall removes both shortcuts under both names.\nBigger text now grows everything with it: the title, the status line and the menu.\nThe window opens to fit the screen it runs on.\n--self-test prints the hash of the file actually running, with every text size at every font step."
  }
 }
