@@ -1,0 +1,50 @@
+{
+ "program": "iso-customizer",
+ "name_ar": "مخصّص أيزو ويندوز",
+ "phone_digits": "201228114668",
+ "forbidden_in_name": [
+  "اضغط",
+  "الحالة الحالية",
+  "القيمة الحالية",
+  "مفعّل",
+  "متوقف",
+  "محدد"
+ ],
+ "readmes": [],
+ "language": {
+  "kind": "cs_en_dict",
+  "file": "Strings.cs"
+ },
+ "key_registrations": [
+  "case\\s+Keys\\.(?P<key>[A-Z0-9])\\s*:"
+ ],
+ "labels": [
+  {
+   "id": "theme",
+   "toggle": true,
+   "name_ar": "زر الوضع",
+   "files": [
+    "MainForm.cs"
+   ],
+   "pair": [
+    "الوضع الفاتح",
+    "الوضع الغامق"
+   ]
+  }
+ ],
+ "presence": {
+  "font": {
+   "files": [
+    "MainForm.cs"
+   ],
+   "pattern": "صغير|كبير|حجم الخط",
+   "msg_ok": "حجم الخط إعداد في القائمة",
+   "msg_fail": "مفيش إعداد حجم خط"
+  }
+ },
+ "onscreen_settings": [],
+ "help": {
+  "entry": "_menu|MenuStrip"
+ },
+ "title_version_patterns": []
+}

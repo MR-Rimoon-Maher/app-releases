@@ -1,0 +1,69 @@
+{
+ "note": "اسم التقرير بيتكتب بالـslug اللاتيني. البوابة بتقبل الاسم العربي القديم والترميز (%D9…) كمان عند التحقق.",
+ "slugs": {
+  "text-editor": [
+   "text-editor",
+   "محرر النصوص"
+  ],
+  "windows-cleaner": [
+   "windows-cleaner",
+   "منظف ويندوز"
+  ],
+  "virus-scanner": [
+   "active-antivirus",
+   "virus-scanner",
+   "مضاد الفيروسات"
+  ],
+  "contacts-cleaner": [
+   "contacts-cleaner",
+   "منظف جهات الاتصال"
+  ],
+  "knowledge-quest": [
+   "knowledge-quest",
+   "كنوز المعرفة"
+  ],
+  "al-rawi": [
+   "al-rawi",
+   "الراوي"
+  ],
+  "media-player": [
+   "media-player",
+   "مشغل الوسائط"
+  ],
+  "usb-doctor": [
+   "usb-doctor",
+   "دكتور الفلاشة"
+  ],
+  "driver-manager": [
+   "driver-manager",
+   "مدير التعريفات"
+  ],
+  "download-manager": [
+   "download-manager",
+   "مدير التحميل"
+  ],
+  "iso-customizer": [
+   "iso-customizer",
+   "مخصص الأيزو",
+   "مخصّص أيزو ويندوز"
+  ],
+  "orthodox-quiz": [
+   "orthodox-quiz",
+   "الكويز الأرثوذكسي",
+   "المسابقة الأرثوذكسية"
+  ],
+  "orthodox-quiz-pk": [
+   "orthodox-quiz-pk",
+   "المسابقة الأرثوذكسية — باكستان",
+   "الكويز الباكستاني"
+  ],
+  "pc-speed-up": [
+   "pc-speed-up",
+   "PC Speed Up"
+  ],
+  "channel-updater": [
+   "channel-updater",
+   "Channel Updater"
+  ]
+ }
+}
