@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T11:47:30Z",
+  "updated": "2026-12-24T11:52:00Z",
   "apps": [
     {
       "id": "al-rawi",
@@ -157,6 +157,15 @@
       "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.15/ISOCustomizerSetup-1.2.15.exe",
       "reason": "R-69: اسم عنصر «حجم الخط» ثابت ومش بيقول الحجم الحالي. بوابة 119 لقتها بعد ما 1.2.15 اتنشرت؛ 1.2.16 بتصلّحها.",
       "published_at": "2026-12-24T11:42:02Z"
+    },
+    {
+      "id": "iso-customizer",
+      "version": "1.2.16",
+      "size": 703427,
+      "sha256": "b0bcdb3bfd3aac94a14f09d613a0291415dc06420ed11cb208d784b2a244e8d2",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.16/ISOCustomizerSetup-1.2.16.exe",
+      "reason": "Uninstall.exe /S بيرجع rc=0 ومابيشيلش حاجة: الفولدر والاختصارات والسجل كله فاضل. اتصلحت في 1.2.17.",
+      "published_at": "2026-12-24T11:44:56Z"
     }
   ]
 }
