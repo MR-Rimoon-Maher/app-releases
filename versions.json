@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T00:02:54Z",
+  "updated": "2026-12-24T00:07:39Z",
   "apps": [
     {
       "id": "al-rawi",
@@ -47,10 +47,11 @@
     },
     {
       "id": "iso-customizer",
-      "version": "1.2.11",
-      "sha256": "e01c21a561935ef9d98011a51d048bad68de544f299dd5b4cdee80e3d6455df3",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.11/ISOCustomizerSetup-1.2.11.exe",
-      "manifest": "ISOCustomizer-version.txt"
+      "version": "1.2.12",
+      "sha256": "b3407a66f2ff6646fc4f6d3eee11a69fec3a58fbdc37b9e3d62e7fd2538ad300",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.12/ISOCustomizerSetup-1.2.12.exe",
+      "manifest": "ISOCustomizer-version.txt",
+      "size": 722021
     },
     {
       "id": "knowledge-quest",
