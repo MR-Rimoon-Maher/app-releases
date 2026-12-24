@@ -1,13 +1,13 @@
 {
- "version": "0.2.22",
- "url": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.22.exe",
- "url_win": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.22.exe",
- "sha256": "d4b54472821a83ded97c560da3eab11f77e74878314bb3345c3c519851152a25",
- "sha256_win": "d4b54472821a83ded97c560da3eab11f77e74878314bb3345c3c519851152a25",
- "size": 4090300,
- "url_android": "https://al-rawi.pages.dev/download/Rawi-0.2.22.apk",
- "sha256_android": "95be79be878168bfbf21bc1765083be812f379f51afa6e8087efd52d87851b16",
- "size_android": 5704744,
+ "version": "0.2.23",
+ "url": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.23.exe",
+ "url_win": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.23.exe",
+ "sha256": "7ae0e97542389fa38772054356d0dd84913bbb777b93f3a3cb5c9d69a9fe0065",
+ "sha256_win": "7ae0e97542389fa38772054356d0dd84913bbb777b93f3a3cb5c9d69a9fe0065",
+ "size": 4320308,
+ "url_android": "https://al-rawi.pages.dev/download/Rawi-0.2.23.apk",
+ "sha256_android": "10895ba6563d11c3a8b11a90d02b228d245ef0a9a8cbc90089a041bdfadc0c0c",
+ "size_android": 6077480,
  "notes": {
   "ar": "الاستماع بقى ما بيقفش بعد أول سطر: كل فقرة بتتقرا بمشغّل صوت جديد، فمفيش فقرة بتطلع صامتة بسبب اللي قبلها.\nولو الصوت ما قدرش يكمل، البرنامج بيقول كده بصوت، وبيحفظ مكانك في نفس الفقرة، وتكمّل منها بـAlt+S لما ترجع.\nولما تنقل فصل وإنت بتسمع، Alt+N أو Alt+P بيقول عنوان الفصل الجديد ويكمّل قراية من أول فقرة.\nالمثبت بقى يشيل أثر التسطيب القديم اللي كان لكل مستخدم: مفتاح الإزالة القديم ومجلد البرنامج القديم في AppData.",
   "en": "Listening no longer stops after the first line: every paragraph is read with its own audio player, so no paragraph comes out silent because of the one before it.\nIf the voice cannot continue, the app says so out loud, saves your place at that paragraph, and Alt S carries on from there when you come back.\nMoving chapter while listening: Alt N or Alt P says the new chapter title and keeps reading from its first paragraph.\nThe installer now removes the old per-user install left behind: the old uninstall key and the old program folder under AppData."

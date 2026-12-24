@@ -4,10 +4,11 @@
   "apps": [
     {
       "id": "al-rawi",
-      "version": "0.2.22",
-      "sha256": "d4b54472821a83ded97c560da3eab11f77e74878314bb3345c3c519851152a25",
-      "url": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.22.exe",
-      "manifest": "al-rawi/latest.json"
+      "version": "0.2.23",
+      "sha256": "7ae0e97542389fa38772054356d0dd84913bbb777b93f3a3cb5c9d69a9fe0065",
+      "url": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.23.exe",
+      "manifest": "al-rawi/latest.json",
+      "size": 4320308
     },
     {
       "id": "channel-updater",
