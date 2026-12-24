@@ -1,9 +1,5 @@
-version=1.15.9
-url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.15.9/TextEditor-Setup-1.15.9.exe
-sha256=a51c1d90f1f810029e02f108adc76f1752687d64fcd2f2dd8ff8572cc0ee2c61
-notes_ar=- مجلد التثبيت بقى لاتيني: C:\Program Files\Rimoon Programs\TextEditor بدل الاسم العربي اللي كان بيكسر التثبيت والتشغيل في البيئات اللي مش UTF-8. الاسم العربي فضل في اسم البرنامج وفي أسماء الاختصارات.
-- عند التحديث، مجلد النسخ القديمة العربي واختصاراته بيتشالوا مرة واحدة، عشان يفضل نسخة واحدة على الجهاز.
-- رقم النسخة بقى واحد في كل مكان: VERSION.txt وسطر العنوان واسم السيتاب وخصائصه.
-notes_en=- The install folder is Latin now: C:\Program Files\Rimoon Programs\TextEditor, instead of the Arabic name that broke installs and launches in environments that are not UTF-8. The Arabic name stays on the program and on the shortcuts.
-- On update, the old Arabic folder and its shortcuts are removed once, so one copy stays.
-- The version number is the same everywhere: VERSION.txt, the title line, the setup name and its properties.
+version=1.16.0
+url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.0/TextEditor-Setup-1.16.0.exe
+sha256=2a37bc073b33997957c82348d8df9c3fb7a74e6d7edb4bbeb1811e251c595979
+notes_ar=
+notes_en=
