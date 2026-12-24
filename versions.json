@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T08:20:00Z",
+  "updated": "2026-12-24T09:15:00Z",
   "apps": [
     {
       "id": "al-rawi",
@@ -124,11 +124,11 @@
     },
     {
       "id": "windows-cleaner",
-      "version": "0.9.51",
-      "sha256": "0448b35aa2bb5a6f5fdb4d988640da55d86a064de368e6309ee0bd9224a4a8c2",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/windows-cleaner-0.9.51/WindowsCleanerSetup-0.9.51.exe",
+      "version": "0.9.52",
+      "sha256": "6b0e201060d9053104cf2466904d4844b0b55b2248af67501890dee898b0d45c",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/windows-cleaner-0.9.52/WindowsCleanerSetup-0.9.52.exe",
       "manifest": "windows-cleaner-version.txt",
-      "size": 341677
+      "size": 332693
     },
     {
       "id": "youtube-tools",
