@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T11:02:30Z",
+  "updated": "2026-12-24T11:04:00Z",
   "apps": [
     {
       "id": "al-rawi",
@@ -60,11 +60,11 @@
     },
     {
       "id": "knowledge-quest",
-      "version": "1.0.31",
-      "sha256": "54e7140388f2cf04fe6a2b6d78b5cc4a16fe11921962f668b61f7b4e11293a12",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/knowledgequest-1.0.31/KnowledgeQuestSetup-1.0.31.exe",
+      "version": "1.0.32",
+      "sha256": "d06e9dea9234911cf61f3713a69f90354ab2b86d4346f30bfe1af629658afd96",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/knowledgequest-1.0.32/KnowledgeQuestSetup-1.0.32.exe",
       "manifest": "knowledgequest-version.txt",
-      "size": 491927
+      "size": 486256
     },
     {
       "id": "media-player",
