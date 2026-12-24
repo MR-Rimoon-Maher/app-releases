@@ -43,10 +43,11 @@
     },
     {
       "id": "iphone-companion",
-      "version": "1.4.5",
-      "sha256": "27b309b683912a91563bb5035aadc0824d9c72b0768024ce00b524b335d257ee",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/iphone-companion-1.4.5/iPhoneCompanion-Setup-1.4.5.exe",
-      "manifest": "iphone-companion/latest.json"
+      "version": "1.4.9",
+      "sha256": "2ca02df55126f27e29968b708d657be04284b91fb982fec494b709755ce55d5f",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/iphone-companion-1.4.9/iPhoneCompanion-Setup-1.4.9.exe",
+      "manifest": "iphone-companion/latest.json",
+      "size": 6397541
     },
     {
       "id": "iso-customizer",
