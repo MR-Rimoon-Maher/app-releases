@@ -1,0 +1,42 @@
+Media Player (الملتيميديا بلاير) 1.2.29 - gate report
+============================================================
+
+version        1.2.29
+setup          MediaPlayerSetup-1.2.29.exe  41502720 bytes  sha256 cb52a32f4710dfc5e7200d1756489d51858d8822016f9c37933ff760fd30d4e9
+app            MediaPlayer.exe  520192 bytes  sha256 04270cba31ad75b6bf09cc5f08f8a927d1bf23d83c4ad99b23814bf3736763d1
+payload        40474120 bytes  503 files  sha256 6ac147580b2fa79b5d0705ad512905ca7674bb50799c06e084ae4971d90a6610
+extractor      602624 bytes  sha256 256feca8e274e5da655e2a284fabafd9f554365eb164862089dacd4e8276d282
+file list      26105 bytes  sha256 e47021357e74735d7ef7c0c1854121408c62d0bf57fdd6bc1040784b50a884e2
+
+build_requires_payload_extractor_list    pass (an Error in MediaPlayer.Setup.csproj; proved by moving 7zr.exe out: the build stopped)
+file_list_generated_from_payload         pass (tools/payload_manifest.py generate + check, 503 files, no difference)
+finished_setup_carries_all_three         pass (verify-exe searches the built file byte for byte)
+check_ship                               {"exit_code": 0, "problems": 0, "output": "check-ship: 0 problem(s)"}
+check_alt_keys                           {"exit_code": 0, "output": "Shortcuts: OK - nothing is registered twice in the same scope."}
+unit_tests                               {"exit_code": 0, "result": "Passed!  - Failed:     0, Passed:   160, Skipped:     0, Total:   160, Duration: 183 ms - MediaPlayer.Core.Tests.dll (net8.0)"}
+
+--- tools/check-ship.py ---
+version 1.2.29
+MediaPlayerSetup.exe 41502720 cb52a32f4710dfc5e7200d1756489d51858d8822016f9c37933ff760fd30d4e9
+MediaPlayer.exe 520192 04270cba31ad75b6bf09cc5f08f8a927d1bf23d83c4ad99b23814bf3736763d1
+language rules: no startup question, tick in the menu and in the window
+a11y report carries the file fingerprint
+install file list: 503 files, the manifest and the payload agree
+install: /S is silent, one file list, checked before and after the copy
+check-ship: 0 problem(s)
+
+--- tools/check-alt-keys.py (tail) ---
+  Ctrl+Z       src/MediaPlayer.App/StationListForm.cs:163   in RemovedBatch::BuildMenu  [Keys]
+
+Shortcuts: OK - nothing is registered twice in the same scope.
+
+--- dotnet test ---
+Passed!  - Failed:     0, Passed:   160, Skipped:     0, Total:   160, Duration: 183 ms - MediaPlayer.Core.Tests.dll (net8.0)
+
+--- not verified in this environment ---
+- running the setup on Windows
+- the silent install end to end
+- the UAC prompt
+- the removal on a real machine
+- screen readers and the fonts a real screen shows
+- --self-test, --setup-check, --nav-check and --a11y-audit need Windows or Wine; this environment has neither
