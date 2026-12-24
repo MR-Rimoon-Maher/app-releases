@@ -1,0 +1,36 @@
+تقرير بوابة النشر — مدير التعريفات 1.0.15
+====================================================
+
+السيتاب: DriverManagerSetup-1.0.15.exe — 225195 بايت
+sha256: a22f9134bee7e6689d97cb870e690d5bbdb763bd1befd7fd3a3729059a7c4249
+البرنامج: DriverDoctor.exe — 240128 بايت
+sha256: 7f8482cfc40a730201cb28e49b4855f1bf27f9de34fdd584febf9c1bd557d5f0
+أيقونة السيتاب: 16, 24, 32, 48, 64, 128, 256
+أيقونة البرنامج: 16, 24, 32, 48, 64, 128, 256
+السورس: driver-manager-src-1.0.15.zip — 405794 بايت
+sha256: 70aae561bab2de3a109d1d22d6d2aafc56eba77997546affaa88dc7b201b71a5
+
+— بوابة الإصدار (tools/check-ship.py): رمز الخروج 0، صفر مشاكل
+    version 1.0.15
+    setup 225195 bytes a22f9134bee7e6689d97cb870e690d5bbdb763bd1befd7fd3a3729059a7c4249
+    check-ship: 0 problem(s)
+
+— بوابة الاختصارات (tools/check-alt-keys.py): رمز الخروج 0
+    Shortcuts: OK - nothing is registered twice in the same scope.
+
+— اللي اتقاس على البناء ده:
+    dotnet build -c Release: 0 warnings, 0 errors
+    makensis installer.nsi: setup built, 4 known template warnings (unused uninstall button helpers; no instfiles page in the uninstaller because removal runs in the page function)
+    --update-selftest: 9 version-file cases + 5 fingerprint cases pass
+    --a11y-audit --lang ar: pass, no findings, 4 screens; run with settings carrying lang=en, lang= empty and no file - all three reported Arabic
+    --self-test: RESULT OK at 1366x768 and 1024x768; fingerprint equals the sha256 of DriverDoctor.exe
+    setup icon: 7 sizes 16/24/32/48/64/128/256 measured on the built setup with pefile
+
+— اللي مش متقاس هنا (المختبر على ويندوز):
+    - a real install and uninstall on Windows
+    - the UAC prompt
+    - the setup pages in a live run
+    - screen readers
+
+— قياس المختبر على نفس البناء: pass: Start-menu shortcuts created (English fallback used), desktop shortcut created, silent uninstall clean, program opens in Arabic, settings.ini lang=ar, icon 7 sizes, --self-test matched
+

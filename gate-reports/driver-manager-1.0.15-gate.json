@@ -1,0 +1,97 @@
+{
+  "app": "Driver Manager (مدير التعريفات)",
+  "version": "1.0.15",
+  "generated_at": "2026-12-24T14:51:00+02:00",
+  "artifacts": {
+    "setup": {
+      "file": "DriverManagerSetup-1.0.15.exe",
+      "bytes": 225195,
+      "sha256": "a22f9134bee7e6689d97cb870e690d5bbdb763bd1befd7fd3a3729059a7c4249",
+      "icon_sizes": [
+        16,
+        24,
+        32,
+        48,
+        64,
+        128,
+        256
+      ]
+    },
+    "program": {
+      "file": "DriverDoctor.exe",
+      "bytes": 240128,
+      "sha256": "7f8482cfc40a730201cb28e49b4855f1bf27f9de34fdd584febf9c1bd557d5f0",
+      "icon_sizes": [
+        16,
+        24,
+        32,
+        48,
+        64,
+        128,
+        256
+      ]
+    },
+    "source_zip": {
+      "file": "driver-manager-src-1.0.15.zip",
+      "bytes": 405794,
+      "sha256": "70aae561bab2de3a109d1d22d6d2aafc56eba77997546affaa88dc7b201b71a5"
+    }
+  },
+  "version_strings": {
+    "VERSION.txt": "1.0.15",
+    "Directory.Build.props": "1.0.15 / 1.0.15.0",
+    "installer.nsi APPVERSION": "1.0.15",
+    "installer.nsi VIProductVersion": "1.0.15.0"
+  },
+  "gate": {
+    "check_ship": {
+      "exit_code": 0,
+      "problems": 0,
+      "output": [
+        "version 1.0.15",
+        "setup 225195 bytes a22f9134bee7e6689d97cb870e690d5bbdb763bd1befd7fd3a3729059a7c4249",
+        "check-ship: 0 problem(s)"
+      ]
+    },
+    "check_alt_keys": {
+      "exit_code": 0,
+      "output_tail": "Shortcuts: OK - nothing is registered twice in the same scope."
+    }
+  },
+  "self_measurements": [
+    {
+      "check": "dotnet build -c Release",
+      "result": "0 warnings, 0 errors"
+    },
+    {
+      "check": "makensis installer.nsi",
+      "result": "setup built, 4 known template warnings (unused uninstall button helpers; no instfiles page in the uninstaller because removal runs in the page function)"
+    },
+    {
+      "check": "--update-selftest",
+      "result": "9 version-file cases + 5 fingerprint cases pass"
+    },
+    {
+      "check": "--a11y-audit --lang ar",
+      "result": "pass, no findings, 4 screens; run with settings carrying lang=en, lang= empty and no file - all three reported Arabic"
+    },
+    {
+      "check": "--self-test",
+      "result": "RESULT OK at 1366x768 and 1024x768; fingerprint equals the sha256 of DriverDoctor.exe"
+    },
+    {
+      "check": "setup icon",
+      "result": "7 sizes 16/24/32/48/64/128/256 measured on the built setup with pefile"
+    }
+  ],
+  "not_measured_here": [
+    "a real install and uninstall on Windows",
+    "the UAC prompt",
+    "the setup pages in a live run",
+    "screen readers"
+  ],
+  "lab_measurement": {
+    "build": "225,195 / a22f9134bee7e6689d97cb870e690d5bbdb763bd1befd7fd3a3729059a7c4249",
+    "result": "pass: Start-menu shortcuts created (English fallback used), desktop shortcut created, silent uninstall clean, program opens in Arabic, settings.ini lang=ar, icon 7 sizes, --self-test matched"
+  }
+}
