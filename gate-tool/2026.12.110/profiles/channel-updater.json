@@ -1,0 +1,20 @@
+{
+ "program": "channel-updater",
+ "name_ar": "برنامج قنوات الريسيفر",
+ "phone_digits": "201228114668",
+ "update": {
+  "symbols": [
+   "OwnVersionText",
+   "CheckUpdate",
+   "SilentUpdateCheck"
+  ]
+ },
+ "readmes": [
+  "README_ar.txt",
+  "README_en.txt"
+ ],
+ "help": {
+  "menu": "مساعدة",
+  "update": "التحقق من وجود نسخة جديدة|Check for a new version"
+ }
+}
