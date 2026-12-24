@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T11:11:30Z",
+  "updated": "2026-12-24T11:13:00Z",
   "apps": [
     {
       "id": "al-rawi",
@@ -108,11 +108,11 @@
     },
     {
       "id": "usb-doctor",
-      "version": "1.4.18",
-      "sha256": "1d77a22cc44f99d8955516f4359c108bef80e5cee96445f05155705b788c396f",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/usb-doctor-1.4.18/USBDoctorSetup-1.4.18.exe",
+      "version": "1.4.19",
+      "sha256": "2ffb56aa8577befc85d4ab3ee1ccd938cdb5826de057a36bc4e0a1e9a48ed134",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/usb-doctor-1.4.19/USBDoctorSetup-1.4.19.exe",
       "manifest": "usb-doctor-version.txt",
-      "size": 368640
+      "size": 371200
     },
     {
       "id": "virus-scanner",
