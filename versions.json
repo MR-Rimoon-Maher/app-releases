@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T11:42:30Z",
+  "updated": "2026-12-24T11:43:30Z",
   "apps": [
     {
       "id": "al-rawi",
@@ -52,11 +52,11 @@
     },
     {
       "id": "iso-customizer",
-      "version": "1.2.15",
-      "sha256": "04ac6458bb136106e96cbc8f2e37c8925c119d570a45d96eec47b1919488afb1",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.15/ISOCustomizerSetup-1.2.15.exe",
+      "version": "1.2.14",
+      "sha256": "68c3356a843dbfd84b3c5e4baee636b2c92befb9e8408bd7d82e7004ef5a3d9f",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.14/ISOCustomizerSetup-1.2.14.exe",
       "manifest": "ISOCustomizer-version.txt",
-      "size": 713915
+      "size": 719826
     },
     {
       "id": "knowledge-quest",
@@ -148,6 +148,15 @@
       "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/contacts-cleaner-1.0.40/ContactsCleanerSetup-1.0.40.exe",
       "reason": "السيتاب بيقارن حجم البرنامج على الديسك (192,512) برقم ثابت قديم (192000) فبيرفض نفسه ويوقف التسطيب. البرنامج نفسه سليم؛ العيب في السيتاب.",
       "published_at": "2026-12-24T11:28:08Z"
+    },
+    {
+      "id": "iso-customizer",
+      "version": "1.2.15",
+      "size": 713915,
+      "sha256": "04ac6458bb136106e96cbc8f2e37c8925c119d570a45d96eec47b1919488afb1",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.15/ISOCustomizerSetup-1.2.15.exe",
+      "reason": "R-69: اسم عنصر «حجم الخط» ثابت ومش بيقول الحجم الحالي. بوابة 119 لقتها بعد ما 1.2.15 اتنشرت؛ 1.2.16 بتصلّحها.",
+      "published_at": "2026-12-24T11:42:02Z"
     }
   ]
 }
