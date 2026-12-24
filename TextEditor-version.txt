@@ -1,5 +1,7 @@
-version=1.15.7
-url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.15.7/TextEditor-Setup-1.15.7.exe
-sha256=31e4cd38b18ccb80e0af8fc063c5bd5aafe114fa7536de0a04529dba787ab9ac
-notes_ar=- التحديث بقى بيتقرا من رابط الريل بتاج ثابت اسمه versions، مش من raw.githubusercontent اللي كان ساعات بيرجّع نسخة قديمة؛ ولو الرابط ده مش متاح البرنامج بيقرا نفس الملف من GitHub API، ولو الاتنين مش متاحين بيسكت ومش بيقول إنه محدّث. - عند الفتح: مفيش تحديث = مفيش أي كلام خالص، لا رسالة ولا صندوق ولا سطر ولا صوت، والفحص بيفضل شغال في الخلفية. - «فحص التحديثات» اللي إنت بتطلبه بنفسك لسه بيرد بجملة واحدة واضحة.
-notes_en=- The update check now reads the release asset under the fixed versions tag, not raw.githubusercontent.com, which sometimes answered with an older copy; if that link is unavailable the program reads the same file from the GitHub API, and if neither answers it says nothing and never claims to be up to date. - At launch: no update means no words at all, no message, no box, no status line, no sound, and the background check keeps running. - Check for updates, when you ask for it yourself, still answers in one clear line.
+version=1.15.8
+url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.15.8/TextEditor-Setup-1.15.8.exe
+sha256=1ed981cec85dc3d0d0500b382103e1c3b43aef006a980946f2cd840ea80b6246
+notes_ar=- التحقق بعد
+notes_en=- After-install check: the program writes down the version it is about to install before the setup runs, then compares that with its own on the next start. If the update did not land, it says so in one sentence naming both versions and keeps the old copy running.
+- Nothing is read from the raw host any more: each program's version is read from one published file (versions.json) on the release asset, and from the GitHub API when that asset cannot be read. No program treats itself as up to date because of a stale copy.
+- The old raw host is refused outright when reading the update, not kept as a fallback of any kind.
