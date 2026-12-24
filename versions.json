@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T09:15:00Z",
+  "updated": "2026-12-24T09:16:30Z",
   "apps": [
     {
       "id": "al-rawi",
@@ -100,11 +100,11 @@
     },
     {
       "id": "text-editor",
-      "version": "1.15.8",
-      "sha256": "1ed981cec85dc3d0d0500b382103e1c3b43aef006a980946f2cd840ea80b6246",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.15.8/TextEditor-Setup-1.15.8.exe",
+      "version": "1.15.9",
+      "sha256": "a51c1d90f1f810029e02f108adc76f1752687d64fcd2f2dd8ff8572cc0ee2c61",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.15.9/TextEditor-Setup-1.15.9.exe",
       "manifest": "TextEditor-version.txt",
-      "size": 3548016
+      "size": 4515758
     },
     {
       "id": "usb-doctor",
