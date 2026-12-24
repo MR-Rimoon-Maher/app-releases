@@ -128,10 +128,11 @@
     },
     {
       "id": "youtube-tools",
-      "version": "2.2.11",
-      "sha256": "138beb8ba8b8a323c7cefaa7bccd9b489902a38c7ed076aa67685b59ac79fc79",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.11/YouTubeToolsSetup-2.2.11.exe",
-      "manifest": "youtube-tools/latest.json"
+      "version": "2.2.12",
+      "sha256": "2014e9e13272bf372f1315c1b96963715e6dd6db4ab45a43da96d49f477b8064",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.12/YouTubeToolsSetup-2.2.12.exe",
+      "manifest": "youtube-tools/latest.json",
+      "size": 26504676
     }
   ]
 }
