@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T23:51:05Z",
+  "updated": "2026-12-24T00:02:54Z",
   "apps": [
     {
       "id": "al-rawi",
@@ -77,11 +77,11 @@
     },
     {
       "id": "orthodox-quiz-pk",
-      "version": "1.0.15",
-      "sha256": "84d5f823d4dcfea04c8de9c2762991a2ff6856e7fd49ceb0705fec89943dc7aa",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-pk-1.0.15/OrthodoxQuizPKSetup-1.0.15.exe",
+      "version": "1.0.16",
+      "sha256": "bd9fd6d93e6af6e72b6a3ee4eb8efc7ffaf6b7a616f24554d52c2052ff1df5d5",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-pk-1.0.16/OrthodoxQuizPKSetup-1.0.16.exe",
       "manifest": "orthodox-quiz-pk-version.txt",
-      "size": 525341
+      "size": 525822
     },
     {
       "id": "pc-speed-up",
@@ -92,10 +92,11 @@
     },
     {
       "id": "text-editor",
-      "version": "1.15.5",
-      "sha256": "19264a4a5c4aeeca308242e4546507f57a7cbff622e187e041cccd350c50d253",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.15.5/TextEditor-Setup-1.15.5.exe",
-      "manifest": "TextEditor-version.txt"
+      "version": "1.15.7",
+      "sha256": "31e4cd38b18ccb80e0af8fc063c5bd5aafe114fa7536de0a04529dba787ab9ac",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.15.7/TextEditor-Setup-1.15.7.exe",
+      "manifest": "TextEditor-version.txt",
+      "size": 3547900
     },
     {
       "id": "usb-doctor",
