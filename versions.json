@@ -11,10 +11,11 @@
     },
     {
       "id": "channel-updater",
-      "version": "1.0.8",
-      "sha256": "1cd85bf2c9970e6a73af032760c674389e0df5ed8b254a797f052ea2724292ce",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/channel-updater-1.0.8/ChannelUpdaterSetup-1.0.8.exe",
-      "manifest": "channel-updater/version.txt"
+      "version": "1.0.9",
+      "sha256": "b08b1f133a28964542541d1bc39e58eeeae0dd855c3f92f88abc4e5f9cabc56a",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/channel-updater-1.0.9/ChannelUpdaterSetup-1.0.9.exe",
+      "manifest": "channel-updater/version.txt",
+      "size": 266752
     },
     {
       "id": "contacts-cleaner",
@@ -26,10 +27,11 @@
     },
     {
       "id": "download-manager",
-      "version": "1.0.16",
-      "sha256": "7d127c9eab0aaf22b7c75fb6b895c548ba3b30175b9227b5ad31b29b8f9f450f",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.16/DownloadManagerSetup.exe",
-      "manifest": "download-manager/latest.json"
+      "version": "1.0.20",
+      "sha256": "dd1bf06544d2e0f39a099601aadbeb093404929929a73dfebed216e16b880fa1",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.20/DownloadManagerSetup-1.0.20.exe",
+      "manifest": "download-manager/latest.json",
+      "size": 823705
     },
     {
       "id": "driver-manager",
@@ -87,10 +89,11 @@
     },
     {
       "id": "pc-speed-up",
-      "version": "1.0.2",
-      "sha256": "30cdbd47143031adff68d79d9872c26b695dde733318ec992cfdddc2055dcd70",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/pc-speed-up-1.0.2/PCSpeedUpSetup-1.0.2.exe",
-      "manifest": "pc-speed-up-version.txt"
+      "version": "1.0.3",
+      "sha256": "e3a71fa3476f9966e01a5cfe733151774ae0fcc91393de3df6ed322d35f9694d",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/pc-speed-up-1.0.3/PCSpeedUpSetup-1.0.3.exe",
+      "manifest": "pc-speed-up-version.txt",
+      "size": 207872
     },
     {
       "id": "text-editor",
