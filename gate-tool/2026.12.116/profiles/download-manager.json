@@ -1,0 +1,37 @@
+{
+ "program": "download-manager",
+ "phone_digits": "201228114668",
+ "forbidden_in_name": [],
+ "na_rules": [],
+ "name_ar": "مدير التحميل",
+ "readmes": [
+  "dm/installer/README-ar.txt",
+  "dm/installer/README-en.txt"
+ ],
+ "language": {
+  "kind": "cs_t2"
+ },
+ "key_registrations": [
+  "RegisterAlt\\(\\s*'(?P<key>[A-Z])'",
+  "\\((?P<combo>Keys\\.Alt[^)]*)\\)",
+  "Alt\\(Keys\\.(?P<key>[A-Z])\\b"
+ ],
+ "title_version_patterns": [
+  "Text\\s*=\\s*L\\.AppName\\s*\\+"
+ ],
+ "onscreen_settings": [],
+ "labels": [
+  {
+   "id": "theme",
+   "toggle": true,
+   "name_ar": "بند الوضع",
+   "files": [
+    "MainForm.cs"
+   ],
+   "pair": [
+    "الوضع الفاتح",
+    "الوضع الغامق"
+   ]
+  }
+ ]
+}

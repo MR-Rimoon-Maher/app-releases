@@ -1,0 +1,32 @@
+{
+ "program": "channel-updater",
+ "name_ar": "برنامج القنوات",
+ "labels": [
+  {
+   "id": "theme",
+   "toggle": true,
+   "name_ar": "بند الوضع",
+   "files": [
+    "Program.cs",
+    "Strings.cs"
+   ],
+   "pair": [
+    "الوضع الفاتح",
+    "الوضع الغامق"
+   ]
+  },
+  {
+   "id": "font",
+   "toggle": true,
+   "name_ar": "بند حجم الخط",
+   "files": [
+    "Program.cs",
+    "Strings.cs"
+   ],
+   "pair": [
+    "تصغير الخط",
+    "تكبير الخط"
+   ]
+  }
+ ]
+}
