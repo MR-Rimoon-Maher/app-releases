@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T11:52:00Z",
+  "updated": "2026-12-24T12:17:40Z",
   "apps": [
     {
       "id": "al-rawi",
@@ -68,11 +68,11 @@
     },
     {
       "id": "media-player",
-      "version": "1.2.28",
-      "sha256": "37f76757c7cb68a3547df3467a51352821f320c20d95ce864f8b5de0a704b4dd",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/media-player-1.2.28/MediaPlayerSetup-1.2.28.exe",
+      "version": "1.2.26",
+      "sha256": "5c7cc2db88420b44fc459fd1263dc55a6ca06da9d5ab566c0b6fdbbe7a5d8881",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/media-player-1.2.26/MediaPlayerSetup-1.2.26.exe",
       "manifest": "media-player.json",
-      "size": 40912896
+      "size": 41868800
     },
     {
       "id": "orthodox-quiz",
@@ -166,6 +166,15 @@
       "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.16/ISOCustomizerSetup-1.2.16.exe",
       "reason": "Uninstall.exe /S بيرجع rc=0 ومابيشيلش حاجة: الفولدر والاختصارات والسجل كله فاضل. اتصلحت في 1.2.17.",
       "published_at": "2026-12-24T11:44:56Z"
+    },
+    {
+      "id": "media-player",
+      "version": "1.2.28",
+      "size": 40912896,
+      "sha256": "37f76757c7cb68a3547df3467a51352821f320c20d95ce864f8b5de0a704b4dd",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/media-player-1.2.28/MediaPlayerSetup-1.2.28.exe",
+      "reason": "قائمة ملفات التثبيت مش مطابقة — السيتاب اتبنى من شجرة 1.2.26 وقايمة التثبيت قديمة، فالتسطيب بيفشل برسالة «ملفات التثبيت ناقصة» والمجلد بيتعمل فاضي.",
+      "published_at": "2026-12-24T11:34:00Z"
     }
   ]
 }
