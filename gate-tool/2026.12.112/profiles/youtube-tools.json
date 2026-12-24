@@ -1,0 +1,19 @@
+{
+ "program": "youtube-tools",
+ "name_ar": "أدوات يوتيوب",
+ "labels": [
+  {
+   "id": "theme",
+   "toggle": true,
+   "name_ar": "بند الوضع",
+   "files": [
+    "MainForm.cs"
+   ],
+   "pair": [
+    "miDarkLight",
+    "miDark"
+   ]
+  }
+ ],
+ "note": "بند حجم النص (miTextSize) قائمة اختيار بعناصر ثابتة (عادي / كبير وسميك / كبير جدًا) — مش زر تبديل، فمش داخل تحت R-18."
+}
