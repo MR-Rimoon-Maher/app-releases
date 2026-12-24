@@ -1,0 +1,13 @@
+{
+ "program": "pc-speed-up",
+ "name_ar": "تسريع الجهاز",
+ "phone_digits": "201228114668",
+ "update": {
+  "symbols": ["FetchLatest", "FetchOnce"],
+  "startup": "(?:Shown\\s*\\+=|Load\\s*\\+=|OnLoad\\(|OnShown\\(|Application\\.Run|FetchLatest\\()",
+  "install": "DownloadFile|Process\\.Start|StartInfo|InstallUpdate|setup\\.exe|PCSpeedUpSetup|ShellExecute"
+ },
+ "readmes": ["README-PCSpeedUp-AR-EN.txt"],
+ "language": {"kind": "cs_loc", "file": "Loc.cs"},
+ "help": {"menu": "مساعدة"}
+}
