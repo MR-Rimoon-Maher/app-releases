@@ -5,8 +5,8 @@
  "na_rules": [],
  "name_ar": "مدير التحميل",
  "readmes": [
-  "dm/installer/README-ar.txt",
-  "dm/installer/README-en.txt"
+  "installer/README-ar.txt",
+  "installer/README-en.txt"
  ],
  "language": {
   "kind": "cs_t2"
