@@ -1,0 +1,10 @@
+{
+ "program": "virus-scanner",
+ "name_ar": "مضاد الفيروسات النشط",
+ "phone_digits": "201228114668",
+ "update": {
+  "symbols": ["Updater.Check", "CheckUpdates", "OwnEntry"]
+ },
+ "readmes": ["README-AR.txt", "README-EN.txt"],
+ "help": {"menu": "مساعدة"}
+}
