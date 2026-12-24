@@ -1,0 +1,708 @@
+{
+  "schema": "release-gate-report/1",
+  "gate_version": "2026.12.116",
+  "program": "contacts-cleaner",
+  "program_slug": "contacts-cleaner",
+  "version": "1.0.35",
+  "release_basis": "candidate",
+  "published_version": "",
+  "tree_name": "contacts-cleaner_v1.0.34_source",
+  "tree_path": "cc0/contacts-cleaner_v1.0.34_source",
+  "tree_dir_mtime": "2026-12-24T09:49:36+02:00",
+  "tree_newest_file": "BUILD.txt",
+  "tree_newest_mtime": "2026-12-24T11:12:50+02:00",
+  "tree_version": "1.0.35",
+  "tree_version_mismatch": false,
+  "rules_stamp": "3446305fe2f15a74f33b5b1e156914577ddaadcae4fec7c92037c51c8ef28a14",
+  "paused_rules": [],
+  "setup_file": "ContactsCleanerSetup-1.0.35.exe",
+  "setup_sha256": "f08a47dfad18a26e485fdda05be923dcac2462e0a1b0b06de57ca8782b38c703",
+  "setup_size": 251418,
+  "authorizes_publish": true,
+  "app_sha256": "67364ef5f6ba44fcb81ee492f6d0b969e6488b73b46dbc06c07d21fe0e46250c",
+  "app_size": 185344,
+  "source_zip_sha256": "bbbeada319f5fb0d4996f071133901b0b769b4e8c99e3bd2bcbd672441cf27d7",
+  "judged_at": "2026-12-24T11:12:51+02:00",
+  "verdict": "pending",
+  "verdict_ar": "⏳ مستني تأكيد تشغيل",
+  "blocked": false,
+  "unknown_lab": [],
+  "unknown_device": [
+    "R-48",
+    "R-56",
+    "R-59",
+    "R-60",
+    "R-64",
+    "R-65"
+  ],
+  "counts": {
+    "pass": 33,
+    "fail": 0,
+    "unknown": 6,
+    "na": 8,
+    "manual": 16,
+    "uncovered": 0,
+    "static": 5,
+    "warn": 0
+  },
+  "notes": {
+    "fail": 0,
+    "unknown": 6
+  },
+  "tree_provenance": {
+    "method": "build_txt",
+    "matched": true,
+    "detail": "بصمة السيتاب في BUILD.txt مطابقة للملف اللي اتحكم عليه — ده وصف من الباني، مش إعادة بناء"
+  },
+  "work_owner": {
+    "R-02": "المختبر",
+    "R-03": "المختبر",
+    "R-09": "المختبر",
+    "R-10": "المختبر",
+    "R-12": "المختبر",
+    "R-16": "المختبر",
+    "R-24": "المختبر",
+    "R-25": "المختبر",
+    "R-35": "المختبر",
+    "R-37": "المختبر",
+    "R-39": "المختبر",
+    "R-40": "المختبر",
+    "R-41": "المختبر",
+    "R-42": "المختبر",
+    "R-47": "المختبر",
+    "R-48": "المختبر",
+    "R-52": "المختبر",
+    "R-56": "الباني",
+    "R-59": "الباني",
+    "R-60": "المختبر",
+    "R-64": "المختبر",
+    "R-65": "المختبر"
+  },
+  "remaining": [
+    {
+      "rule": "R-02",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-03",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-09",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-10",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-12",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-16",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-24",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-25",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-35",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-37",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-39",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-40",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-41",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-42",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-47",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-48",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-52",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-56",
+      "owner": "الباني",
+      "needs": "أداة الفحص في البرنامج مش بتاخد لغة (--lang): التقرير بيطلع بلغة الواجهة بس — شغل الباني مش المختبر"
+    },
+    {
+      "rule": "R-59",
+      "owner": "الباني",
+      "needs": "تقرير تشغيل مربوط ببصمة الملف"
+    },
+    {
+      "rule": "R-60",
+      "owner": "المختبر",
+      "needs": "تسطيب عادي وتسطيب --silent على ويندوز، وبعدهم فتح البرنامج"
+    },
+    {
+      "rule": "R-64",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-65",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    }
+  ],
+  "unmeasured": [
+    "R-48",
+    "R-56",
+    "R-59",
+    "R-60",
+    "R-64",
+    "R-65"
+  ],
+  "setup_pe": {
+    "machine": "0x14c",
+    "dllcharacteristics": "0x8140",
+    "flags": [
+      "DYNAMICBASE",
+      "NX_COMPAT",
+      "TERMINAL_SERVER_AWARE"
+    ],
+    "reloc_bytes": 0,
+    "has_reloc": false
+  },
+  "manifest": {
+    "url": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/contacts-cleaner/version.txt",
+    "fetched_at": "2026-12-24 11:12:51",
+    "version": null,
+    "sha256": null,
+    "asset_url": null,
+    "verdict": "unknown",
+    "note": "المانيفست مش مقروء (مفيش version)"
+  },
+  "publish_guard": "python3 verify-release-report.py --setup <setup.exe> --report-dir out --strict-pass  # النشر يقف لو خرج بغير صفر",
+  "lab_attestation": null,
+  "lab_attestation_status": "absent",
+  "core_function": null,
+  "installed_app_opens": "unmeasured",
+  "installed_app_opens_note": "مش مقاس: تسطيب عادي وتسطيب صامت (/S) — محتاج ويندوز",
+  "windows_run_verified": true,
+  "windows_run_note": "التشغيل على ويندوز: متحقق",
+  "items": [
+    {
+      "rule": "R-01",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "التثبيت جوه Rimoon Programs",
+      "where": "Setup/installer.nsi:32"
+    },
+    {
+      "rule": "R-02",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "ملف setup.exe واحد من غير ZIP، وفيه واجهة تثبيت: اختيار اختصار سطح المكتب ولغة البرنامج",
+      "where": "واجهة التثبيت محتاجة ويندوز حقيقي"
+    },
+    {
+      "rule": "R-03",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "زرار Finish يقفل نافذة الإعداد تمامًا ويفتح البرنامج، ومايفضلش أي نافذة محتاجة Close",
+      "where": "إنهاء التثبيت وفتح البرنامج محتاج ويندوز حقيقي"
+    },
+    {
+      "rule": "R-04",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "في مصدر إصدار خارجي وفي مقارنة نسخ (CheckNow)، وبيوصل للتنزيل والتثبيت، ومسار التحديث كامل: تحميل [App/MainForm.cs:751]، تشغيل المثبت [App/MainForm.cs:771]، تحقق بصمة [App/MainForm.cs:719]",
+      "where": "App/VersionFeed.cs:32 + App/MainForm.cs:363"
+    },
+    {
+      "rule": "R-05",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "في مقارنة نسخ بتوصل لآخر إصدار (CheckNow)",
+      "where": "App/MainForm.cs:363"
+    },
+    {
+      "rule": "R-06",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "في مصدر إصدار خارجي وفي مقارنة نسخ (CheckNow)، وبيوصل للتنزيل والتثبيت، ومسار التحديث كامل: تحميل [App/MainForm.cs:751]، تشغيل المثبت [App/MainForm.cs:771]، تحقق بصمة [App/MainForm.cs:719]",
+      "where": "App/VersionFeed.cs:32 + App/MainForm.cs:363"
+    },
+    {
+      "rule": "R-07",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "في شاشة جديد بتتعرض لما النسخة تتغير",
+      "where": "App/Program.cs:20"
+    },
+    {
+      "rule": "R-08",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "مفيش كلمة «تجريبي»",
+      "where": ""
+    },
+    {
+      "rule": "R-09",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "الوضع الفاتح والغامق في كل جزء من البرنامج، ولو الوضع غامق مفيش أي شاشة فاتحة",
+      "where": "إن الوضع الغامق بيغطي كل شاشة حكم بالعين"
+    },
+    {
+      "rule": "R-10",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "رأس القائمة والشريط الفاضي والفواصل كلها بالوضع الغامق، مش جسم الشاشة بس",
+      "where": "لون رأس القائمة والفواصل حكم بالعين"
+    },
+    {
+      "rule": "R-11",
+      "verdict": "static",
+      "status_ar": "✓ متحقق ستاتيكيًا",
+      "msg": "ستاتيكي: عنصر التبديل ليه اختصار معلن جنب اسمه (Alt+H، Alt+L، Alt+Z)، ومفيش حرف منهم متعارض مع قائمة رئيسية، ومتوصل بدالة تبديل الوضع الغامق",
+      "where": "App/MainForm.cs:262"
+    },
+    {
+      "rule": "R-12",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "الأسئلة والأجوبة ونص الأزرار والمعلومات كبيرة وعريضة وواضحة لضعاف البصر",
+      "where": "الخط الكبير العريض ووضوحه حكم بالعين"
+    },
+    {
+      "rule": "R-13",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "حجم الخط إعداد في قائمة",
+      "where": "App/MainForm.cs:223"
+    },
+    {
+      "rule": "R-14",
+      "verdict": "static",
+      "status_ar": "✓ متحقق ستاتيكيًا",
+      "msg": "ستاتيكي: تبديل اللغة بيحصل في نفس النافذة (مفيش Close/Restart في المسار)",
+      "where": "App/MainForm.cs:101"
+    },
+    {
+      "rule": "R-15",
+      "verdict": "static",
+      "status_ar": "✓ متحقق ستاتيكيًا",
+      "msg": "ستاتيكي: 13 مفتاح معلن بـShortcutKeys من غير معالج مخصص (الفريمورك بيوزّعه)",
+      "where": "App/NotesForm.cs:83"
+    },
+    {
+      "rule": "R-16",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "الاختصارات شغالة سواء الكيبورد عربي أو إنجليزي أو فرنسي",
+      "where": "الاختصارات مع لوحة مفاتيح عربي/فرنسي محتاجة جهاز حقيقي"
+    },
+    {
+      "rule": "R-17",
+      "verdict": "static",
+      "status_ar": "✓ متحقق ستاتيكيًا",
+      "msg": "ستاتيكي: في دالة إعلان بتتنادى عند التغيير (38 موضع)",
+      "where": "App/A11yAudit.cs:86"
+    },
+    {
+      "rule": "R-18",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "زر الوضع: ✓ سليم",
+      "where": "App/MainForm.cs:416"
+    },
+    {
+      "rule": "R-19",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "في شريط قوايم",
+      "where": "App/MainForm.cs:221"
+    },
+    {
+      "rule": "R-20",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "مفيش إعداد على الشاشة، والإعدادات جوه القوايم",
+      "where": "App/MainForm.cs:230"
+    },
+    {
+      "rule": "R-21",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "قائمة مساعدة فيها عن البرنامج وفحص التحديث ولينك الصفحة",
+      "where": "App/MainForm.cs:267"
+    },
+    {
+      "rule": "R-22",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "سطر التواصل فيه الرقم ولينك واتساب",
+      "where": "App/NotesForm.cs:16"
+    },
+    {
+      "rule": "R-23",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "في دعوة لملاحظات جوه البرنامج",
+      "where": "App/NotesForm.cs:9"
+    },
+    {
+      "rule": "R-24",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "ملف التثبيت والبرنامج المثبت والاختصار عليهم أيقونة مميزة توضح البرنامج، مفيش أيقونة بيضا",
+      "where": "شكل الأيقونة وتمييزها حكم بالعين"
+    },
+    {
+      "rule": "R-25",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "إزالة التثبيت تشيل مجلد البرنامج من Program Files وتسيب بيانات المستخدم في %LOCALAPPDATA%",
+      "where": "سلوك إزالة التثبيت محتاج تثبيت حقيقي"
+    },
+    {
+      "rule": "R-26",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "كل نص ليه عربي وإنجليزي",
+      "where": ""
+    },
+    {
+      "rule": "R-27",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "قايمة اللغة عليها علامة على اللغة الشغالة — العنصرين متكاملين من حالة اللغة نفسها",
+      "where": "App/MainForm.cs:402"
+    },
+    {
+      "rule": "R-28",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "في قائمة سياق (Shift+F10 بيفتحها افتراضيًا في ويندوز)",
+      "where": "App/MainForm.cs:831"
+    },
+    {
+      "rule": "R-29",
+      "verdict": "na",
+      "status_ar": "⊘ مش منطبقة",
+      "msg": "البرنامج مفيهوش تبويبات (مفيش TabControl في كود البرنامج)",
+      "where": ""
+    },
+    {
+      "rule": "R-30",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "في ضبط للتركيز عند الفتح",
+      "where": "App/NotesForm.cs:98"
+    },
+    {
+      "rule": "R-31",
+      "verdict": "na",
+      "status_ar": "⊘ مش منطبقة",
+      "msg": "مفيش قايمة فيها اختيار متعدد أو علامات اختيار — القاعدة مش منطبقة",
+      "where": ""
+    },
+    {
+      "rule": "R-32",
+      "verdict": "na",
+      "status_ar": "⊘ مش منطبقة",
+      "msg": "مفيش علامات اختيار بتعمل حاجة عند التغيير — القاعدة مش منطبقة",
+      "where": ""
+    },
+    {
+      "rule": "R-33",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "في README بالعربي والإنجليزي",
+      "where": "App/README-AR.txt, App/README-EN.txt"
+    },
+    {
+      "rule": "R-34",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "رقم الواتساب مكتوب في الـREADME",
+      "where": ""
+    },
+    {
+      "rule": "R-35",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "كل البرامج مجانية وغير ربحية",
+      "where": "البرنامج مجاني: قاعدة إدارية مش في الكود"
+    },
+    {
+      "rule": "R-36",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "مفيش اسم شخص في أسماء المشروع والملفات والمجلدات",
+      "where": ""
+    },
+    {
+      "rule": "R-37",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "ريبو خاص لكل مشروع، وفحص الأسماء والمفاتيح قبل الرفع",
+      "where": "إعداد الريبو والفحص قبل الرفع إجراء مش في الكود"
+    },
+    {
+      "rule": "R-38",
+      "verdict": "na",
+      "status_ar": "⊘ مش منطبقة",
+      "msg": "البرنامج ويندوز بس — مفيش منصة تانية عشان التغيير يتطبق عليها",
+      "where": ""
+    },
+    {
+      "rule": "R-39",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "أي مشكلة بتتكرر في أكتر من برنامج تتصلح في كل البرامج مرة واحدة",
+      "where": "تطبيق إصلاح على كل البرامج إجراء متابعة"
+    },
+    {
+      "rule": "R-40",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "التغييرات تتجمع كلها وتنزل في إصدار واحد",
+      "where": "تجميع التغييرات في إصدار إجراء متابعة"
+    },
+    {
+      "rule": "R-41",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "المحتوى الجديد يوصل للتطبيقات من غير تحديث التطبيق نفسه",
+      "where": "المحتوى من غير تحديث معماري، محتاج مراجعة"
+    },
+    {
+      "rule": "R-42",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "مصدر كل تطبيق محفوظ في أرشيف، ونسخة احتياطية من كل ملف Android keystore",
+      "where": "أرشيف المصدر والمفاتيح إجراء تخزين"
+    },
+    {
+      "rule": "R-43",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "بند في قايمة الإعدادات وعليه علامة صح",
+      "where": "App/MainForm.cs:248"
+    },
+    {
+      "rule": "R-44",
+      "verdict": "na",
+      "status_ar": "⊘ مش منطبقة",
+      "msg": "القاعدة على برنامج واحد بس (driver-manager)",
+      "where": ""
+    },
+    {
+      "rule": "R-45",
+      "verdict": "na",
+      "status_ar": "⊘ مش منطبقة",
+      "msg": "(ملغاة) كان لازم البرنامج يسأل عربي/إنجليزي عند كل فتح",
+      "where": "ملغاة في الشيت"
+    },
+    {
+      "rule": "R-46",
+      "verdict": "na",
+      "status_ar": "⊘ مش منطبقة",
+      "msg": "(ملغاة) كان Ctrl+L يبدّل اللغة",
+      "where": "ملغاة في الشيت"
+    },
+    {
+      "rule": "R-47",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "حل جذري لتحذير SmartScreen عشان مستخدمي البرامج مايتخضوش",
+      "where": "SmartScreen محتاج شهادة/توقيع مش فحص كود"
+    },
+    {
+      "rule": "R-48",
+      "verdict": "unknown",
+      "status_ar": "⚠ مش متأكد",
+      "msg": "مش قادر أحدد مفتاح الاختصار على «miSave» من السورس",
+      "where": "App/MainForm.cs:229"
+    },
+    {
+      "rule": "R-49",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "مفيش حرف مسجل مرتين في نفس النافذة (7 اختصار)",
+      "where": ""
+    },
+    {
+      "rule": "R-50",
+      "verdict": "static",
+      "status_ar": "✓ متحقق ستاتيكيًا",
+      "msg": "ستاتيكي: 13 مفتاح معلن بـShortcutKeys من غير معالج مخصص (الفريمورك بيوزّعه)",
+      "where": "App/NotesForm.cs:83"
+    },
+    {
+      "rule": "R-51",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "مفيش أي استدعاء فورمات عميق (diskpart و Format-Volume و DriveInfo.Format) في الشجرة",
+      "where": ""
+    },
+    {
+      "rule": "R-52",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "الشاشة بالعربي بتترسم صح، ومفيش نص مقطوع ولا أزرار متراكبة بعد تبديل اللغة",
+      "where": "رسم الشاشة العربي (RTL) وقطع النص حكم بالعين"
+    },
+    {
+      "rule": "R-53",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "رقم النسخة في عنوان النافذة «MainForm» () — وده المسموح والمطلوب: قارئ الشاشة بيقراه أول ما النافذة تتفتح",
+      "where": "App/MainForm.cs:174"
+    },
+    {
+      "rule": "R-54",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "مفيش اسم شخص في أي نص بيطلع للناس",
+      "where": ""
+    },
+    {
+      "rule": "R-55",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "البرنامج بيفتح على النافذة الرئيسية على طول — مفيش شاشة اختيار لغة قبله",
+      "where": "App/Program.cs:68"
+    },
+    {
+      "rule": "R-56",
+      "verdict": "unknown",
+      "status_ar": "⚠ مش متأكد",
+      "msg": "مفيش تقرير فحص وصول (--a11y-audit) للنسخة دي",
+      "where": ""
+    },
+    {
+      "rule": "R-57",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "مفيش علامة مكتوبة كحرف في نصوص الواجهة — كل العلامات مرسومة أو مش موجودة",
+      "where": ""
+    },
+    {
+      "rule": "R-58",
+      "verdict": "na",
+      "status_ar": "⊘ مش منطبقة",
+      "msg": "البرنامج مش بيستخدم قاموس ترجمة — كل نص مكتوب عربي/إنجليزي جنب بعضه، فمفيش مفاتيح تكرر",
+      "where": ""
+    },
+    {
+      "rule": "R-59",
+      "verdict": "unknown",
+      "status_ar": "⚠ مش متأكد",
+      "msg": "مفيش تقرير تشغيل — مش عارفين البرنامج بيفتح ولا بيقفل، والبناء الناجح مش دليل إنه بيفتح",
+      "where": ""
+    },
+    {
+      "rule": "R-60",
+      "verdict": "unknown",
+      "status_ar": "⚠ مش متأكد",
+      "msg": "مش مقاس: البرنامج اللي طالع من السيتاب، بعد تسطيب عادي وبعد تسطيب صامت (/S)، بيفتح ولا بيموت — محتاج ويندوز يشغّل السيتاب. البناء والتقرير والبصمة مش دليل على ده",
+      "where": ""
+    },
+    {
+      "rule": "R-61",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "BUILD.txt فيه بصمة بعد التركيب ودليل تركيب جنبها",
+      "where": "BUILD.txt:304"
+    },
+    {
+      "rule": "R-62",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "مفيش شاشة بتتفتح بلغة ثابتة جوه أداة الفحص — اللغة بتيجي من المتغير",
+      "where": ""
+    },
+    {
+      "rule": "R-63",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "بيانات تصلّب السيتاب مقاسة: DYNAMICBASE، NX_COMPAT، TERMINAL_SERVER_AWARE",
+      "where": "DllCharacteristics 0x8140 — .reloc مفيش"
+    },
+    {
+      "rule": "R-64",
+      "verdict": "unknown",
+      "status_ar": "⚠ مش متأكد",
+      "msg": "المانيفست مش مقروء (مفيش version)",
+      "where": "App/MainForm.cs:700"
+    },
+    {
+      "rule": "R-65",
+      "verdict": "unknown",
+      "status_ar": "⚠ مش متأكد",
+      "msg": "مفيش تقرير فحص وصول أقرا منه أسماء العناصر — مش مقاس",
+      "where": ""
+    },
+    {
+      "rule": "R-66",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "رقم النسخة 1.0.35 متسق في 4 مكان: App/ContactsCleaner.csproj، Setup/installer.nsi",
+      "where": "Setup/installer.nsi:12"
+    },
+    {
+      "rule": "R-67",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "خصائص السيتاب: FileVersion 1.0.35.0، ProductVersion 1.0.35.0 — مطابق للمنشور 1.0.35",
+      "where": "ContactsCleanerSetup-1.0.35.exe"
+    },
+    {
+      "rule": "R-68",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "مؤكدة: بصمة السيتاب موجودة في BUILD.txt ومطابقة للملف اللي اتحكم عليه",
+      "where": "BUILD.txt"
+    }
+  ],
+  "next_build_items": []
+}

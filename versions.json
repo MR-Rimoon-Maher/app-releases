@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T09:16:30Z",
+  "updated": "2026-12-24T09:17:00Z",
   "apps": [
     {
       "id": "al-rawi",
@@ -20,11 +20,11 @@
     },
     {
       "id": "contacts-cleaner",
-      "version": "1.0.34",
-      "sha256": "fc8667271308514aa1621ba2c94f7bf5fac750598314a41c734d93d255284ff6",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/contacts-cleaner-1.0.34/ContactsCleanerSetup-1.0.34.exe",
+      "version": "1.0.35",
+      "sha256": "f08a47dfad18a26e485fdda05be923dcac2462e0a1b0b06de57ca8782b38c703",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/contacts-cleaner-1.0.35/ContactsCleanerSetup-1.0.35.exe",
       "manifest": "contacts-cleaner/version.txt",
-      "size": 260172
+      "size": 251418
     },
     {
       "id": "download-manager",
