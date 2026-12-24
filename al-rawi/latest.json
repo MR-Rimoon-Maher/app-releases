@@ -1,15 +1,15 @@
 {
- "version": "0.2.23",
- "url": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.23.exe",
- "url_win": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.23.exe",
- "sha256": "7ae0e97542389fa38772054356d0dd84913bbb777b93f3a3cb5c9d69a9fe0065",
- "sha256_win": "7ae0e97542389fa38772054356d0dd84913bbb777b93f3a3cb5c9d69a9fe0065",
- "size": 4320308,
- "url_android": "https://al-rawi.pages.dev/download/Rawi-0.2.23.apk",
- "sha256_android": "10895ba6563d11c3a8b11a90d02b228d245ef0a9a8cbc90089a041bdfadc0c0c",
- "size_android": 6077480,
+ "version": "0.2.24",
+ "url": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.24.exe",
+ "url_win": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.24.exe",
+ "sha256": "93e02284ee519965e2786c4b4071d4efdf95375a1237975bbc707dd00431f818",
+ "sha256_win": "93e02284ee519965e2786c4b4071d4efdf95375a1237975bbc707dd00431f818",
+ "size": 4356048,
+ "url_android": "https://al-rawi.pages.dev/download/Rawi-0.2.24.apk",
+ "sha256_android": "c9cdc6f276fc5df456ba24ce76a25085e5094415286afed5b2da86e5cb6a8dab",
+ "size_android": 6097960,
  "notes": {
-  "ar": "الاستماع بقى ما بيقفش بعد أول سطر: كل فقرة بتتقرا بمشغّل صوت جديد، فمفيش فقرة بتطلع صامتة بسبب اللي قبلها.\nولو الصوت ما قدرش يكمل، البرنامج بيقول كده بصوت، وبيحفظ مكانك في نفس الفقرة، وتكمّل منها بـAlt+S لما ترجع.\nولما تنقل فصل وإنت بتسمع، Alt+N أو Alt+P بيقول عنوان الفصل الجديد ويكمّل قراية من أول فقرة.\nالمثبت بقى يشيل أثر التسطيب القديم اللي كان لكل مستخدم: مفتاح الإزالة القديم ومجلد البرنامج القديم في AppData.",
-  "en": "Listening no longer stops after the first line: every paragraph is read with its own audio player, so no paragraph comes out silent because of the one before it.\nIf the voice cannot continue, the app says so out loud, saves your place at that paragraph, and Alt S carries on from there when you come back.\nMoving chapter while listening: Alt N or Alt P says the new chapter title and keeps reading from its first paragraph.\nThe installer now removes the old per-user install left behind: the old uninstall key and the old program folder under AppData."
+  "ar": "زرار الوضع وانت على الفاتح بيقول «الوضع الغامق»، ولما تدوس بيقول «الوضع الفاتح».\nزرار الخط وانت على العريض بيقول «الخط العادي»، ولما تدوس يرجع «الخط العريض».\n«خلفية القراءة» بتقول الخلفية اللي جاية، و«صوت القراءة» بتقول اسم الصوت اللي بعده، و«سرعة القراءة» بتقول السرعة اللي بعدها.\n«استمع للفصل» و«إيقاف الاستماع» بدل «الاستماع شغال، اضغط للإيقاف». نفس الحاجة في القايمة زي الشريط، واللغة و«يبدأ مع ويندوز» بقوا بنفس الطريقة.",
+  "en": "The mode button while he is on light says \"Dark mode\", and after pressing it says \"Light mode\".\nThe text button while the text is bold says \"Regular text\", and after pressing it says \"Bold text\".\n\"Reading background\" names the background it moves to, \"Reading voice\" names the next voice, and \"Reading speed\" names the next speed.\n\"Listen to the chapter\" and \"Stop listening\" instead of \"Listening is on, press to stop\". The menu says the same as the toolbar, and language and \"Start with Windows\" follow the same rule."
  }
 }
