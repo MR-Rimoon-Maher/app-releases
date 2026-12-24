@@ -1,5 +1,9 @@
 version=1.16.0
 url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.0/TextEditor-Setup-1.16.0.exe
 sha256=2a37bc073b33997957c82348d8df9c3fb7a74e6d7edb4bbeb1811e251c595979
-notes_ar=
-notes_en=
+notes_ar=- الإملاء بقى يسألك قبل ما ينزّل ملفاته ويستنى ردك، وبيعلن التقدّم بالكلام: بدأ، نزل كام، وباقي كام.
+- كل صناديق الرسايل بقت عربية بالكامل وزرارتها عربية («موافق» و«إلغاء»، و«احفظ» و«من غير حفظ» في سؤال الحفظ) — كانت بتطلع OK وYes بالإنجليزي.
+- لو محرك الإملاء ناقص من النسخة، البرنامج بيقول اسم الملف الناقص وفين مكانه، وإن ده عيب في النسخة مش في جهازك.
+notes_en=- Dictation asks before downloading its files and waits for the answer, and announces the progress in words: it started, how much came down, how much is left.
+- Every message box is fully Arabic, buttons included (OK and Cancel, Save and Do not save in the save question). They used to show OK and Yes in English.
+- If the dictation engine is missing from a build, the program names the missing file, says where it belongs, and says it is a fault in the build, not on the machine.
