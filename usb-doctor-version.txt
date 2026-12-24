@@ -1,3 +1,3 @@
-1.4.23
-4ce5b7be065a5b8130131bfe8628132f1f2232d4e4c688378ba772d2e8c83a3b
-https://github.com/MR-Rimoon-Maher/app-releases/releases/download/usb-doctor-1.4.23/USBDoctorSetup-1.4.23.exe
+1.4.24
+9f56709383bebafa9d7dbbf056c4073ddd3e01954ccec5c28a0b96e04e882942
+https://github.com/MR-Rimoon-Maher/app-releases/releases/download/usb-doctor-1.4.24/USBDoctorSetup-1.4.24.exe
