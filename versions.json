@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T00:07:39Z",
+  "updated": "2026-12-24T00:10:06Z",
   "apps": [
     {
       "id": "al-rawi",
@@ -33,10 +33,11 @@
     },
     {
       "id": "driver-manager",
-      "version": "1.0.10",
-      "sha256": "821e2941240e4354fb46309892235a950263aad4340c574a359eb76ecf615cb1",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/driver-manager-1.0.10/DriverManagerSetup-1.0.10.exe",
-      "manifest": "driver-doctor-version.json"
+      "version": "1.0.11",
+      "sha256": "66c9f8d7018987b9c8474c1c1a1685438558422c3b8523b83a3f1617a8756f1c",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/driver-manager-1.0.11/DriverManagerSetup-1.0.11.exe",
+      "manifest": "driver-doctor-version.json",
+      "size": 224573
     },
     {
       "id": "iphone-companion",
