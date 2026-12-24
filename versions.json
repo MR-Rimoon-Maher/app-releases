@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T12:53:20Z",
+  "updated": "2026-12-24T12:19:30Z",
   "apps": [
     {
       "id": "al-rawi",
-      "version": "0.2.26",
-      "sha256": "a4826f25e548766260f4a2562fb0a6588172c019844d73543fd046a6cb0856e7",
-      "url": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.26.exe",
+      "version": "0.2.24",
+      "sha256": "93e02284ee519965e2786c4b4071d4efdf95375a1237975bbc707dd00431f818",
+      "url": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.24.exe",
       "manifest": "al-rawi/latest.json",
-      "size": 4357420
+      "size": 4356048
     },
     {
       "id": "channel-updater",
@@ -36,11 +36,11 @@
     },
     {
       "id": "driver-manager",
-      "version": "1.0.15",
-      "sha256": "a22f9134bee7e6689d97cb870e690d5bbdb763bd1befd7fd3a3729059a7c4249",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/driver-manager-1.0.15/DriverManagerSetup-1.0.15.exe",
+      "version": "1.0.14",
+      "sha256": "b5a96863e2965ed999efe87b2c399bb1e92eb6f134e061fa6475289b4799af15",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/driver-manager-1.0.14/DriverManagerSetup-1.0.14.exe",
       "manifest": "driver-doctor-version.json",
-      "size": 225195
+      "size": 224953
     },
     {
       "id": "iphone-companion",
@@ -52,11 +52,11 @@
     },
     {
       "id": "iso-customizer",
-      "version": "1.2.16",
-      "sha256": "b0bcdb3bfd3aac94a14f09d613a0291415dc06420ed11cb208d784b2a244e8d2",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.16/ISOCustomizerSetup-1.2.16.exe",
+      "version": "1.2.17",
+      "sha256": "6664b3c7dcdca1d7c67869cd0d0863eb02e8bc7ca87ff8bd56eb21e813c0149e",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.17/ISOCustomizerSetup-1.2.17.exe",
       "manifest": "ISOCustomizer-version.txt",
-      "size": 703427
+      "size": 738352
     },
     {
       "id": "knowledge-quest",
@@ -68,11 +68,11 @@
     },
     {
       "id": "media-player",
-      "version": "1.2.29",
-      "sha256": "cb52a32f4710dfc5e7200d1756489d51858d8822016f9c37933ff760fd30d4e9",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/media-player-1.2.29/MediaPlayerSetup-1.2.29.exe",
+      "version": "1.2.26",
+      "sha256": "5c7cc2db88420b44fc459fd1263dc55a6ca06da9d5ab566c0b6fdbbe7a5d8881",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/media-player-1.2.26/MediaPlayerSetup-1.2.26.exe",
       "manifest": "media-player.json",
-      "size": 41502720
+      "size": 41868800
     },
     {
       "id": "orthodox-quiz",
@@ -100,11 +100,11 @@
     },
     {
       "id": "text-editor",
-      "version": "1.16.4",
-      "sha256": "c4a8e95baef8bb7e5c918fdfb1313c98e3404424fbe4e27e9d035d7c765c1f7f",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.4/TextEditor-Setup-1.16.4.exe",
+      "version": "1.16.0",
+      "sha256": "2a37bc073b33997957c82348d8df9c3fb7a74e6d7edb4bbeb1811e251c595979",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.0/TextEditor-Setup-1.16.0.exe",
       "manifest": "TextEditor-version.txt",
-      "size": 4515925
+      "size": 4518743
     },
     {
       "id": "usb-doctor",
@@ -173,9 +173,8 @@
       "size": 40912896,
       "sha256": "37f76757c7cb68a3547df3467a51352821f320c20d95ce864f8b5de0a704b4dd",
       "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/media-player-1.2.28/MediaPlayerSetup-1.2.28.exe",
-      "reason": "السيتاب ناقص `7zr.exe` — مورد مدمج اتخطّى بصمت بـ`Condition=\"Exists(...)\"`، فالبناء نجح والسيتاب طلع ناقص والتسطيب فشل.",
-      "published_at": "2026-12-24T11:34:00Z",
-      "corrected_at": "2026-12-24T12:21:50Z"
+      "reason": "قائمة ملفات التثبيت مش مطابقة — السيتاب اتبنى من شجرة 1.2.26 وقايمة التثبيت قديمة، فالتسطيب بيفشل برسالة «ملفات التثبيت ناقصة» والمجلد بيتعمل فاضي.",
+      "published_at": "2026-12-24T11:34:00Z"
     }
   ]
 }
