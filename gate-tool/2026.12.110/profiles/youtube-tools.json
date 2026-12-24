@@ -1,0 +1,10 @@
+{
+ "program": "youtube-tools",
+ "name_ar": "أدوات يوتيوب",
+ "phone_digits": "201228114668",
+ "update": {
+  "symbols": ["FetchOwnVersion", "CheckUpdate"]
+ },
+ "readmes": ["README-AR.txt", "README-EN.txt"],
+ "help": {"menu": "مساعدة"}
+}
