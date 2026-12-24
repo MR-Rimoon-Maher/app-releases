@@ -1,0 +1,719 @@
+{
+  "schema": "release-gate-report/1",
+  "gate_version": "2026.12.116",
+  "program": "media-player",
+  "program_slug": "media-player",
+  "version": "1.2.28",
+  "release_basis": "candidate",
+  "published_version": "",
+  "tree_name": "media-player_v1.2.26_source",
+  "tree_path": "media-player/media-player_v1.2.26_source",
+  "tree_dir_mtime": "2026-12-24T09:49:36+02:00",
+  "tree_newest_file": "BUILD.txt",
+  "tree_newest_mtime": "2026-12-24T13:25:27+02:00",
+  "tree_version": "1.2.28",
+  "tree_version_mismatch": false,
+  "rules_stamp": "3446305fe2f15a74f33b5b1e156914577ddaadcae4fec7c92037c51c8ef28a14",
+  "paused_rules": [],
+  "setup_file": "MediaPlayerSetup-1.2.28.exe",
+  "setup_sha256": "37f76757c7cb68a3547df3467a51352821f320c20d95ce864f8b5de0a704b4dd",
+  "setup_size": 40912896,
+  "authorizes_publish": true,
+  "app_sha256": "c4f3201ab4b9e7e4911326ec1fc734a23f2ab0e6d135ec099e070ad63325bc53",
+  "app_size": 521216,
+  "source_zip_sha256": "8f583c1f06f17b2fc281ecb9a3013a6e4ccf1fbec1b19494de424a9ceaa105a7",
+  "judged_at": "2026-12-24T13:25:32+02:00",
+  "verdict": "pending",
+  "verdict_ar": "⏳ مستني تأكيد تشغيل",
+  "blocked": false,
+  "unknown_lab": [
+    "R-11"
+  ],
+  "unknown_device": [
+    "R-53",
+    "R-56",
+    "R-59",
+    "R-60",
+    "R-64",
+    "R-65"
+  ],
+  "counts": {
+    "pass": 32,
+    "fail": 0,
+    "unknown": 7,
+    "na": 8,
+    "manual": 16,
+    "uncovered": 0,
+    "static": 4,
+    "warn": 1
+  },
+  "notes": {
+    "fail": 0,
+    "unknown": 7
+  },
+  "tree_provenance": {
+    "method": "build_txt",
+    "matched": true,
+    "detail": "بصمة السيتاب في BUILD.txt مطابقة للملف اللي اتحكم عليه — ده وصف من الباني، مش إعادة بناء"
+  },
+  "work_owner": {
+    "R-02": "المختبر",
+    "R-03": "المختبر",
+    "R-09": "المختبر",
+    "R-10": "المختبر",
+    "R-11": "المختبر",
+    "R-12": "المختبر",
+    "R-16": "المختبر",
+    "R-24": "المختبر",
+    "R-25": "المختبر",
+    "R-35": "المختبر",
+    "R-37": "المختبر",
+    "R-39": "المختبر",
+    "R-40": "المختبر",
+    "R-41": "المختبر",
+    "R-42": "المختبر",
+    "R-47": "المختبر",
+    "R-52": "المختبر",
+    "R-53": "المختبر",
+    "R-56": "الباني",
+    "R-59": "الباني",
+    "R-60": "المختبر",
+    "R-64": "المختبر",
+    "R-65": "المختبر"
+  },
+  "remaining": [
+    {
+      "rule": "R-02",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-03",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-09",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-10",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-11",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-12",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-16",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-24",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-25",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-35",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-37",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-39",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-40",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-41",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-42",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-47",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-52",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-53",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-56",
+      "owner": "الباني",
+      "needs": "أداة الفحص في البرنامج مش بتاخد لغة (--lang): التقرير بيطلع بلغة الواجهة بس — شغل الباني مش المختبر"
+    },
+    {
+      "rule": "R-59",
+      "owner": "الباني",
+      "needs": "تقرير تشغيل مربوط ببصمة الملف"
+    },
+    {
+      "rule": "R-60",
+      "owner": "المختبر",
+      "needs": "تسطيب عادي وتسطيب --silent على ويندوز، وبعدهم فتح البرنامج"
+    },
+    {
+      "rule": "R-64",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    },
+    {
+      "rule": "R-65",
+      "owner": "المختبر",
+      "needs": "قياس على جهاز حقيقي"
+    }
+  ],
+  "unmeasured": [
+    "مطابقة الـexe جوه السيتاب",
+    "R-11",
+    "R-53",
+    "R-56",
+    "R-59",
+    "R-60",
+    "R-64",
+    "R-65"
+  ],
+  "setup_pe": {
+    "machine": "0x8664",
+    "dllcharacteristics": "0x8560",
+    "flags": [
+      "HIGH_ENTROPY_VA",
+      "DYNAMICBASE",
+      "NX_COMPAT",
+      "NO_SEH",
+      "TERMINAL_SERVER_AWARE"
+    ],
+    "reloc_bytes": 0,
+    "has_reloc": false
+  },
+  "manifest": null,
+  "publish_guard": "python3 verify-release-report.py --setup <setup.exe> --report-dir out --strict-pass  # النشر يقف لو خرج بغير صفر",
+  "lab_attestation": null,
+  "lab_attestation_status": "absent",
+  "core_function": null,
+  "installed_app_opens": "unmeasured",
+  "installed_app_opens_note": "مش مقاس: تسطيب عادي وتسطيب صامت (/S) — محتاج ويندوز",
+  "windows_run_verified": true,
+  "windows_run_note": "التشغيل على ويندوز: متحقق",
+  "items": [
+    {
+      "rule": "R-01",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "مسار التثبيت محسوب من Program Files + Rimoon Programs (مثبت بالكود)",
+      "where": "src/MediaPlayer.Setup/InstallSteps.cs:30 (Program Files عند 23)"
+    },
+    {
+      "rule": "R-02",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "ملف setup.exe واحد من غير ZIP، وفيه واجهة تثبيت: اختيار اختصار سطح المكتب ولغة البرنامج",
+      "where": "واجهة التثبيت محتاجة ويندوز حقيقي"
+    },
+    {
+      "rule": "R-03",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "زرار Finish يقفل نافذة الإعداد تمامًا ويفتح البرنامج، ومايفضلش أي نافذة محتاجة Close",
+      "where": "إنهاء التثبيت وفتح البرنامج محتاج ويندوز حقيقي"
+    },
+    {
+      "rule": "R-04",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "في مصدر إصدار خارجي وفي مقارنة نسخ (ReportPendingUpdate)، وبيوصل للتنزيل والتثبيت، ومسار التحديث كامل: تحميل [src/MediaPlayer.App/MainForm.cs:986]، تشغيل المثبت [src/MediaPlayer.App/MainForm.cs:1076]، تحقق بصمة [src/MediaPlayer.App/MainForm.cs:998]",
+      "where": "src/MediaPlayer.App/SeparationTool.cs:18 + src/MediaPlayer.App/MainForm.cs:969"
+    },
+    {
+      "rule": "R-05",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "في مقارنة نسخ بتوصل لآخر إصدار (ReportPendingUpdate)",
+      "where": "src/MediaPlayer.App/MainForm.cs:969"
+    },
+    {
+      "rule": "R-06",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "في مصدر إصدار خارجي وفي مقارنة نسخ (ReportPendingUpdate)، وبيوصل للتنزيل والتثبيت، ومسار التحديث كامل: تحميل [src/MediaPlayer.App/MainForm.cs:986]، تشغيل المثبت [src/MediaPlayer.App/MainForm.cs:1076]، تحقق بصمة [src/MediaPlayer.App/MainForm.cs:998]",
+      "where": "src/MediaPlayer.App/SeparationTool.cs:18 + src/MediaPlayer.App/MainForm.cs:969"
+    },
+    {
+      "rule": "R-07",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "في شاشة جديد بتتعرض لما النسخة تتغير",
+      "where": "src/MediaPlayer.App/Settings.cs:14"
+    },
+    {
+      "rule": "R-08",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "مفيش كلمة «تجريبي»",
+      "where": ""
+    },
+    {
+      "rule": "R-09",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "الوضع الفاتح والغامق في كل جزء من البرنامج، ولو الوضع غامق مفيش أي شاشة فاتحة",
+      "where": "إن الوضع الغامق بيغطي كل شاشة حكم بالعين"
+    },
+    {
+      "rule": "R-10",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "رأس القائمة والشريط الفاضي والفواصل كلها بالوضع الغامق، مش جسم الشاشة بس",
+      "where": "لون رأس القائمة والفواصل حكم بالعين"
+    },
+    {
+      "rule": "R-11",
+      "verdict": "unknown",
+      "status_ar": "⚠ مش متأكد",
+      "msg": "ستاتيكي: مفيش اختصار معلن جنب اسم عنصر التبديل — دوّرت على (Alt+X) وKeyHint وSetToggle جنب الاسم. الحرف مش شرط، بس لازم يبقى معلن",
+      "where": "src/MediaPlayer.App/MainForm.cs:169"
+    },
+    {
+      "rule": "R-12",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "الأسئلة والأجوبة ونص الأزرار والمعلومات كبيرة وعريضة وواضحة لضعاف البصر",
+      "where": "الخط الكبير العريض ووضوحه حكم بالعين"
+    },
+    {
+      "rule": "R-13",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "حجم الخط إعداد في قائمة",
+      "where": "src/MediaPlayer.App/MainForm.cs:145"
+    },
+    {
+      "rule": "R-14",
+      "verdict": "static",
+      "status_ar": "✓ متحقق ستاتيكيًا",
+      "msg": "ستاتيكي: تبديل اللغة بيحصل في نفس النافذة (مفيش Close/Restart في المسار)",
+      "where": "src/MediaPlayer.App/StationListForm.cs:76"
+    },
+    {
+      "rule": "R-15",
+      "verdict": "static",
+      "status_ar": "✓ متحقق ستاتيكيًا",
+      "msg": "ستاتيكي: 1 مفتاح معلن بـShortcutKeys من غير معالج مخصص (الفريمورك بيوزّعه)",
+      "where": "src/MediaPlayer.App/MainForm.cs:148"
+    },
+    {
+      "rule": "R-16",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "الاختصارات شغالة سواء الكيبورد عربي أو إنجليزي أو فرنسي",
+      "where": "الاختصارات مع لوحة مفاتيح عربي/فرنسي محتاجة جهاز حقيقي"
+    },
+    {
+      "rule": "R-17",
+      "verdict": "static",
+      "status_ar": "✓ متحقق ستاتيكيًا",
+      "msg": "ستاتيكي: في دالة إعلان بتتنادى عند التغيير (141 موضع)",
+      "where": "src/MediaPlayer.Core.Tests/NavigationAnnouncementTests.cs:6"
+    },
+    {
+      "rule": "R-18",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "زر الوضع: ✓ سليم | زر الصوت: ✓ سليم | زر الخط: ✓ سليم",
+      "where": "src/MediaPlayer.App/MainForm.cs:168"
+    },
+    {
+      "rule": "R-19",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "في شريط قوايم",
+      "where": "src/MediaPlayer.App/StationListForm.cs:26"
+    },
+    {
+      "rule": "R-20",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "اللغة والبدء مع ويندوز في نفس قايمة الإعدادات، ومفيش إعداد على الشاشة",
+      "where": "src/MediaPlayer.App/MainForm.cs:163"
+    },
+    {
+      "rule": "R-21",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "قائمة مساعدة فيها عن البرنامج وفحص التحديث ولينك الصفحة",
+      "where": "src/MediaPlayer.App/MainForm.cs:206"
+    },
+    {
+      "rule": "R-22",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "سطر التواصل فيه الرقم ولينك واتساب",
+      "where": "src/MediaPlayer.App/MainForm.cs:1105"
+    },
+    {
+      "rule": "R-23",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "في دعوة لملاحظات جوه البرنامج",
+      "where": "src/MediaPlayer.App/MainForm.cs:209"
+    },
+    {
+      "rule": "R-24",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "ملف التثبيت والبرنامج المثبت والاختصار عليهم أيقونة مميزة توضح البرنامج، مفيش أيقونة بيضا",
+      "where": "شكل الأيقونة وتمييزها حكم بالعين"
+    },
+    {
+      "rule": "R-25",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "إزالة التثبيت تشيل مجلد البرنامج من Program Files وتسيب بيانات المستخدم في %LOCALAPPDATA%",
+      "where": "سلوك إزالة التثبيت محتاج تثبيت حقيقي"
+    },
+    {
+      "rule": "R-26",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "كل نص عربي ليه نسخة إنجليزية",
+      "where": ""
+    },
+    {
+      "rule": "R-27",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "قايمة اللغة عليها علامة على اللغة الشغالة",
+      "where": "src/MediaPlayer.App/MainForm.cs:152"
+    },
+    {
+      "rule": "R-28",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "في قائمة سياق (Shift+F10 بيفتحها افتراضيًا في ويندوز)",
+      "where": "src/MediaPlayer.App/StationListForm.cs:100"
+    },
+    {
+      "rule": "R-29",
+      "verdict": "na",
+      "status_ar": "⊘ مش منطبقة",
+      "msg": "البرنامج مفيهوش تبويبات (مفيش TabControl في كود البرنامج)",
+      "where": ""
+    },
+    {
+      "rule": "R-30",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "في ضبط للتركيز عند الفتح",
+      "where": "src/MediaPlayer.Setup/SetupForm.cs:82"
+    },
+    {
+      "rule": "R-31",
+      "verdict": "na",
+      "status_ar": "⊘ مش منطبقة",
+      "msg": "مفيش قايمة فيها اختيار متعدد أو علامات اختيار — القاعدة مش منطبقة",
+      "where": ""
+    },
+    {
+      "rule": "R-32",
+      "verdict": "na",
+      "status_ar": "⊘ مش منطبقة",
+      "msg": "علامات الاختيار كلها بتحدّث حالة (3 علامة) — مفيش علامة بتنفّذ عملية عشان القاعدة تنطبق",
+      "where": "src/MediaPlayer.Setup/SetupForm.cs:78"
+    },
+    {
+      "rule": "R-33",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "في README بالعربي والإنجليزي",
+      "where": "README-ar.txt, README-EN.txt"
+    },
+    {
+      "rule": "R-34",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "رقم الواتساب مكتوب في الـREADME",
+      "where": ""
+    },
+    {
+      "rule": "R-35",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "كل البرامج مجانية وغير ربحية",
+      "where": "البرنامج مجاني: قاعدة إدارية مش في الكود"
+    },
+    {
+      "rule": "R-36",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "مفيش اسم شخص في أسماء المشروع والملفات والمجلدات",
+      "where": ""
+    },
+    {
+      "rule": "R-37",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "ريبو خاص لكل مشروع، وفحص الأسماء والمفاتيح قبل الرفع",
+      "where": "إعداد الريبو والفحص قبل الرفع إجراء مش في الكود"
+    },
+    {
+      "rule": "R-38",
+      "verdict": "na",
+      "status_ar": "⊘ مش منطبقة",
+      "msg": "البرنامج ويندوز بس — مفيش منصة تانية عشان التغيير يتطبق عليها",
+      "where": ""
+    },
+    {
+      "rule": "R-39",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "أي مشكلة بتتكرر في أكتر من برنامج تتصلح في كل البرامج مرة واحدة",
+      "where": "تطبيق إصلاح على كل البرامج إجراء متابعة"
+    },
+    {
+      "rule": "R-40",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "التغييرات تتجمع كلها وتنزل في إصدار واحد",
+      "where": "تجميع التغييرات في إصدار إجراء متابعة"
+    },
+    {
+      "rule": "R-41",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "المحتوى الجديد يوصل للتطبيقات من غير تحديث التطبيق نفسه",
+      "where": "المحتوى من غير تحديث معماري، محتاج مراجعة"
+    },
+    {
+      "rule": "R-42",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "مصدر كل تطبيق محفوظ في أرشيف، ونسخة احتياطية من كل ملف Android keystore",
+      "where": "أرشيف المصدر والمفاتيح إجراء تخزين"
+    },
+    {
+      "rule": "R-43",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "بند في قايمة الإعدادات وعليه علامة صح",
+      "where": "src/MediaPlayer.App/MainForm.cs:186"
+    },
+    {
+      "rule": "R-44",
+      "verdict": "na",
+      "status_ar": "⊘ مش منطبقة",
+      "msg": "القاعدة على برنامج واحد بس (driver-manager)",
+      "where": ""
+    },
+    {
+      "rule": "R-45",
+      "verdict": "na",
+      "status_ar": "⊘ مش منطبقة",
+      "msg": "(ملغاة) كان لازم البرنامج يسأل عربي/إنجليزي عند كل فتح",
+      "where": "ملغاة في الشيت"
+    },
+    {
+      "rule": "R-46",
+      "verdict": "na",
+      "status_ar": "⊘ مش منطبقة",
+      "msg": "(ملغاة) كان Ctrl+L يبدّل اللغة",
+      "where": "ملغاة في الشيت"
+    },
+    {
+      "rule": "R-47",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "حل جذري لتحذير SmartScreen عشان مستخدمي البرامج مايتخضوش",
+      "where": "SmartScreen محتاج شهادة/توقيع مش فحص كود"
+    },
+    {
+      "rule": "R-48",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "كل اختصار (1) مكتوب في اسم عنصره وبنفس المفتاح",
+      "where": "src/MediaPlayer.App/StationListForm.cs:191"
+    },
+    {
+      "rule": "R-49",
+      "verdict": "warn",
+      "status_ar": "⚠ تحذير",
+      "msg": "ALT+X مستخدم في أكتر من نافذة (MainForm، StationListForm) — مش مخالفة لو المعنى واحد؛ راجع إن الاتنين بيعملوا نفس الحاجة",
+      "where": "StationListForm: src/MediaPlayer.App/StationListForm.cs:169 ، MainForm: src/MediaPlayer.App/MainForm.cs:131"
+    },
+    {
+      "rule": "R-50",
+      "verdict": "static",
+      "status_ar": "✓ متحقق ستاتيكيًا",
+      "msg": "ستاتيكي: 1 مفتاح معلن بـShortcutKeys من غير معالج مخصص (الفريمورك بيوزّعه)",
+      "where": "src/MediaPlayer.App/MainForm.cs:148"
+    },
+    {
+      "rule": "R-51",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "مفيش أي استدعاء فورمات عميق (diskpart و Format-Volume و DriveInfo.Format) في الشجرة",
+      "where": ""
+    },
+    {
+      "rule": "R-52",
+      "verdict": "manual",
+      "status_ar": "يدوي",
+      "msg": "الشاشة بالعربي بتترسم صح، ومفيش نص مقطوع ولا أزرار متراكبة بعد تبديل اللغة",
+      "where": "رسم الشاشة العربي (RTL) وقطع النص حكم بالعين"
+    },
+    {
+      "rule": "R-53",
+      "verdict": "unknown",
+      "status_ar": "⚠ مش متأكد",
+      "msg": "ينضاف في البناء الجاي: رقم النسخة مش في عنوان النافذة — الرقم مقروء في «About» (src/MediaPlayer.App/MainForm.cs:63)، فالبرنامج مش مكسور، والمطلوب إن العنوان يبقى زي الباقي",
+      "where": ""
+    },
+    {
+      "rule": "R-54",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "مفيش اسم شخص في أي نص بيطلع للناس",
+      "where": ""
+    },
+    {
+      "rule": "R-55",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "البرنامج بيفتح على النافذة الرئيسية على طول — مفيش شاشة اختيار لغة قبله",
+      "where": "src/MediaPlayer.App/Program.cs:81"
+    },
+    {
+      "rule": "R-56",
+      "verdict": "unknown",
+      "status_ar": "⚠ مش متأكد",
+      "msg": "مفيش تقرير فحص وصول (--a11y-audit) للنسخة دي",
+      "where": ""
+    },
+    {
+      "rule": "R-57",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "العلامات اللي مكتوبة كحرف كلها const مش مستخدم («✓» في src/MediaPlayer.App/MainForm.cs:224) — كود ميت، مش بيترسم على الشاشة",
+      "where": "src/MediaPlayer.App/MainForm.cs:224"
+    },
+    {
+      "rule": "R-58",
+      "verdict": "na",
+      "status_ar": "⊘ مش منطبقة",
+      "msg": "البرنامج مش بيستخدم قاموس ترجمة — كل نص مكتوب عربي/إنجليزي جنب بعضه، فمفيش مفاتيح تكرر",
+      "where": ""
+    },
+    {
+      "rule": "R-59",
+      "verdict": "unknown",
+      "status_ar": "⚠ مش متأكد",
+      "msg": "مفيش تقرير تشغيل — مش عارفين البرنامج بيفتح ولا بيقفل، والبناء الناجح مش دليل إنه بيفتح",
+      "where": ""
+    },
+    {
+      "rule": "R-60",
+      "verdict": "unknown",
+      "status_ar": "⚠ مش متأكد",
+      "msg": "مش مقاس: البرنامج اللي طالع من السيتاب، بعد تسطيب عادي وبعد تسطيب صامت (/S)، بيفتح ولا بيموت — محتاج ويندوز يشغّل السيتاب. البناء والتقرير والبصمة مش دليل على ده",
+      "where": ""
+    },
+    {
+      "rule": "R-61",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "BUILD.txt فيه بصمة بعد التركيب ودليل تركيب جنبها",
+      "where": "BUILD.txt:262"
+    },
+    {
+      "rule": "R-62",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "مفيش شاشة بتتفتح بلغة ثابتة جوه أداة الفحص — اللغة بتيجي من المتغير",
+      "where": ""
+    },
+    {
+      "rule": "R-63",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "بيانات تصلّب السيتاب مقاسة: HIGH_ENTROPY_VA، DYNAMICBASE، NX_COMPAT، NO_SEH، TERMINAL_SERVER_AWARE",
+      "where": "DllCharacteristics 0x8560 — .reloc مفيش"
+    },
+    {
+      "rule": "R-64",
+      "verdict": "unknown",
+      "status_ar": "⚠ مش متأكد",
+      "msg": "مفيش رابط مانيفست في السورس أقدر أفحصه",
+      "where": ""
+    },
+    {
+      "rule": "R-65",
+      "verdict": "unknown",
+      "status_ar": "⚠ مش متأكد",
+      "msg": "مفيش تقرير فحص وصول أقرا منه أسماء العناصر — مش مقاس",
+      "where": ""
+    },
+    {
+      "rule": "R-66",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "رقم النسخة 1.2.28 متسق في 6 مكان: VERSION.txt، src/MediaPlayer.App/MediaPlayer.App.csproj، src/MediaPlayer.Setup/MediaPlayer.Setup.csproj",
+      "where": "VERSION.txt:1"
+    },
+    {
+      "rule": "R-67",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "خصائص السيتاب: FileVersion 1.2.28.0، ProductVersion 1.2.28.0 — مطابق للمنشور 1.2.28",
+      "where": "MediaPlayerSetup-1.2.28.exe"
+    },
+    {
+      "rule": "R-68",
+      "verdict": "pass",
+      "status_ar": "✓ سليم",
+      "msg": "مؤكدة: بصمة السيتاب موجودة في BUILD.txt ومطابقة للملف اللي اتحكم عليه",
+      "where": "BUILD.txt"
+    }
+  ],
+  "next_build_items": [
+    {
+      "rule": "R-53",
+      "name": "رقم النسخة في عنوان النافذة — سليم، وغيابه «ينضاف في البناء الجاي»",
+      "msg": "ينضاف في البناء الجاي: رقم النسخة مش في عنوان النافذة — الرقم مقروء في «About» (src/MediaPlayer.App/MainForm.cs:63)، فالبرنامج مش مكسور، والمطلوب إن العنوان يبقى زي الباقي",
+      "where": ""
+    }
+  ]
+}
