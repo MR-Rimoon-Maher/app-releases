@@ -1,15 +1,15 @@
 {
- "version": "0.2.29",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.29/Al-Rawi-Setup-0.2.29.exe",
- "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.29/Al-Rawi-Setup-0.2.29.exe",
- "sha256": "0975c5d5aa4b129726f7d211f50e36c7191669af87b44a5f9141e386eb4a64fc",
- "sha256_win": "0975c5d5aa4b129726f7d211f50e36c7191669af87b44a5f9141e386eb4a64fc",
- "size": 4432903,
- "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.29/Rawi-0.2.29.apk",
- "sha256_android": "e084266109d73a24e57b487b5bef8559ff368d95a9b6a7dc5970e43acdcbd9e1",
- "size_android": 6204456,
+ "version": "0.2.32",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.32/Al-Rawi-Setup-0.2.32.exe",
+ "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.32/Al-Rawi-Setup-0.2.32.exe",
+ "sha256": "128fc7dd8c97a3df1d93ab7ef6112c686bcd0d3d2ea3810ca9090b6bafa3b6fb",
+ "sha256_win": "128fc7dd8c97a3df1d93ab7ef6112c686bcd0d3d2ea3810ca9090b6bafa3b6fb",
+ "size": 4468048,
+ "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.32/Rawi-0.2.32.apk",
+ "sha256_android": "1092490c29c3b346d9c080a419a5100dee582fac8a2f54bda74123b5d53f86a4",
+ "size_android": 6233128,
  "notes": {
-  "ar": "زرار «نعم» في صندوق التحديث بقى «Alt+U» بدل «Alt+Y»، لأن Alt+Y هو مفتاح سرعة الصوت وإيدك متعودة عليه.\nوفيه سويتش قياس لصندوق التحديث نفسه (--update-box) بيقيس الزرار الافتراضي والنسختين، في ويندوز وأندرويد.",
-  "en": "The update box says Yes with Alt+U now, not Alt+Y: Alt+Y is the speech-rate key and your hand knows it.\nAnd the update box has a measuring switch (--update-box) that checks the default button and both version numbers, on Windows and Android."
+  "ar": "فحص الوصول بقى بيسجّل اللوحات الحاوية واللي مش بيتوصل لها كحاوية، مش كعنصر من غير اسم.\nاسم بند اللغة بقى «اللغة» بدل الكلمة الإنجليزية، وبند الوضع بقى له اسم في القاموس.\nالريدُمي العربي والإنجليزي رجعوا مع النسخة.",
+  "en": "The accessibility report records containers as containers, not as unnamed elements.\nThe language item reads its own name, and the theme item has a dictionary entry.\nThe Arabic and English readme are back in the release."
  }
 }
