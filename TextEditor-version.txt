@@ -1,5 +1,5 @@
-version=1.16.5
-url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.5/TextEditor-Setup-1.16.5.exe
-sha256=d380525651b9bbcfc18a943a55f81a84f89d9aee5fd84c655368502c3dd1efed
-notes_ar=- صندوق التحديث بقى يقول نسختك اللي عليها والنسخة الجديدة، والزرار الافتراضي «مش دلوقتي»: دوسة Enter مش هتثبت حاجة، ورقم النسخة الجديدة بقى في عنوان الصندوق.
-notes_en=- The update box names the version you are on and the new one, and the default button is "Not now": Enter installs nothing, and the new version number is in the box's title.
+version=1.16.6
+url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.6/TextEditor-Setup-1.16.6.exe
+sha256=780f854c1ad64031da1967e6dd4e4ec378cda82f8733923f41a7577def76203a
+notes_ar=- ملف VERSION.txt اللي جوه مجلد البرنامج بقى بيقول النسخة اللي إنت عليها في أوله وفي عنوان التغييرات، مش عنوان قديم من نسخة قديمة.
+notes_en=- VERSION.txt inside the program folder now names the version you are on, at the top and in the changelog heading, instead of an old heading from an old version.
