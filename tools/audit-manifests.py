@@ -1,16 +1,20 @@
 #!/usr/bin/env python3
 """Prove every published manifest points at bytes that are really there.
 
-The last step of every publish, and it is not "the upload succeeded". For each manifest the
-programs read, take every GitHub release URL inside it, download it, and compare the size and
-the sha256 the manifest declares. A manifest is a promise to a program that cannot check
-anything else; a dead or mismatched link breaks updates silently.
+The last step of every publish, and it is not "the upload succeeded". Two things are checked:
+
+  1) Every GitHub release URL inside every manifest: download it and compare the size and the
+     sha256 the manifest declares. A manifest is a promise to a program that cannot check
+     anything else; a dead or mismatched link breaks updates silently.
+  2) Every fixed download file in the repository root (`*-latest.exe`, `MediaPlayerSetup.exe`,
+     ...): its sha256 must equal the sha256 the manifest declares. A stale fixed file hands a
+     tester a build from seven versions ago, and the bug report that follows is read as current.
 
 Dropbox is a hand-off place for Rimoon, not an update source: a file a manifest names must be
 an asset on the release itself, even when the same bytes also sit in Dropbox and in the site zip.
 
 Usage:  python3 tools/audit-manifests.py [--verbose]
-Exit:   0 = every manifest is honest, 1 = at least one link is dead or does not match.
+Exit:   0 = every manifest is honest, 1 = at least one link is dead, mismatched or stale.
 """
 import hashlib, os, re, subprocess, sys
 
@@ -38,6 +42,36 @@ def fetch(url):
         sha = hashlib.sha256(open(tmp, 'rb').read()).hexdigest()
         os.remove(tmp)
     return code, size, sha
+
+
+def fixed_files():
+    """The fixed download files and the manifest that says what they must contain."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location(
+        'sync_latest', os.path.join(ROOT, 'tools/sync-latest.py'))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.FIXED
+
+
+def audit_fixed(verbose):
+    bad = 0
+    for fixed, manifest in sorted(fixed_files().items()):
+        path = os.path.join(ROOT, fixed)
+        text = open(os.path.join(ROOT, manifest), encoding='utf-8', errors='replace').read()
+        shas = SHA_RE.findall(text)
+        if not os.path.exists(path):
+            print('MISSING FIXED FILE  %s' % fixed)
+            bad += 1
+            continue
+        have = hashlib.sha256(open(path, 'rb').read()).hexdigest()
+        if have not in shas:
+            bad += 1
+            print('BAD  fixed file %s  sha=%s  manifest %s says %s'
+                  % (fixed, have[:12], manifest, (shas[0][:12] if shas else '-')))
+        elif verbose:
+            print('ok   fixed file %s  sha=%s' % (fixed, have[:12]))
+    return bad
 
 
 def main():
@@ -70,8 +104,10 @@ def main():
                 print('BAD  %s  %s  size=%s  %s  %s' % (code, rel, size, (sha or '-')[:8], url))
             elif verbose:
                 print('ok   %s  size=%s  %s  %s' % (rel, size, (sha or '-')[:8], url))
+    fixed_bad = audit_fixed(verbose)
     print('checked %d links across %d manifests — %d bad' % (checked, len(manifest_paths()), bad))
-    return 0 if bad == 0 else 1
+    print('checked %d fixed download files — %d bad' % (len(fixed_files()), fixed_bad))
+    return 0 if bad == 0 and fixed_bad == 0 else 1
 
 
 if __name__ == '__main__':
