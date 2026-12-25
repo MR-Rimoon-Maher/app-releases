@@ -44,31 +44,38 @@ def fetch(url):
     return code, size, sha
 
 
-def fixed_files():
-    """The fixed download files and the manifest that says what they must contain."""
+def sync_module():
     import importlib.util
     spec = importlib.util.spec_from_file_location(
         'sync_latest', os.path.join(ROOT, 'tools/sync-latest.py'))
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
-    return mod.FIXED
+    return mod
+
+
+def fixed_files():
+    """The fixed download files and the manifest that says what they must contain."""
+    return sync_module().FIXED
 
 
 def audit_fixed(verbose):
+    published = sync_module().published
     bad = 0
     for fixed, manifest in sorted(fixed_files().items()):
         path = os.path.join(ROOT, fixed)
-        text = open(os.path.join(ROOT, manifest), encoding='utf-8', errors='replace').read()
-        shas = SHA_RE.findall(text)
+        url, want = published(manifest)
+        if want is None:
+            print('NO MANIFEST DATA  %s' % fixed)
+            bad += 1
+            continue
         if not os.path.exists(path):
             print('MISSING FIXED FILE  %s' % fixed)
             bad += 1
             continue
         have = hashlib.sha256(open(path, 'rb').read()).hexdigest()
-        if have not in shas:
+        if have != want:
             bad += 1
-            print('BAD  fixed file %s  sha=%s  manifest %s says %s'
-                  % (fixed, have[:12], manifest, (shas[0][:12] if shas else '-')))
+            print('BAD  fixed file %s  sha=%s  published %s' % (fixed, have[:12], want[:12]))
         elif verbose:
             print('ok   fixed file %s  sha=%s' % (fixed, have[:12]))
     return bad
