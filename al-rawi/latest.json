@@ -1,15 +1,15 @@
 {
- "version": "0.2.27",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.27/Al-Rawi-Setup-0.2.27.exe",
- "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.27/Al-Rawi-Setup-0.2.27.exe",
- "sha256": "caed1f0720a08de1b67d686ccd1e409433e25a5a75456922cdafafa9ecad9eb0",
- "sha256_win": "caed1f0720a08de1b67d686ccd1e409433e25a5a75456922cdafafa9ecad9eb0",
- "size": 4360550,
- "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.27/Rawi-0.2.27.apk",
- "sha256_android": "f90b27228b7a862213f919a809ab65c010f221a8ba2149dbb2a4a6af96079ffa",
+ "version": "0.2.28",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.28/Al-Rawi-Setup-0.2.28.exe",
+ "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.28/Al-Rawi-Setup-0.2.28.exe",
+ "sha256": "c86c4f5b77723123c6c344a4d7a8a4799103cec0780fcf221dcb2a6beb64985b",
+ "sha256_win": "c86c4f5b77723123c6c344a4d7a8a4799103cec0780fcf221dcb2a6beb64985b",
+ "size": 4432120,
+ "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.28/Rawi-0.2.28.apk",
+ "sha256_android": "fa15b32d807794d24327fa7c78237d0754b0393754c7a2e4009cd8f2fbef0ee0",
  "size_android": 6204456,
  "notes": {
-  "ar": "التحديث بقى بيسطّب نفسه ويرجّع يفتح البرنامج لوحده، بدل ما الشاشة تقفل ومفيش حاجة ترجع.\nولو التسطيب ما تمّش، البرنامج بيقولك بصوت إن التحديث مانزلش وإن النسخة اللي عندك زي ما هي.\nولو البرنامج كان شغال وإنت بتسطّب نسخة جديدة، المثبت بيقفله بهدوء الأول بدل ما يقتله، فمكانك في القراية بيتحفظ.\nونفس القاعدة وصلت للأندرويد والويب: اسم الزرار بقى نصه نفسه + الحالة اللي رايح لها، وشيلنا «اضغط لتحويل» من الاتنين خالص.",
-  "en": "The update now installs itself and reopens the program on its own, instead of the window closing and nothing coming back.\nIf the install did not land, the program says out loud that the update did not arrive and that the version you have is unchanged.\nWhen the program is running while a new version is installed, the setup now closes it politely instead of killing it, so your place in the reading is saved.\nThe same rule now holds on Android and web: a control's spoken name is its own text plus the state it moves to, and the \"press to switch\" wording is gone from both."
+  "ar": "صندوق التحديث بيقول النسختين: «نسختك كذا، وفيه جديد كذا»، وبيسأل قبل ما يعمل حاجة.\nالافتراضي في صندوق التحديث بقى «لأ»، والزرارين مكتوب عليهم مفاتيحهم: نعم (Alt+Y) ولأ (Alt+N).\nالتحديث بيدوّر على قائمة النسخ في مسار مثبّت، فما بيتكسرش لما برنامج تاني ينزل إصدار جديد.",
+  "en": "The update prompt names both versions - the one you are on and the new one - and asks before doing anything.\nThe default answer is now No, and each button carries its own key: Yes (Alt+Y), No (Alt+N).\nThe update check reads a pinned manifest path, so it cannot break when a different program ships a release."
  }
 }
