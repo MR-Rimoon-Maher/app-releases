@@ -1,7 +1,5 @@
-version=1.16.4
-url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.4/TextEditor-Setup-1.16.4.exe
-sha256=c4a8e95baef8bb7e5c918fdfb1313c98e3404424fbe4e27e9d035d7c765c1f7f
-notes_ar=- الاختصارات بقت تتعمل فعلًا، والحكم عليها من الملف نفسه على القرص، والتقرير بيقول لكل اختصار مساره وحالته.
-- الترقية من نسخة قديمة بتشيل مجلدها القديم واختصاراته، فمابقاش فيه نسختين على الجهاز.
-notes_en=- The shortcuts are really made now, judged by the file itself on disk, and the report gives each one its path and state.
-- Updating from an old version removes the old folder and its shortcuts, so one copy stays.
+version=1.16.5
+url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.5/TextEditor-Setup-1.16.5.exe
+sha256=d380525651b9bbcfc18a943a55f81a84f89d9aee5fd84c655368502c3dd1efed
+notes_ar=- صندوق التحديث بقى يقول نسختك اللي عليها والنسخة الجديدة، والزرار الافتراضي «مش دلوقتي»: دوسة Enter مش هتثبت حاجة، ورقم النسخة الجديدة بقى في عنوان الصندوق.
+notes_en=- The update box names the version you are on and the new one, and the default button is "Not now": Enter installs nothing, and the new version number is in the box's title.
