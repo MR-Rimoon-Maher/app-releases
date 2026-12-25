@@ -1,7 +1,7 @@
-version=1.16.7
-url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.7/TextEditor-Setup-1.16.7.exe
-sha256=ce23f2d7eb29f13d7dcd93042ed0aece4a50d3e5f5b6c489fef6a160754063c6
-notes_ar=- مافيهاش تغيير في الشكل ولا في الاستخدام: صلّحت حاجات جوه طريقة بناء السيتاب وملف البصمة اللي بيتحفظ مع السورس، والبرنامج زي ما هو.
-- ملف VERSION.txt اللي جوه مجلد البرنامج بقى بيقول النسخة اللي إنت عليها في أوله وفي عنوان التغييرات، مش عنوان قديم من نسخة قديمة.
-notes_en=- No change in look or use: this build fixes how the installer is built and how the fingerprint file kept with the source is written; the program is the same.
-- VERSION.txt inside the program folder now names the version you are on, at the top and in the changelog heading, instead of an old heading from an old version.
+version=1.16.8
+url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.8/TextEditor-Setup-1.16.8.exe
+sha256=956fd4a6f80b07ab723fd8c77dc7f7367e01ff0f11349d4edf20519f6cc824ad
+notes_ar=- بند المساعدة في قايمة مساعدة بقى اسمه «المساعدة سريعة» بدل ما يكون نفس اسم القايمة، فقارئ الشاشة مابقاش يقول الاسم مرتين.
+- تقرير فحص الوصول بقى فيه سجل للآلة: سطر لكل عنصر بحالته، عشان الحالة تتقاس من البرنامج نفسه مش بالتخمين.
+notes_en=- The Help item inside the Help menu is now "Quick help" instead of repeating the menu name, so a screen reader no longer says the name twice.
+- The accessibility report now has a machine log: one line per element with its state, so the state is measured from the program itself, not guessed.

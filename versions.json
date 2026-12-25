@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T12:39:17Z",
+  "updated": "2026-12-25T12:45:34Z",
   "apps": [
     {
       "id": "windows-cleaner",
@@ -76,11 +76,11 @@
     },
     {
       "id": "text-editor",
-      "version": "1.16.7",
-      "sha256": "ce23f2d7eb29f13d7dcd93042ed0aece4a50d3e5f5b6c489fef6a160754063c6",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.7/TextEditor-Setup-1.16.7.exe",
+      "version": "1.16.8",
+      "sha256": "956fd4a6f80b07ab723fd8c77dc7f7367e01ff0f11349d4edf20519f6cc824ad",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.8/TextEditor-Setup-1.16.8.exe",
       "manifest": "TextEditor-version.txt",
-      "size": 4514527
+      "size": 4517807
     },
     {
       "id": "download-manager",
