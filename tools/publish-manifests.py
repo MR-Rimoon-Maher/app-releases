@@ -46,6 +46,10 @@ MANIFESTS = {
     'windows-cleaner-version.txt':          'windows-cleaner-version.txt',
     'youtube-tools/latest.json':            'youtube-tools-latest.json',
     'youtube-tools-android/latest.json':    'youtube-tools-android-latest.json',
+    'media-player.json':                    'media-player.json',
+    'vision-assistant.json':                'vision-assistant.json',
+    'vision-assistant-jieshuo.json':        'vision-assistant-jieshuo.json',
+    'istimarat.json':                       'istimarat.json',
 }
 
 
