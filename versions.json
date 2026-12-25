@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T10:32:19Z",
+  "updated": "2026-12-25T10:35:32Z",
   "apps": [
     {
       "id": "windows-cleaner",
@@ -52,11 +52,11 @@
     },
     {
       "id": "contacts-cleaner",
-      "version": "1.0.42",
-      "sha256": "877865f334c460be0dd132b014009e6c522d496ded207b8aebf1ffccd39347a2",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/contacts-cleaner-1.0.42/ContactsCleanerSetup-1.0.42.exe",
+      "version": "1.0.45",
+      "sha256": "b2b60732f5a26ca30e878c610d127de61f1e6b5177d1d8ce8c8a9fe446140157",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/contacts-cleaner-1.0.45/ContactsCleanerSetup-1.0.45.exe",
       "manifest": "contacts-cleaner/version.txt",
-      "size": 253979
+      "size": 278909
     },
     {
       "id": "channel-updater",
