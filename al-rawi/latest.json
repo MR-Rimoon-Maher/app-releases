@@ -1,15 +1,15 @@
 {
- "version": "0.2.32",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.32/Al-Rawi-Setup-0.2.32.exe",
- "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.32/Al-Rawi-Setup-0.2.32.exe",
- "sha256": "128fc7dd8c97a3df1d93ab7ef6112c686bcd0d3d2ea3810ca9090b6bafa3b6fb",
- "sha256_win": "128fc7dd8c97a3df1d93ab7ef6112c686bcd0d3d2ea3810ca9090b6bafa3b6fb",
- "size": 4468048,
- "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.32/Rawi-0.2.32.apk",
- "sha256_android": "1092490c29c3b346d9c080a419a5100dee582fac8a2f54bda74123b5d53f86a4",
+ "version": "0.2.33",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.33/Al-Rawi-Setup-0.2.33.exe",
+ "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.33/Al-Rawi-Setup-0.2.33.exe",
+ "sha256": "81f1457b30fa7c7e594d31a23a57d2947a684be2d7d161b1b757f111bfa2c697",
+ "sha256_win": "81f1457b30fa7c7e594d31a23a57d2947a684be2d7d161b1b757f111bfa2c697",
+ "size": 4480381,
+ "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.33/Rawi-0.2.33.apk",
+ "sha256_android": "03a7d860f392b228d8749bb5f8dcd6294564bdd56c0ebaed99098637a7dfa40c",
  "size_android": 6233128,
  "notes": {
-  "ar": "فحص الوصول بقى بيسجّل اللوحات الحاوية واللي مش بيتوصل لها كحاوية، مش كعنصر من غير اسم.\nاسم بند اللغة بقى «اللغة» بدل الكلمة الإنجليزية، وبند الوضع بقى له اسم في القاموس.\nالريدُمي العربي والإنجليزي رجعوا مع النسخة.",
-  "en": "The accessibility report records containers as containers, not as unnamed elements.\nThe language item reads its own name, and the theme item has a dictionary entry.\nThe Arabic and English readme are back in the release."
+  "ar": "الزرار اللي كان بيموت: لو البرنامج بيفحص تحديث، الأقسام والفصول كانت بتقف — اتصلح.\nالرسالة العربية بدل نافذة الخطأ: لو الجهاز مفيهوش صوت، البرنامج بيقولك بالعربي بدل نافذة خطأ إنجليزي.\nالأجزاء من ٦ لـ٩ في «الخط الأخير» كانت بتطلع «قسم ٢: » بنقطتين وراها ولا حاجة — اتصلح.\nسطر المساعدة بقى «Alt+1 إلى Alt+9».",
+  "en": "The button that died: while the program was checking for an update, the categories and the chapters stopped responding - fixed.\nAn Arabic message instead of an error window: if the machine has no voice, the program tells you in Arabic instead of showing an English error window.\nThe parts with no title: parts 6 to 9 in «الخط الأخير» showed «قسم ٢: » with a colon and nothing after it - fixed.\nThe help line now reads «Alt+1 إلى Alt+9»."
  }
 }
