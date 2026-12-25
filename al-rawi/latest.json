@@ -1,15 +1,15 @@
 {
- "version": "0.2.28",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.28/Al-Rawi-Setup-0.2.28.exe",
- "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.28/Al-Rawi-Setup-0.2.28.exe",
- "sha256": "c86c4f5b77723123c6c344a4d7a8a4799103cec0780fcf221dcb2a6beb64985b",
- "sha256_win": "c86c4f5b77723123c6c344a4d7a8a4799103cec0780fcf221dcb2a6beb64985b",
- "size": 4432120,
- "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.28/Rawi-0.2.28.apk",
- "sha256_android": "fa15b32d807794d24327fa7c78237d0754b0393754c7a2e4009cd8f2fbef0ee0",
+ "version": "0.2.29",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.29/Al-Rawi-Setup-0.2.29.exe",
+ "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.29/Al-Rawi-Setup-0.2.29.exe",
+ "sha256": "0975c5d5aa4b129726f7d211f50e36c7191669af87b44a5f9141e386eb4a64fc",
+ "sha256_win": "0975c5d5aa4b129726f7d211f50e36c7191669af87b44a5f9141e386eb4a64fc",
+ "size": 4432903,
+ "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.29/Rawi-0.2.29.apk",
+ "sha256_android": "e084266109d73a24e57b487b5bef8559ff368d95a9b6a7dc5970e43acdcbd9e1",
  "size_android": 6204456,
  "notes": {
-  "ar": "صندوق التحديث بيقول النسختين: «نسختك كذا، وفيه جديد كذا»، وبيسأل قبل ما يعمل حاجة.\nالافتراضي في صندوق التحديث بقى «لأ»، والزرارين مكتوب عليهم مفاتيحهم: نعم (Alt+Y) ولأ (Alt+N).\nالتحديث بيدوّر على قائمة النسخ في مسار مثبّت، فما بيتكسرش لما برنامج تاني ينزل إصدار جديد.",
-  "en": "The update prompt names both versions - the one you are on and the new one - and asks before doing anything.\nThe default answer is now No, and each button carries its own key: Yes (Alt+Y), No (Alt+N).\nThe update check reads a pinned manifest path, so it cannot break when a different program ships a release."
+  "ar": "زرار «نعم» في صندوق التحديث بقى «Alt+U» بدل «Alt+Y»، لأن Alt+Y هو مفتاح سرعة الصوت وإيدك متعودة عليه.\nوفيه سويتش قياس لصندوق التحديث نفسه (--update-box) بيقيس الزرار الافتراضي والنسختين، في ويندوز وأندرويد.",
+  "en": "The update box says Yes with Alt+U now, not Alt+Y: Alt+Y is the speech-rate key and your hand knows it.\nAnd the update box has a measuring switch (--update-box) that checks the default button and both version numbers, on Windows and Android."
  }
 }

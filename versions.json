@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T10:27:36Z",
+  "updated": "2026-12-25T10:31:30Z",
   "apps": [
     {
       "id": "windows-cleaner",
@@ -20,11 +20,11 @@
     },
     {
       "id": "usb-doctor",
-      "version": "1.4.25",
-      "sha256": "6b27d541e6c34b0a2bd773a5ba4b504118bc57e6e5845ff46f9e41e9a03cbe5f",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/usb-doctor-1.4.25/USBDoctorSetup-1.4.25.exe",
+      "version": "1.4.29",
+      "sha256": "0978943fd0269feae6ac6653467f3a2e13929837cad92b48bbe836cb7ab948a4",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/usb-doctor-1.4.29/USBDoctorSetup-1.4.29.exe",
       "manifest": "usb-doctor-version.txt",
-      "size": 394240
+      "size": 415744
     },
     {
       "id": "orthodox-quiz-pk",
@@ -92,11 +92,11 @@
     },
     {
       "id": "driver-manager",
-      "version": "1.0.15",
-      "sha256": "a22f9134bee7e6689d97cb870e690d5bbdb763bd1befd7fd3a3729059a7c4249",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/driver-manager-1.0.15/DriverManagerSetup-1.0.15.exe",
+      "version": "1.0.17",
+      "sha256": "d881f6f1a5c17e8e83419ff35acf3c358fbaafbf6822b929b6be07f333e6d3ad",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/driver-manager-1.0.17/DriverManagerSetup-1.0.17.exe",
       "manifest": "driver-doctor-version.json",
-      "size": 225195
+      "size": 226644
     },
     {
       "id": "pc-speed-up",
@@ -132,11 +132,11 @@
     },
     {
       "id": "al-rawi",
-      "version": "0.2.28",
-      "sha256": "c86c4f5b77723123c6c344a4d7a8a4799103cec0780fcf221dcb2a6beb64985b",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.28/Al-Rawi-Setup-0.2.28.exe",
+      "version": "0.2.29",
+      "sha256": "0975c5d5aa4b129726f7d211f50e36c7191669af87b44a5f9141e386eb4a64fc",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.29/Al-Rawi-Setup-0.2.29.exe",
       "manifest": "al-rawi/latest.json",
-      "size": 4432120
+      "size": 4432903
     }
   ],
   "published_broken": [
