@@ -1,7 +1,7 @@
 {
- "version": "1.0.32",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.32/DownloadManagerSetup-1.0.32.exe",
- "sha256": "e3a4a460dee4107c5cde82c4ec9fbf003959673c713751921849bb0b6f0a6bd8",
- "notesAr": "- أداة فحص الوصول بقت تستخدم الموديول المشترك A11yKeys.cs اللي البوابة وزّعته: بيقرا المفتاح كامل من نص العنصر، وبيبني مسار العنصر من غير أي مفتاح. وأسماء بنود القوايم بقت بتكتب مفتاحها بين قوسين زي الريدُمي بالظبط («الإعدادات... (Alt+S)») بدل المسافات، فالاسم المسموع بيحمل المفتاح زي ما العين شايفاه.",
- "notesEn": "- The accessibility tool uses the shared A11yKeys.cs module the gate distributed: it reads a whole key from an item's text and builds an item's place in the report without any key. Menu labels write their key in brackets now, the way the readme does (\"Settings... (Alt+S)\") instead of spaces, so the spoken name carries the key the eye sees."
+ "version": "1.0.34",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.34/DownloadManagerSetup-1.0.34.exe",
+ "sha256": "8ea20fb5560d766c0687403086b23ee477d64af3983a0868e34bd8300595783f",
+ "notesAr": "- تقرير فحص الوصول بقى بيمشي على شاشة «الجديد في النسخة» كمان — دي الشاشة اللي بتظهر بعد كل تحديث، ومحدش كان فحصها قبل كده.\n- ولما تسمع التقرير هتلاقي فيه 7 شاشات بدل 6.",
+ "notesEn": "- The accessibility report covers the what-is-new screen now - the screen that opens after every update, and the one screen no report had ever looked at.\n- When you read the report you will find seven screens instead of six."
 }
