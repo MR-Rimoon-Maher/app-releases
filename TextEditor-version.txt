@@ -1,5 +1,7 @@
-version=1.16.6
-url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.6/TextEditor-Setup-1.16.6.exe
-sha256=780f854c1ad64031da1967e6dd4e4ec378cda82f8733923f41a7577def76203a
-notes_ar=- ملف VERSION.txt اللي جوه مجلد البرنامج بقى بيقول النسخة اللي إنت عليها في أوله وفي عنوان التغييرات، مش عنوان قديم من نسخة قديمة.
-notes_en=- VERSION.txt inside the program folder now names the version you are on, at the top and in the changelog heading, instead of an old heading from an old version.
+version=1.16.7
+url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.7/TextEditor-Setup-1.16.7.exe
+sha256=ce23f2d7eb29f13d7dcd93042ed0aece4a50d3e5f5b6c489fef6a160754063c6
+notes_ar=- مافيهاش تغيير في الشكل ولا في الاستخدام: صلّحت حاجات جوه طريقة بناء السيتاب وملف البصمة اللي بيتحفظ مع السورس، والبرنامج زي ما هو.
+- ملف VERSION.txt اللي جوه مجلد البرنامج بقى بيقول النسخة اللي إنت عليها في أوله وفي عنوان التغييرات، مش عنوان قديم من نسخة قديمة.
+notes_en=- No change in look or use: this build fixes how the installer is built and how the fingerprint file kept with the source is written; the program is the same.
+- VERSION.txt inside the program folder now names the version you are on, at the top and in the changelog heading, instead of an old heading from an old version.
