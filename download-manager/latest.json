@@ -1,8 +1,7 @@
 {
- "version": "1.0.25",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.25/DownloadManagerSetup-1.0.25.exe",
- "sha256": "0c69c53464076cc1ec9b5f44ca50f765ac50cf0154102e1777c07291cc8e80dc",
- "notesAr": "الإصدار ده تصليحات جوه المثبّت وصندوق التحديث: خطوة إغلاق البرنامج قبل التسطيب كانت معلّقة على قفزة نسبية بتتغيّر مع أي تعديل، وبقت على ليبل مسمّى. ومفيش تغيير في الشكل.",
- "notesEn": "This release is fixes inside the setup and the update box: the step that waits for the program to close before installing hung on a relative jump that shifts with any edit, and it now uses a named label. Nothing changes on screen.",
- "notesFr": "Cette version apporte des corrections dans le programme d installation et dans la boite de mise a jour : l etape qui attend la fermeture du programme avant l installation reposait sur un saut relatif qui se decale a chaque modification, et elle utilise maintenant une etiquette nommee. Rien ne change a l ecran."
+ "version": "1.0.32",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.32/DownloadManagerSetup-1.0.32.exe",
+ "sha256": "e3a4a460dee4107c5cde82c4ec9fbf003959673c713751921849bb0b6f0a6bd8",
+ "notesAr": "- أداة فحص الوصول بقت تستخدم الموديول المشترك A11yKeys.cs اللي البوابة وزّعته: بيقرا المفتاح كامل من نص العنصر، وبيبني مسار العنصر من غير أي مفتاح. وأسماء بنود القوايم بقت بتكتب مفتاحها بين قوسين زي الريدُمي بالظبط («الإعدادات... (Alt+S)») بدل المسافات، فالاسم المسموع بيحمل المفتاح زي ما العين شايفاه.",
+ "notesEn": "- The accessibility tool uses the shared A11yKeys.cs module the gate distributed: it reads a whole key from an item's text and builds an item's place in the report without any key. Menu labels write their key in brackets now, the way the readme does (\"Settings... (Alt+S)\") instead of spaces, so the spoken name carries the key the eye sees."
 }
