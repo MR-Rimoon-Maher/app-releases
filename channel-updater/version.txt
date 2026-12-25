@@ -1,3 +1,3 @@
-1.0.14
-7e7f0a88c0ab38a91045b3004efdc5c119183e8472f6b1efab8246aec2537d71
-https://github.com/MR-Rimoon-Maher/app-releases/releases/download/channel-updater-1.0.14/ChannelUpdaterSetup-1.0.14.exe
+1.0.15
+80b3709afe5a27564f3b6f78071a314bea75af7e183025b14f757f81fe74daca
+https://github.com/MR-Rimoon-Maher/app-releases/releases/download/channel-updater-1.0.15/ChannelUpdaterSetup-1.0.15.exe
