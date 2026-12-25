@@ -1,15 +1,15 @@
 {
- "version": "0.2.26",
- "url": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.26.exe",
- "url_win": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.26.exe",
- "sha256": "a4826f25e548766260f4a2562fb0a6588172c019844d73543fd046a6cb0856e7",
- "sha256_win": "a4826f25e548766260f4a2562fb0a6588172c019844d73543fd046a6cb0856e7",
- "size": 4357420,
- "url_android": "https://al-rawi.pages.dev/download/Rawi-0.2.26.apk",
- "sha256_android": "2252f7da5e95b0e508602e8703fb60cf77e998c8505277d75c8385ca3cdca749",
- "size_android": 6097960,
+ "version": "0.2.27",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.27/Al-Rawi-Setup-0.2.27.exe",
+ "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.27/Al-Rawi-Setup-0.2.27.exe",
+ "sha256": "caed1f0720a08de1b67d686ccd1e409433e25a5a75456922cdafafa9ecad9eb0",
+ "sha256_win": "caed1f0720a08de1b67d686ccd1e409433e25a5a75456922cdafafa9ecad9eb0",
+ "size": 4360550,
+ "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.27/Rawi-0.2.27.apk",
+ "sha256_android": "f90b27228b7a862213f919a809ab65c010f221a8ba2149dbb2a4a6af96079ffa",
+ "size_android": 6204456,
  "notes": {
-  "ar": "الاختصار بيتعمل فعلًا، وبيتأكد إنه على القرص بعده: قائمة ابدأ وسطح المكتب، لكل المستخدمين الأول، ولو المجلد مش قابل للكتابة بيتعمل للمستخدم اللي بيثبّت. الاسم العربي الأول، ولو ما اتكتبش بيتعمل بالاسم اللاتيني Al-Rawi.\nمسار كل اختصار بيتكتب في setup.log بسطر واضح (start-menu و desktop)، فتقدر تشوفه بعينك مش تستنتجه.\nالإزالة بتشيل الاختصارين بالاسمين.\nالخط الكبير بقى بيكبّر كل حاجة معاه: العنوان وسطر الحالة والقايمة.\nالنافذة بتفتح على قد الشاشة اللي بتشتغل عليها.\nأمر --self-test بيطبع بصمة",
-  "en": "The shortcut is really made, and checked on disk after it is made: Start Menu and desktop, all users first, and for the installing user when that folder cannot be written. The Arabic name first, the Latin name Al-Rawi if the Arabic one cannot be written.\nEvery shortcut path is written into setup.log on its own line (start-menu and desktop), so it can be looked at instead of guessed.\nUninstall removes both shortcuts under both names.\nBigger text now grows everything with it: the title, the status line and the menu.\nThe window opens to fit the screen it runs on.\n--self-test prints the hash of the file actually running, with every text size at every font step."
+  "ar": "التحديث بقى بيسطّب نفسه ويرجّع يفتح البرنامج لوحده، بدل ما الشاشة تقفل ومفيش حاجة ترجع.\nولو التسطيب ما تمّش، البرنامج بيقولك بصوت إن التحديث مانزلش وإن النسخة اللي عندك زي ما هي.\nولو البرنامج كان شغال وإنت بتسطّب نسخة جديدة، المثبت بيقفله بهدوء الأول بدل ما يقتله، فمكانك في القراية بيتحفظ.\nونفس القاعدة وصلت للأندرويد والويب: اسم الزرار بقى نصه نفسه + الحالة اللي رايح لها، وشيلنا «اضغط لتحويل» من الاتنين خالص.",
+  "en": "The update now installs itself and reopens the program on its own, instead of the window closing and nothing coming back.\nIf the install did not land, the program says out loud that the update did not arrive and that the version you have is unchanged.\nWhen the program is running while a new version is installed, the setup now closes it politely instead of killing it, so your place in the reading is saved.\nThe same rule now holds on Android and web: a control's spoken name is its own text plus the state it moves to, and the \"press to switch\" wording is gone from both."
  }
 }
