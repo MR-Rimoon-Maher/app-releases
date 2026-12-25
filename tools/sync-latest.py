@@ -13,7 +13,7 @@ sha256 the manifest declares. The file is derived from the release; nothing here
 Usage:  python3 tools/sync-latest.py [--dry-run]
 Exit:   0 = every fixed file matches the published build, 1 = something could not be synced.
 """
-import hashlib, os, re, subprocess, sys, urllib.request
+import hashlib, json, os, re, subprocess, sys, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -42,6 +42,13 @@ FIXED = {
     'ChannelUpdaterSetup-latest.exe':      'channel-updater/version.txt',
     'DriverManagerSetup.exe':              'driver-doctor-version.json',
     'PCSpeedUpSetup-latest.exe':           'pc-speed-up-version.txt',
+    # aliases that pointed nowhere before: the same published build under the name a form uses
+    'Al-Rawi-Setup-latest.exe':            'al-rawi/latest.json',
+    'Rawi-latest.apk':                     {'manifest': 'al-rawi/latest.json',
+                                            'url_key': 'url_android', 'sha_key': 'sha256_android'},
+    'DriverManagerSetup-latest.exe':       'driver-doctor-version.json',
+    'MediaPlayerSetup-latest.exe':         'media-player.json',
+    'iPhoneCompanionSetup-latest.exe':     'iphone-companion/latest.json',
 }
 
 URL_RE = re.compile(r'https://github\.com/[^\s"\'\\]+')
@@ -57,7 +64,22 @@ def sha_file(path):
 
 
 def published(manifest):
-    text = open(os.path.join(ROOT, manifest), encoding='utf-8', errors='replace').read()
+    """The published url and sha256 for one fixed file.
+
+    `manifest` is either the manifest path, or a dict naming a specific pair of keys inside a
+    JSON manifest — a program with two platforms (windows + android) publishes two urls and two
+    sha256 values, and the android file must take the android pair, not the first one found.
+    """
+    url_key = sha_key = None
+    if isinstance(manifest, dict):
+        url_key, sha_key = manifest.get('url_key'), manifest.get('sha_key')
+        manifest = manifest['manifest']
+    path = os.path.join(ROOT, manifest)
+    text = open(path, encoding='utf-8', errors='replace').read()
+    if url_key:
+        data = json.loads(text)
+        url, sha = data.get(url_key), data.get(sha_key)
+        return (url, sha) if url and sha else (None, None)
     urls = URL_RE.findall(text)
     shas = SHA_RE.findall(text)
     if not urls or not shas:
