@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T16:42:43Z",
+  "updated": "2026-12-25T17:03:37Z",
   "apps": [
     {
       "id": "windows-cleaner",
@@ -108,11 +108,11 @@
     },
     {
       "id": "media-player",
-      "version": "1.2.41",
-      "sha256": "4e35508bd90d804a02d898b5235b659a1cef3cecb5c6582fc85ebfe8c6705846",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/media-player-1.2.41/MediaPlayerSetup-1.2.41.exe",
+      "version": "1.2.42",
+      "sha256": "11a7f80778229732a9f65f9e5e5c66f2427cc107c3e8cfc70548cf01ca78db22",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/media-player-1.2.42/MediaPlayerSetup-1.2.42.exe",
       "manifest": "media-player.json",
-      "size": 41253888
+      "size": 41252352
     },
     {
       "id": "virus-scanner",
