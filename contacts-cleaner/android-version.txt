@@ -1,2 +1,3 @@
 1.0.1
 https://github.com/MR-Rimoon-Maher/app-releases/releases/download/contacts-cleaner-android-1.0.1/ContactsCleaner.apk
+513887d83fb0047aa11903fc71f4a8c6717f466f02be4286d5e850e81873af4b
