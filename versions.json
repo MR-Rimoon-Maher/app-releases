@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T12:33:51Z",
+  "updated": "2026-12-25T12:39:17Z",
   "apps": [
     {
       "id": "windows-cleaner",
@@ -60,11 +60,11 @@
     },
     {
       "id": "channel-updater",
-      "version": "1.0.13",
-      "sha256": "a79c4971d71af1de95e96b20b5bbf5594665b38dc6e1416c52261fe94b097fa6",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/channel-updater-1.0.13/ChannelUpdaterSetup-1.0.13.exe",
+      "version": "1.0.14",
+      "sha256": "7e7f0a88c0ab38a91045b3004efdc5c119183e8472f6b1efab8246aec2537d71",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/channel-updater-1.0.14/ChannelUpdaterSetup-1.0.14.exe",
       "manifest": "channel-updater/version.txt",
-      "size": 273920
+      "size": 161280
     },
     {
       "id": "iso-customizer",
