@@ -1,15 +1,15 @@
 {
- "version": "0.2.35",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.35/Al-Rawi-Setup-0.2.35.exe",
- "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.35/Al-Rawi-Setup-0.2.35.exe",
- "sha256": "4c814c5fac3bb29ae7a02dbe832bf2dad5b266419aaead2ebd650db0b9d75856",
- "sha256_win": "4c814c5fac3bb29ae7a02dbe832bf2dad5b266419aaead2ebd650db0b9d75856",
- "size": 4524249,
- "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.35/Rawi-0.2.35.apk",
- "sha256_android": "eb380ffc87966aa29617905bd679d261fbd12cea9345cd282d4ac98ae059bfb5",
- "size_android": 6294568,
+ "version": "0.2.36",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.36/Al-Rawi-Setup-0.2.36.exe",
+ "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.36/Al-Rawi-Setup-0.2.36.exe",
+ "sha256": "ea397cd8e7633f3cf0c708fb2605d86df07b64384a926e764b07e8344bbd892a",
+ "sha256_win": "ea397cd8e7633f3cf0c708fb2605d86df07b64384a926e764b07e8344bbd892a",
+ "size": 4532743,
+ "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.36/Rawi-0.2.36.apk",
+ "sha256_android": "f21d8d04a80561d68ca9240385a7d359783413e1b5a7a35fe448f8a6513541fd",
+ "size_android": 6306856,
  "notes": {
-  "ar": "- شاشة «الجديد في النسخة» بقت بتطلب رأيك. آخر الشاشة بقى فيه سطر بيسأل إيه اللي مش مظبوط أو ناقص، وتحته زرارين: «افتح الاستمارة» بيفتح استمارة ملاحظات الراوي في المتصفح، و«ابعت على واتساب» بيفتح واتساب والرسالة جاهزة فيها رقم النسخة. نفس السطر ونفس الزرارين في ويندوز وأندرويد والموقع.\n- «اتصل بنا» كان بيقول إن الراوي ما فيهوش فورم. الكلمة دي بقت غلط من ساعة ما الاستمارة اتعملت، واتصلحت في التلات نسخ، والاستمارة بقت بند في قايمة الاتصال على الموقع.\n- المكتبة جواها «أهل الصنعة» جزء ٨١، «الواحد الزيادة» — ٣٥ قسم، ١٣٦٨٣ كلمة. السيتاب بيشيله، فالتثبيت الجديد يلاقيه من غير ما يستنى المزامنة.",
-  "en": "- The what's new screen now asks for your opinion. It ends with a line asking what is wrong or missing, and two buttons under it: \"Open the form\" opens the Al-Rawi feedback form in the browser, and \"Send on WhatsApp\" opens WhatsApp with the version already in the message. The same line and the same two buttons are on Windows, Android and the web.\n- \"Contact us\" said there was no form. That stopped being true when the form went up. Corrected on all three editions, and the form is now a row in the contact list on the web.\n- The library carries «أهل الصنعة» part 81, «الواحد الزيادة» — 35 parts, 13,683 words. The setup ships it, so a fresh install has it without waiting for the content sync."
+  "ar": "- المحتوى بقى بيتطلب من الموقع بالتاريخ، فالكاش مابقاش يقدر يرد بمانيفست قديم. ده اللي كان بيخلي كل جهاز فاكر إنه على آخر حاجة، والموقع فيه شهور جديدة.\n- الموقع الحي كان بيرد على /content.txt بملف من ٧ ديسمبر، ونفس الرابط مع علامة استفهام بيرد بالملف الصح. الاتنين اتقفلوا: المانيفست في الموقع بقى no-store، والتطبيق بيطلب بالتاريخ.",
+  "en": "- Content is now asked for with a timestamp, so a cache can no longer answer with an old manifest. That is what made every device believe it was up to date while the site carried months of new episodes.\n- The live site answered /content.txt with a 7 December file, and the same URL with a query on it returned the correct one. Both are closed: the manifest on the site is no-store, and the app asks with a timestamp."
  }
 }
