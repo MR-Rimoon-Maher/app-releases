@@ -1,15 +1,15 @@
 {
- "version": "0.2.33",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.33/Al-Rawi-Setup-0.2.33.exe",
- "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.33/Al-Rawi-Setup-0.2.33.exe",
- "sha256": "81f1457b30fa7c7e594d31a23a57d2947a684be2d7d161b1b757f111bfa2c697",
- "sha256_win": "81f1457b30fa7c7e594d31a23a57d2947a684be2d7d161b1b757f111bfa2c697",
- "size": 4480381,
- "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.33/Rawi-0.2.33.apk",
- "sha256_android": "03a7d860f392b228d8749bb5f8dcd6294564bdd56c0ebaed99098637a7dfa40c",
+ "version": "0.2.34",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.34/Al-Rawi-Setup-0.2.34.exe",
+ "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.34/Al-Rawi-Setup-0.2.34.exe",
+ "sha256": "aa8453f59612a0d4e9717ad829f9d89a9590bea259655d491a703c0436a50313",
+ "sha256_win": "aa8453f59612a0d4e9717ad829f9d89a9590bea259655d491a703c0436a50313",
+ "size": 4501345,
+ "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.34/Rawi-0.2.34.apk",
+ "sha256_android": "ed929340976fbac25ae9c66b38872ab202e777eec9fe6bb8e0ef4dd9ef3a74d8",
  "size_android": 6233128,
  "notes": {
-  "ar": "الزرار اللي كان بيموت: لو البرنامج بيفحص تحديث، الأقسام والفصول كانت بتقف — اتصلح.\nالرسالة العربية بدل نافذة الخطأ: لو الجهاز مفيهوش صوت، البرنامج بيقولك بالعربي بدل نافذة خطأ إنجليزي.\nالأجزاء من ٦ لـ٩ في «الخط الأخير» كانت بتطلع «قسم ٢: » بنقطتين وراها ولا حاجة — اتصلح.\nسطر المساعدة بقى «Alt+1 إلى Alt+9».",
-  "en": "The button that died: while the program was checking for an update, the categories and the chapters stopped responding - fixed.\nAn Arabic message instead of an error window: if the machine has no voice, the program tells you in Arabic instead of showing an English error window.\nThe parts with no title: parts 6 to 9 in «الخط الأخير» showed «قسم ٢: » with a colon and nothing after it - fixed.\nThe help line now reads «Alt+1 إلى Alt+9»."
+  "ar": "عنوان الفصل بقى بيتقال قبل أول فقرة بعد ما تدوس الفصل اللي بعده — كان بيتخطى خالص.\nالقراية القديمة مابقتش تشتغل فوق الجديدة: لو فصل جديد بدأ، اللي كان شغال قبله بيقف ساعته.\nأرقام المكتبة: آخر حلقات «أهل الصنعة» و«ياسين» و«الخط الأخير» بقت أرقام صحيحة، وأندرويد بقى يقرا الرقم المكتوب نص بدل ما يحوّله صفر.",
+  "en": "The chapter title is spoken now, before the first paragraph, when you move to the next chapter - it was skipped completely.\nThe old reading no longer runs over the new one: when a new chapter starts, the previous one stops its clock.\nLibrary numbers: the latest installments of the three series are real numbers now, and Android reads a number written as text instead of turning it into zero."
  }
 }
