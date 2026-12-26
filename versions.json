@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T11:18:22Z",
+  "updated": "2026-12-26T11:57:55Z",
   "apps": [
     {
       "id": "windows-cleaner",
@@ -132,11 +132,11 @@
     },
     {
       "id": "al-rawi",
-      "version": "0.2.34",
-      "sha256": "aa8453f59612a0d4e9717ad829f9d89a9590bea259655d491a703c0436a50313",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.34/Al-Rawi-Setup-0.2.34.exe",
+      "version": "0.2.35",
+      "sha256": "4c814c5fac3bb29ae7a02dbe832bf2dad5b266419aaead2ebd650db0b9d75856",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.35/Al-Rawi-Setup-0.2.35.exe",
       "manifest": "al-rawi/latest.json",
-      "size": 4501345
+      "size": 4524249
     }
   ],
   "published_broken": [

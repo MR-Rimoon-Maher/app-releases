@@ -1,15 +1,15 @@
 {
- "version": "0.2.34",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.34/Al-Rawi-Setup-0.2.34.exe",
- "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.34/Al-Rawi-Setup-0.2.34.exe",
- "sha256": "aa8453f59612a0d4e9717ad829f9d89a9590bea259655d491a703c0436a50313",
- "sha256_win": "aa8453f59612a0d4e9717ad829f9d89a9590bea259655d491a703c0436a50313",
- "size": 4501345,
- "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.34/Rawi-0.2.34.apk",
- "sha256_android": "ed929340976fbac25ae9c66b38872ab202e777eec9fe6bb8e0ef4dd9ef3a74d8",
- "size_android": 6233128,
+ "version": "0.2.35",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.35/Al-Rawi-Setup-0.2.35.exe",
+ "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.35/Al-Rawi-Setup-0.2.35.exe",
+ "sha256": "4c814c5fac3bb29ae7a02dbe832bf2dad5b266419aaead2ebd650db0b9d75856",
+ "sha256_win": "4c814c5fac3bb29ae7a02dbe832bf2dad5b266419aaead2ebd650db0b9d75856",
+ "size": 4524249,
+ "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.35/Rawi-0.2.35.apk",
+ "sha256_android": "eb380ffc87966aa29617905bd679d261fbd12cea9345cd282d4ac98ae059bfb5",
+ "size_android": 6294568,
  "notes": {
-  "ar": "عنوان الفصل بقى بيتقال قبل أول فقرة بعد ما تدوس الفصل اللي بعده — كان بيتخطى خالص.\nالقراية القديمة مابقتش تشتغل فوق الجديدة: لو فصل جديد بدأ، اللي كان شغال قبله بيقف ساعته.\nأرقام المكتبة: آخر حلقات «أهل الصنعة» و«ياسين» و«الخط الأخير» بقت أرقام صحيحة، وأندرويد بقى يقرا الرقم المكتوب نص بدل ما يحوّله صفر.",
-  "en": "The chapter title is spoken now, before the first paragraph, when you move to the next chapter - it was skipped completely.\nThe old reading no longer runs over the new one: when a new chapter starts, the previous one stops its clock.\nLibrary numbers: the latest installments of the three series are real numbers now, and Android reads a number written as text instead of turning it into zero."
+  "ar": "- شاشة «الجديد في النسخة» بقت بتطلب رأيك. آخر الشاشة بقى فيه سطر بيسأل إيه اللي مش مظبوط أو ناقص، وتحته زرارين: «افتح الاستمارة» بيفتح استمارة ملاحظات الراوي في المتصفح، و«ابعت على واتساب» بيفتح واتساب والرسالة جاهزة فيها رقم النسخة. نفس السطر ونفس الزرارين في ويندوز وأندرويد والموقع.\n- «اتصل بنا» كان بيقول إن الراوي ما فيهوش فورم. الكلمة دي بقت غلط من ساعة ما الاستمارة اتعملت، واتصلحت في التلات نسخ، والاستمارة بقت بند في قايمة الاتصال على الموقع.\n- المكتبة جواها «أهل الصنعة» جزء ٨١، «الواحد الزيادة» — ٣٥ قسم، ١٣٦٨٣ كلمة. السيتاب بيشيله، فالتثبيت الجديد يلاقيه من غير ما يستنى المزامنة.",
+  "en": "- The what's new screen now asks for your opinion. It ends with a line asking what is wrong or missing, and two buttons under it: \"Open the form\" opens the Al-Rawi feedback form in the browser, and \"Send on WhatsApp\" opens WhatsApp with the version already in the message. The same line and the same two buttons are on Windows, Android and the web.\n- \"Contact us\" said there was no form. That stopped being true when the form went up. Corrected on all three editions, and the form is now a row in the contact list on the web.\n- The library carries «أهل الصنعة» part 81, «الواحد الزيادة» — 35 parts, 13,683 words. The setup ships it, so a fresh install has it without waiting for the content sync."
  }
 }
