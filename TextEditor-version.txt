@@ -1,7 +1,5 @@
-version=1.16.11
-url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.11/TextEditor-Setup-1.16.11.exe
-sha256=7482a9729fa042bdc139126daef52a2bcf20a8374198501cd195580efe9838de
-notes_ar=قائمة أصوات القراءة بقت تعرف أي صوت عربي، مش السعودي بس: صوتك المصري (وأي لهجة عربية تانية) بيتعلّم «عربي» وبيتحط في أول القائمة، فبتلاقيه من أول مرة.
-- وكل بند في القايمة بقى له مفتاح مختلف: كان ممكن بندين في قايمتين مختلفتين ياخدوا نفس الحرف، فواحد منهم كان مفتاحه مش شغال.
-notes_en=The reading voice list now recognises any Arabic voice, not only the Saudi one: an Egyptian voice (and any other Arabic locale) is marked Arabic and put first in the list, so it is found the first time.
-- And every item in the menu now has a key of its own: two items in different submenus could take the same letter, so one of them had a key that did nothing.
+version=1.16.12
+url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.12/TextEditor-Setup-1.16.12.exe
+sha256=95996302adf379c2f2f0a9395c95b19245d99dc444aebc9017dc28f9c973d847
+notes_ar=أداة فحص الوصول وفحص الاختصارات مابقوش يغيّروا لغتك: كانوا بيفحصوا بلغة وبيسيبوها محفوظة، فلما تفتح البرنامج بعدهم تلاقيه بلغة تانية. دلوقتي بيرجّعوا لغتك زي ما كانت قبل الفحص، والتقرير بيقول كده في سطر واحد.
+notes_en=The accessibility audit and the shortcut audit no longer change your language: they ran in the language they were asked to check and left it saved, so the program opened in the other language afterwards. They now put your language back as it was before the audit, and the report says so in one line.
