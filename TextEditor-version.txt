@@ -1,7 +1,7 @@
-version=1.16.8
-url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.8/TextEditor-Setup-1.16.8.exe
-sha256=956fd4a6f80b07ab723fd8c77dc7f7367e01ff0f11349d4edf20519f6cc824ad
-notes_ar=- بند المساعدة في قايمة مساعدة بقى اسمه «المساعدة سريعة» بدل ما يكون نفس اسم القايمة، فقارئ الشاشة مابقاش يقول الاسم مرتين.
-- تقرير فحص الوصول بقى فيه سجل للآلة: سطر لكل عنصر بحالته، عشان الحالة تتقاس من البرنامج نفسه مش بالتخمين.
-notes_en=- The Help item inside the Help menu is now "Quick help" instead of repeating the menu name, so a screen reader no longer says the name twice.
-- The accessibility report now has a machine log: one line per element with its state, so the state is measured from the program itself, not guessed.
+version=1.16.11
+url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.11/TextEditor-Setup-1.16.11.exe
+sha256=7482a9729fa042bdc139126daef52a2bcf20a8374198501cd195580efe9838de
+notes_ar=قائمة أصوات القراءة بقت تعرف أي صوت عربي، مش السعودي بس: صوتك المصري (وأي لهجة عربية تانية) بيتعلّم «عربي» وبيتحط في أول القائمة، فبتلاقيه من أول مرة.
+- وكل بند في القايمة بقى له مفتاح مختلف: كان ممكن بندين في قايمتين مختلفتين ياخدوا نفس الحرف، فواحد منهم كان مفتاحه مش شغال.
+notes_en=The reading voice list now recognises any Arabic voice, not only the Saudi one: an Egyptian voice (and any other Arabic locale) is marked Arabic and put first in the list, so it is found the first time.
+- And every item in the menu now has a key of its own: two items in different submenus could take the same letter, so one of them had a key that did nothing.
