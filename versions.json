@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T12:16:24Z",
+  "updated": "2026-12-26T12:21:42Z",
   "apps": [
     {
       "id": "windows-cleaner",
@@ -84,11 +84,11 @@
     },
     {
       "id": "download-manager",
-      "version": "1.0.44",
-      "sha256": "863c240152dbbac9d77a04420bc7d28c44e273e999d224cf32f3df3d1496ca3d",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.44/DownloadManagerSetup-1.0.44.exe",
+      "version": "1.0.45",
+      "sha256": "cc2932495dbce75d0760d69e665bf25e395c3ca834be476fc8cb8bbcaecad3b8",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.45/DownloadManagerSetup-1.0.45.exe",
       "manifest": "download-manager/latest.json",
-      "size": 932010
+      "size": 932639
     },
     {
       "id": "driver-manager",

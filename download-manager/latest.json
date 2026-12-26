@@ -1,7 +1,7 @@
 {
- "version": "1.0.44",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.44/DownloadManagerSetup-1.0.44.exe",
- "sha256": "863c240152dbbac9d77a04420bc7d28c44e273e999d224cf32f3df3d1496ca3d",
- "notesAr": "- التقرير الإنجليزي بقى إنجليزي في السقالة كلها: نوع العنصر جوه القوسين بقى [window] و[label] و[button] بدل العربي. الاسم والحالة والوصف سايبين بلغة البرنامج زي ما هي، والتقرير بيقول ده في سطر.",
- "notesEn": "- The English report is English in all of its scaffolding: the element type inside the brackets reads [window], [label], [button] instead of the Arabic. Names, states and descriptions stay in the program's own language, and the report says so in a line."
+ "version": "1.0.45",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.45/DownloadManagerSetup-1.0.45.exe",
+ "sha256": "cc2932495dbce75d0760d69e665bf25e395c3ca834be476fc8cb8bbcaecad3b8",
+ "notesAr": "- البرنامج بقى يفتح نسخة واحدة بس: لو فتحت نسخة تانية وهو شغال، النسخة التانية بتقول «برنامج مدير التحميل شغال بالفعل، هقفل النسخة دي» وتقفل لوحدها. القفل بيتفك مع أي خروج حتى لو البرنامج اتقفل بالقوة.",
+ "notesEn": "- The program opens one copy only now: if you open a second copy while it is running, the second one says \"Download Manager is already running, this copy will close\" and closes itself. The lock is released with any exit, even a forced one."
 }
