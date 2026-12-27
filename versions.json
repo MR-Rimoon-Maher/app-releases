@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T13:38:13Z",
+  "updated": "2026-12-27T13:50:15Z",
   "apps": [
     {
       "id": "windows-cleaner",
@@ -116,11 +116,11 @@
     },
     {
       "id": "virus-scanner",
-      "version": "1.3.19",
-      "sha256": "75503e058a0044238a76e87aa29679a2f897beab8f6712a2ad1fd2773f3df78d",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/virus-scanner-1.3.19/ActiveAntivirusSetup-1.3.19.exe",
+      "version": "1.3.22",
+      "sha256": "a14323a8ead79c7e1caf7a785fd342a58b20acf653d8fecbdcd836b97159631c",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/virus-scanner-1.3.22/ActiveAntivirusSetup-1.3.22.exe",
       "manifest": "virus-scanner/latest.json",
-      "size": 22783488
+      "size": 22788096
     },
     {
       "id": "youtube-tools",
