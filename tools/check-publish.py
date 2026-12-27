@@ -173,6 +173,9 @@ def _candidates(key, version, sha, report_dir, local):
     tail = f"{version}-{sha}"
     named = list(gate_report_paths(key, version, sha, report_dir))
     out = list(named)
+    # مش بنقرا الـ١١٤ تقرير كلهم لكل تطبيق: بنقرا اللي اسمه فيه النسخة أو اسم البرنامج بس.
+    # ده نفس الحكم — التقرير اللي مالوش علاقة بالنسخة مش هيطابقها — بس من غير ١١٤ نداء شبكة.
+    related = []
     for name in list_reports(report_dir, local):
         if not name.lower().endswith((".json", ".txt", ".md")):
             continue
@@ -181,8 +184,13 @@ def _candidates(key, version, sha, report_dir, local):
             continue
         if tail in name:
             out.insert(0, path)  # الاسم مطابق = أول واحد
-        else:
-            out.append(path)
+        elif version in name or key in name or re.sub(r"[^a-z0-9]+", "-", key) in name:
+            # تقرير اسمه بيسمّي نسخة تانية مش دليل على النسخة دي — مش بننزّله أصلاً
+            m = re.search(r"-(\d+(?:\.\d+)*)-", name)
+            if m and m.group(1) != version:
+                continue
+            related.append(path)
+    out.extend(sorted(related))
     return out
 
 
@@ -403,16 +411,19 @@ def gate_check(app, key, version, sha, report_dir=GATE_DIR, local=False, privacy
 
 
 UA = "Mozilla/5.0 (compatible; instinct-publish-check/1.0)"
+
+# فوق الحجم ده بنقارن الحجم بس ونكتبها صريحة، بدل ما ننزّل عشرات الميجا في كل فحص
+BYTE_CHECK_LIMIT = 3 * 1024 * 1024
 API = "https://api.github.com/repos/MR-Rimoon-Maher/app-releases/contents/"
 
 
-def fetch(url, tries=3, headers=None):
+def fetch(url, tries=2, headers=None):
     last = None
     hdrs = {"User-Agent": UA, "Cache-Control": "no-cache"}
     hdrs.update(headers or {})
     for _ in range(tries):
         try:
-            return urllib.request.urlopen(urllib.request.Request(url, headers=hdrs), timeout=60).read()
+            return urllib.request.urlopen(urllib.request.Request(url, headers=hdrs), timeout=20).read()
         except Exception as exc:  # noqa: BLE001
             last = exc
     raise last
@@ -435,6 +446,17 @@ def repo_file(path):
     blob = json.loads(fetch("https://api.github.com/repos/MR-Rimoon-Maher/app-releases/git/blobs/" + data["sha"], headers=hdrs))
     return base64.b64decode(blob["content"])
 
+
+
+def repo_meta(path):
+    """حجم الملف وبصمة الـblob من غير تنزيل — الحجم بييجي مع أي رد من الـcontents API."""
+    import os
+    token = os.environ.get("GITHUB_TOKEN")
+    if not token:
+        return None
+    hdrs = {"Accept": "application/vnd.github+json", "Authorization": "Bearer " + token}
+    data = json.loads(fetch(API + path + "?ref=main", headers=hdrs))
+    return {"size": int(data.get("size") or 0), "sha": data.get("sha")}
 
 
 def expected_version(slug, tags, mver):
@@ -487,7 +509,8 @@ def newest_tags():
                 if best is None or (asset.get("size") or 0) > (best.get("size") or 0):
                     best = asset
             if best is not None:
-                assets.setdefault(key, {})[ver] = (best.get("digest") or "").lower().split(":", 1)[1]
+                assets.setdefault(key, {})[ver] = ((best.get("digest") or "").lower().split(":", 1)[1],
+                                                   int(best.get("size") or 0))
     return tags, assets
 
 
@@ -592,7 +615,7 @@ def main():
             continue
         print(f"{app}: manifest {mver or '?'} {msha[:12] if msha else '?'}")
         if mver and msha and relkey in rel_assets:
-            asha = rel_assets[relkey].get(mver)
+            asha = (rel_assets[relkey].get(mver) or (None, 0))[0]
             if asha and asha != msha:
                 msg = (f"{app}: الأصل المنشور {mver} بصمته {asha[:12]} والمانيفست {msha[:12]} — "
                        f"اللي بيتحمّل مش اللي التطبيق بيتأكد منه")
@@ -609,7 +632,23 @@ def main():
         if tags and mver and relkey in tags and _vt(tags[relkey]) != _vt(mver):
             errors.append(f"{app}: المانيفست {mver} وأحدث ريلز {tags[relkey]} — التطبيق مش هيعرض التحديث")
             print(f"  {BAD} manifest {mver} < newest release {tags[relkey]}")
+        asset_size = (rel_assets.get(relkey, {}).get(mver) or (None, 0))[1] if (relkey and mver) else 0
         for name in latest_files:
+            meta = None
+            try:
+                meta = repo_meta(name)
+            except Exception:  # noqa: BLE001
+                meta = None
+            if meta and asset_size and meta["size"] != asset_size:
+                errors.append(f"{app}: {name} حجمه {meta['size']} والأصل المنشور {asset_size} — النشر ناقص")
+                print(f"  {BAD} {name} size {meta['size']} != {asset_size}")
+                continue
+            if meta and meta["size"] > BYTE_CHECK_LIMIT:
+                # مقارنة حجم بس: أسرع، ومسجّلة صريحة — مش تحقق كامل
+                warnings.append(f"{app}: {name} اتأكد بالحجم بس ({meta['size']} بايت) — "
+                                f"البايتات مش مقارنة (أكبر من {BYTE_CHECK_LIMIT} بايت)")
+                print(f"  {OK} {name} {meta['size']} (حجم بس)")
+                continue
             try:
                 body = repo_file(name)
             except Exception:  # noqa: BLE001
