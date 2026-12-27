@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T11:05:59Z",
+  "updated": "2026-12-27T13:12:53Z",
   "apps": [
     {
       "id": "windows-cleaner",
@@ -124,11 +124,11 @@
     },
     {
       "id": "youtube-tools",
-      "version": "2.2.13",
-      "sha256": "bcd04664e7d4896b68ada8a662716c9461a7082c1224f6ca4e01e0a92953a5d4",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.13/YouTubeToolsSetup-2.2.13.exe",
+      "version": "2.2.14",
+      "sha256": "c43682ab464b34e35e3a73b4c240bd90107cc9840261d24a5a7d2c0fd2c0be56",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.14/YouTubeToolsSetup-2.2.14.exe",
       "manifest": "youtube-tools/latest.json",
-      "size": 26505342
+      "size": 25923857
     },
     {
       "id": "al-rawi",
