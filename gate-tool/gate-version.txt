@@ -3,4 +3,4 @@ date: 2026-12-27
 zip: release-gate-latest.zip
 size: 517277
 sha256: dd8e2c08150ee57e37b8103aedab0db4416e3904832ea5e1ccdef5169af55bb3
-rules: 123
+rules: 124
