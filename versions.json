@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T13:57:14Z",
+  "updated": "2026-12-27T14:07:05Z",
   "apps": [
     {
       "id": "windows-cleaner",
@@ -68,11 +68,11 @@
     },
     {
       "id": "iso-customizer",
-      "version": "1.2.23",
-      "sha256": "6b0963ff643d8eb8a0f30940d903a4a8ca98b5d7b7ff257159322d9cf63cb1b5",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.23/ISOCustomizerSetup-1.2.23.exe",
+      "version": "1.2.24",
+      "sha256": "fdfa3d0cc81b94fe1f3177ab590b2154cde65bed44a084f530dc5c70bcef537d",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.24/ISOCustomizerSetup-1.2.24.exe",
       "manifest": "ISOCustomizer-version.txt",
-      "size": 737939
+      "size": 738923
     },
     {
       "id": "text-editor",
