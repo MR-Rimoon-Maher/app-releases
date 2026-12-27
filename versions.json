@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T13:50:15Z",
+  "updated": "2026-12-27T13:57:14Z",
   "apps": [
     {
       "id": "windows-cleaner",
@@ -20,11 +20,11 @@
     },
     {
       "id": "usb-doctor",
-      "version": "1.4.35",
-      "sha256": "cb5b9dc38095fadc4222d50799e34a20789a4487fcf9e1682f1d01c3a9fa3ebb",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/usb-doctor-1.4.35/USBDoctorSetup-1.4.35.exe",
+      "version": "1.4.37",
+      "sha256": "3807bd7df24a6c6dd788ab8d23ca600aa9edece1c7d9217698f34168b666a730",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/usb-doctor-1.4.37/USBDoctorSetup-1.4.37.exe",
       "manifest": "usb-doctor-version.txt",
-      "size": 258560
+      "size": 268800
     },
     {
       "id": "orthodox-quiz-pk",
