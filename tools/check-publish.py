@@ -554,6 +554,22 @@ def shared_versions_check():
     return True, f"الأصل المشترك versions.json مطابق لـmain ({len(want)} بايت)"
 
 
+
+def repo_root_duplicates():
+    """ملفات في جذر الريبو باسم فيه (2)/(3)… — رفع من الواجهة بيضيف نسخة بدل ما يستبدل."""
+    token = os.environ.get("GITHUB_TOKEN") or ""
+    if not token:
+        return []
+    try:
+        raw = fetch("https://api.github.com/repos/MR-Rimoon-Maher/app-releases/contents/",
+                    headers={"Accept": "application/vnd.github+json",
+                             "Authorization": "token " + token})
+        data = json.loads(raw)
+    except Exception:  # noqa: BLE001
+        return []
+    return [f.get("name", "") for f in data if re.search(r"\(\d+\)", f.get("name", ""))]
+
+
 def main():
     global WARNED
     argv = sys.argv[1:]
@@ -599,6 +615,14 @@ def main():
     print(f"{OK if sv_ok else BAD} {sv_msg}")
     if not sv_ok:
         errors.append(sv_msg)
+    dups = repo_root_duplicates()
+    if dups:
+        msg = ("ملفات مكررة في جذر الريبو (الرفع من الواجهة بيضيف نسخة بدل ما يستبدل): "
+               + ", ".join(dups[:6]))
+        print(f"{BAD} {msg}")
+        errors.append(msg)
+    else:
+        print(f"{OK} مفيش ملفات مكررة (2)/(3) في جذر الريبو")
     tags, rel_assets = newest_tags() if os.environ.get("GITHUB_TOKEN") else ({}, {})
     if not tags:
         warnings.append("من غير GITHUB_TOKEN مش بقدر أقارن المانيفست بأحدث تاج ريلز — الفحص ناقص")

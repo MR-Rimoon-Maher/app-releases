@@ -36,6 +36,50 @@ def parse_manifest(path):
     ver = next((l for l in lines if re.match(r'^\d+\.\d+', l)), None)
     return ver, sha, url, None
 
+
+def _vt(v):
+    """نسخة قابلة للمقارنة: '1.2.24' -> (1,2,24)."""
+    parts = []
+    for chunk in str(v or '').split('.'):
+        num = ''.join(ch for ch in chunk if ch.isdigit())
+        parts.append(int(num) if num else 0)
+    return tuple(parts)
+
+
+def guard_no_downgrade(old, out, allow_downgrade=False, why=''):
+    """حاجز: مفيش رقم ينزل لورا ولا تاريخ يرجع لورا — إلا بسويتش صريح.
+
+    الملف ده بيتقرا من كل برامج ريمون، فنسخة قديمة فيه معناها إن كل البرامج
+    بتقول «مفيش جديد» وفيه جديد. الحاجز بيمنع ده قبل الكتابة، مش بعد الرفع.
+    """
+    bad = []
+    old_by_id = {a['id']: a for a in old.get('apps', [])}
+    for rec in out.get('apps', []):
+        prev = old_by_id.get(rec['id'])
+        if not prev:
+            continue
+        pv, nv = prev.get('version'), rec.get('version')
+        if not pv or not nv:
+            continue
+        if _vt(nv) < _vt(pv):
+            bad.append(f"{rec['id']} كان {pv} وبقى {nv} — مرفوض")
+        elif _vt(nv) == _vt(pv) and prev.get('sha256') and rec.get('sha256') != prev.get('sha256'):
+            bad.append(f"{rec['id']} {nv}: نفس الرقم ببصمة مختلفة ({prev.get('sha256')[:12]} -> {rec.get('sha256')[:12]}) — مرفوض")
+    old_up, new_up = str(old.get('updated') or ''), str(out.get('updated') or '')
+    if old_up and new_up and new_up < old_up:
+        bad.append(f"updated رجع لورا: {old_up} -> {new_up} — مرفوض")
+    if bad:
+        print('الحاجز وقف الملف:')
+        for b in bad:
+            print('  ✗', b)
+        if allow_downgrade:
+            print(f'  --allow-downgrade مقبول: {why or "(من غير سبب مكتوب)"}')
+            return True
+        print('  الملف مااتكتبش. لو التنزيل متعمّد: --allow-downgrade "السبب".')
+        return False
+    return True
+
+
 def main():
     catalog = json.load(open(os.path.join(ROOT, 'catalog.json'), encoding='utf-8'))
     vpath = os.path.join(ROOT, 'versions.json')
@@ -77,6 +121,13 @@ def main():
            'updated': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
            'apps': apps}
     if old.get('published_broken'): out['published_broken'] = old['published_broken']
+    allow = '--allow-downgrade' in sys.argv
+    why = ''
+    if allow:
+        i = sys.argv.index('--allow-downgrade')
+        why = sys.argv[i + 1] if len(sys.argv) > i + 1 else ''
+    if not guard_no_downgrade(old, out, allow, why):
+        sys.exit(1)
     json.dump(out, open(vpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
     open(vpath, 'a').write('\n')
     for p in problems: print('WARN', p)
