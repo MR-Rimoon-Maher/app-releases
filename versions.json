@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T15:42:03Z",
+  "updated": "2026-12-27T09:52:41Z",
   "apps": [
     {
       "id": "windows-cleaner",
@@ -92,11 +92,11 @@
     },
     {
       "id": "driver-manager",
-      "version": "1.0.17",
-      "sha256": "d881f6f1a5c17e8e83419ff35acf3c358fbaafbf6822b929b6be07f333e6d3ad",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/driver-manager-1.0.17/DriverManagerSetup-1.0.17.exe",
+      "version": "1.0.21",
+      "sha256": "d28f5ada8cc07c85aaab48f5e6ccfa6df9c7633b7e7f78f9a508222e87f160b9",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/driver-manager-1.0.21/DriverManagerSetup-1.0.21.exe",
       "manifest": "driver-doctor-version.json",
-      "size": 226644
+      "size": 218142
     },
     {
       "id": "pc-speed-up",
