@@ -10,7 +10,7 @@
 الخروج: 0 لو كله سليم · 1 لو فيه ✗ (النشر ناقص) · 2 لو حصل خطأ في الفحص نفسه.
 """
 import hashlib
-import json
+import concurrent.futures, json
 import re
 import sys
 import os
@@ -602,36 +602,38 @@ def main():
     tags, rel_assets = newest_tags() if os.environ.get("GITHUB_TOKEN") else ({}, {})
     if not tags:
         warnings.append("من غير GITHUB_TOKEN مش بقدر أقارن المانيفست بأحدث تاج ريلز — الفحص ناقص")
-    for app, manifest, latest_files, form, relkey in APPS:
+    def _one(spec):
+        app, manifest, latest_files, form, relkey = spec
+        out, errs, warns = [], [], []
         if only and relkey != only:
-            continue
+            return out, errs, warns
         if not os.environ.get("GITHUB_TOKEN") and not WARNED:
-            print(f"{WARN} من غير GITHUB_TOKEN: الفحص بيقرا raw، وممكن يقرا نسخة قديمة لحد ٥ دقايق.\n")
+            out.append(f"{WARN} من غير GITHUB_TOKEN: الفحص بيقرا raw، وممكن يقرا نسخة قديمة لحد ٥ دقايق.\n")
             WARNED = True
         try:
             msha, mver = manifest_facts(repo_file(manifest))
         except Exception as exc:  # noqa: BLE001
-            errors.append(f"{app}: المانيفست {manifest} مش مقروء ({exc})")
-            continue
-        print(f"{app}: manifest {mver or '?'} {msha[:12] if msha else '?'}")
+            errs.append(f"{app}: المانيفست {manifest} مش مقروء ({exc})")
+            return out, errs, warns
+        out.append(f"{app}: manifest {mver or '?'} {msha[:12] if msha else '?'}")
         if mver and msha and relkey in rel_assets:
             asha = (rel_assets[relkey].get(mver) or (None, 0))[0]
             if asha and asha != msha:
                 msg = (f"{app}: الأصل المنشور {mver} بصمته {asha[:12]} والمانيفست {msha[:12]} — "
                        f"اللي بيتحمّل مش اللي التطبيق بيتأكد منه")
-                errors.append(msg)
-                print(f"  {BAD} {msg}")
+                errs.append(msg)
+                out.append(f"  {BAD} {msg}")
             elif asha:
-                print(f"  {OK} الأصل المنشور {mver} = المانيفست")
+                out.append(f"  {OK} الأصل المنشور {mver} = المانيفست")
             else:
-                warnings.append(f"{app}: مفيش أصل منشور للنسخة {mver} (أو من غير بصمة) — مش قادر أقارن")
+                warns.append(f"{app}: مفيش أصل منشور للنسخة {mver} (أو من غير بصمة) — مش قادر أقارن")
         gok, gmsg = gate_check(app, relkey, mver, msha, report_dir, local)
-        print(f"  {OK if gok else BAD} {gmsg}")
+        out.append(f"  {OK if gok else BAD} {gmsg}")
         if not gok:
-            errors.append(gmsg)
+            errs.append(gmsg)
         if tags and mver and relkey in tags and _vt(tags[relkey]) != _vt(mver):
-            errors.append(f"{app}: المانيفست {mver} وأحدث ريلز {tags[relkey]} — التطبيق مش هيعرض التحديث")
-            print(f"  {BAD} manifest {mver} < newest release {tags[relkey]}")
+            errs.append(f"{app}: المانيفست {mver} وأحدث ريلز {tags[relkey]} — التطبيق مش هيعرض التحديث")
+            out.append(f"  {BAD} manifest {mver} < newest release {tags[relkey]}")
         asset_size = (rel_assets.get(relkey, {}).get(mver) or (None, 0))[1] if (relkey and mver) else 0
         for name in latest_files:
             meta = None
@@ -640,42 +642,42 @@ def main():
             except Exception:  # noqa: BLE001
                 meta = None
             if meta and asset_size and meta["size"] != asset_size:
-                errors.append(f"{app}: {name} حجمه {meta['size']} والأصل المنشور {asset_size} — النشر ناقص")
-                print(f"  {BAD} {name} size {meta['size']} != {asset_size}")
+                errs.append(f"{app}: {name} حجمه {meta['size']} والأصل المنشور {asset_size} — النشر ناقص")
+                out.append(f"  {BAD} {name} size {meta['size']} != {asset_size}")
                 continue
             if meta and meta["size"] > BYTE_CHECK_LIMIT:
                 # مقارنة حجم بس: أسرع، ومسجّلة صريحة — مش تحقق كامل
-                warnings.append(f"{app}: {name} اتأكد بالحجم بس ({meta['size']} بايت) — "
+                warns.append(f"{app}: {name} اتأكد بالحجم بس ({meta['size']} بايت) — "
                                 f"البايتات مش مقارنة (أكبر من {BYTE_CHECK_LIMIT} بايت)")
-                print(f"  {OK} {name} {meta['size']} (حجم بس)")
+                out.append(f"  {OK} {name} {meta['size']} (حجم بس)")
                 continue
             try:
                 body = repo_file(name)
             except Exception:  # noqa: BLE001
-                errors.append(f"{app}: {name} مش موجود في الريبو")
+                errs.append(f"{app}: {name} مش موجود في الريبو")
                 continue
             lsha = hashlib.sha256(body).hexdigest()
             if msha and lsha != msha:
-                errors.append(f"{app}: {name} بصمته {lsha[:12]} والمانيفست {msha[:12]} — النشر ناقص")
-                print(f"  {BAD} {name} stale")
+                errs.append(f"{app}: {name} بصمته {lsha[:12]} والمانيفست {msha[:12]} — النشر ناقص")
+                out.append(f"  {BAD} {name} stale")
             else:
-                print(f"  {OK} {name} {len(body)}")
+                out.append(f"  {OK} {name} {len(body)}")
         if form and mver:
             try:
                 html = fetch(TALLY + form).decode("utf-8", "replace")
             except Exception as exc:  # noqa: BLE001
-                warnings.append(f"{app}: استمارة {form} مش مقروءة ({exc})")
-                continue
+                warns.append(f"{app}: استمارة {form} مش مقروءة ({exc})")
+                return out, errs, warns
             vers = set(re.findall(r'"(1\.[0-9]+\.[0-9]+|0\.9\.[0-9]+)"', html))
             wrong = {v for v in vers if v != mver}
             if wrong:
-                errors.append(f"{app}: استمارة {form} فيها نسخة {sorted(wrong)} والمنشور {mver}")
-                print(f"  {BAD} form {form} version {sorted(wrong)}")
+                errs.append(f"{app}: استمارة {form} فيها نسخة {sorted(wrong)} والمنشور {mver}")
+                out.append(f"  {BAD} form {form} version {sorted(wrong)}")
             else:
-                print(f"  {OK} form {form}")
+                out.append(f"  {OK} form {form}")
             for url in set(re.findall(r"https://raw\.githubusercontent\.com/[^\"\\ ]+", html)):
                 if "/main/" not in url:
-                    warnings.append(f"{app}: استمارة {form} فيها لينك مثبّت على كوميت — {url}")
+                    warns.append(f"{app}: استمارة {form} فيها لينك مثبّت على كوميت — {url}")
             # كل منصة بتتقارن بنسختها: لينك أندرويد على إصدار أندرويد، مش على نسخة الويندوز.
             # وبندور جوه تعابير الفورمولا كمان، لأن اللي بيتبعت للمجرّب ممكن يكون جوّه منطق شرطي.
             for slug, v in sorted(link_versions(html)):
@@ -683,7 +685,19 @@ def main():
                 if not want:
                     continue
                 if v != want:
-                    warnings.append(f"{app}: استمارة {form} فيها لينك {slug}-{v} والمتوقع {want}")
+                    warns.append(f"{app}: استمارة {form} فيها لينك {slug}-{v} والمتوقع {want}")
+
+        return out, errs, warns
+
+    # التوازي على التطبيقات بس — جوه التطبيق الواحد كل حاجة لسه بالترتيب.
+    # والطباعة بعد ما الكل يخلص، بترتيب APPS، عشان التقرير مايتلخبطش.
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+        results = list(pool.map(_one, APPS))
+    for out, errs, warns in results:
+        for line in out:
+            print(line)
+        errors.extend(errs)
+        warnings.extend(warns)
 
     print()
     for w in warnings:
