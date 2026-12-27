@@ -1,6 +1,6 @@
 {
   "schema": "release-gate-report/1",
-  "gate_version": "2026.12.310",
+  "gate_version": "2026.12.311",
   "program": "usb-doctor",
   "program_slug": "usb-doctor",
   "version": "1.4.35",
@@ -13,7 +13,7 @@
   "tree_newest_mtime": "2026-12-27T10:27:08+02:00",
   "tree_version": "1.4.35",
   "tree_version_mismatch": false,
-  "rules_stamp": "c22043477a29bd2ebb918a58f1001229cb9a5f15d6ee81b86e73c158090e6482",
+  "rules_stamp": "9f48072513ad73c4308f647e2d300e1b7469bfba2b860354e421f74634893066",
   "paused_rules": [],
   "setup_file": "USBDoctorSetup-1.4.35-cb5b9dc3.exe",
   "setup_sha256": "cb5b9dc38095fadc4222d50799e34a20789a4487fcf9e1682f1d01c3a9fa3ebb",
@@ -22,10 +22,12 @@
   "app_sha256": "d61f4490101f66d2e86cfe9c4c2deda360aad83ce2d60f8ea6ea699e97f61a13",
   "app_size": 315392,
   "source_zip_sha256": null,
-  "judged_at": "2026-12-27T12:00:30+02:00",
+  "judged_at": "2026-12-27T12:09:51+02:00",
   "verdict": "pass",
   "verdict_ar": "✓ مسموح",
   "blocked": false,
+  "unmeasured_stop": false,
+  "escalated_unknown": [],
   "unknown_lab": [
     "R-14"
   ],
@@ -236,12 +238,12 @@
   },
   "manifest": {
     "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/versions/usb-doctor-version.txt",
-    "fetched_at": "2026-12-27 12:00:28",
-    "version": "1.4.34",
-    "sha256": "46fac1a7c86cbcb7ede8a265061ab9af3b9574cdc8341268e38a52e5b18a34f2",
-    "asset_url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/usb-doctor-1.4.34/USBDoctorSetup-1.4.34.exe",
+    "fetched_at": "2026-12-27 12:09:48",
+    "version": "1.4.35",
+    "sha256": "cb5b9dc38095fadc4222d50799e34a20789a4487fcf9e1682f1d01c3a9fa3ebb",
+    "asset_url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/usb-doctor-1.4.35/USBDoctorSetup-1.4.35.exe",
     "verdict": "pass",
-    "note": "المانيفست المنشور لسه على 1.4.34 — ده طبيعي قبل النشر: اللي بنحكم عليه 1.4.35 لسه ماتنشرش"
+    "note": "المانيفست المنشور بيسمّي 1.4.35 بنفس البصمة — اللي في القناة هو اللي بنحكم عليه"
   },
   "publish_guard": "python3 verify-release-report.py --setup <setup.exe> --report-dir out --strict-pass  # النشر يقف لو خرج بغير صفر",
   "lab_attestation": null,
@@ -697,7 +699,7 @@
       "rule": "R-64",
       "verdict": "pass",
       "status_ar": "✓ سليم",
-      "msg": "المانيفست المنشور لسه على 1.4.34 — ده طبيعي قبل النشر: اللي بنحكم عليه 1.4.35 لسه ماتنشرش",
+      "msg": "المانيفست المنشور بيسمّي 1.4.35 بنفس البصمة — اللي في القناة هو اللي بنحكم عليه",
       "where": "params"
     },
     {
