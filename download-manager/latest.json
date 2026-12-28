@@ -1,7 +1,7 @@
 {
- "version": "1.0.45",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.45/DownloadManagerSetup-1.0.45.exe",
- "sha256": "cc2932495dbce75d0760d69e665bf25e395c3ca834be476fc8cb8bbcaecad3b8",
- "notesAr": "- البرنامج بقى يفتح نسخة واحدة بس: لو فتحت نسخة تانية وهو شغال، النسخة التانية بتقول «برنامج مدير التحميل شغال بالفعل، هقفل النسخة دي» وتقفل لوحدها. القفل بيتفك مع أي خروج حتى لو البرنامج اتقفل بالقوة.",
- "notesEn": "- The program opens one copy only now: if you open a second copy while it is running, the second one says \"Download Manager is already running, this copy will close\" and closes itself. The lock is released with any exit, even a forced one."
+ "version": "1.0.51",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.51/DownloadManagerSetup-1.0.51.exe",
+ "sha256": "b11ae24e9330297033ea1e32d54833902109f85cbd0b8fe1bc61e3082c9e02a6",
+ "notesAr": "التحديث من جوه البرنامج بقى بيثبت فعلًا ويعرف نتيجة التسطيب: السيتاب بيتشغّل من مراقب بيستنى البرنامج يقفل، وبعدها بيقرا كود خروج السيتاب ويكتبه هو وآخر سطور اللوج في ملف، والفتحة الجاية بتقراه. لو التحديث ماحصلش، البرنامج بيقول السبب (كود الخروج ولوج التسطيب) بدل جملة عامة. ولو حصل، بيقول النسخة الجديدة اللي شغالة.",
+ "notesEn": "- The in-app update now really installs and knows the outcome: the setup is started by a watcher that waits for the program to exit, then reads the setup's exit code and writes it and the setup log's last lines to a file, which the next start reads. When the update did not happen the program names the reason (exit code and setup log) instead of a general sentence; when it did, it says which version is running."
 }
