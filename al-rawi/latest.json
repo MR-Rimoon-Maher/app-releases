@@ -1,15 +1,15 @@
 {
- "version": "0.2.36",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.36/Al-Rawi-Setup-0.2.36.exe",
- "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.36/Al-Rawi-Setup-0.2.36.exe",
- "sha256": "ea397cd8e7633f3cf0c708fb2605d86df07b64384a926e764b07e8344bbd892a",
- "sha256_win": "ea397cd8e7633f3cf0c708fb2605d86df07b64384a926e764b07e8344bbd892a",
- "size": 4532743,
- "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.36/Rawi-0.2.36.apk",
- "sha256_android": "f21d8d04a80561d68ca9240385a7d359783413e1b5a7a35fe448f8a6513541fd",
- "size_android": 6306856,
+ "version": "0.2.37",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.37/Al-Rawi-Setup-0.2.37.exe",
+ "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.37/Al-Rawi-Setup-0.2.37.exe",
+ "sha256": "6e59f5f7a68fd75203a7a3242eac801229a6d19fcf03f6d3aa181eee265aa67f",
+ "sha256_win": "6e59f5f7a68fd75203a7a3242eac801229a6d19fcf03f6d3aa181eee265aa67f",
+ "size": 4759260,
+ "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.37/Rawi-0.2.37.apk",
+ "sha256_android": "18f418174770ed38c57fe2ac66aff8772fd3da51f55645156a2c7927f58d6f54",
+ "size_android": 6683688,
  "notes": {
-  "ar": "- المحتوى بقى بيتطلب من الموقع بالتاريخ، فالكاش مابقاش يقدر يرد بمانيفست قديم. ده اللي كان بيخلي كل جهاز فاكر إنه على آخر حاجة، والموقع فيه شهور جديدة.\n- الموقع الحي كان بيرد على /content.txt بملف من ٧ ديسمبر، ونفس الرابط مع علامة استفهام بيرد بالملف الصح. الاتنين اتقفلوا: المانيفست في الموقع بقى no-store، والتطبيق بيطلب بالتاريخ.",
-  "en": "- Content is now asked for with a timestamp, so a cache can no longer answer with an old manifest. That is what made every device believe it was up to date while the site carried months of new episodes.\n- The live site answered /content.txt with a 7 December file, and the same URL with a query on it returned the correct one. Both are closed: the manifest on the site is no-store, and the app asks with a timestamp."
+  "ar": "- صناديق الأسئلة والتنبيهات بقت بتقرا الثيم: في الوضع الغامق بقت غامقة زي الشاشة الرئيسية، وشريط عنوانها كمان.\n- قبل كده كانت بتطلع بألوان ويندوز الفاتحة في نص الشغل بالليل.\n- رأيك يهمنا: لو حاجة مش مظبوطة أو ناقصة، قول لنا عليها — من الاستمارة tally.so/r/X5DEjg أو من واتساب ‎+201228114668.",
+  "en": "- The question and notice boxes now read the theme: in dark mode they are dark like the main screen, title bar included.\n- Before this they came up in the Windows light colours in the middle of night work.\n- Your opinion matters: if something is wrong or missing, tell us — through the form tally.so/r/X5DEjg or on WhatsApp +201228114668."
  }
 }
