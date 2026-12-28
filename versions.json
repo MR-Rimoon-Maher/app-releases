@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T09:16:25Z",
+  "updated": "2026-12-28T09:27:21Z",
   "apps": [
     {
       "id": "windows-cleaner",
-      "version": "0.9.54",
-      "sha256": "d340acc10a220bc0f6b24d20bb09e19416ad90bb36051607acd774cab89615c8",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/windows-cleaner-0.9.54/WindowsCleanerSetup-0.9.54.exe",
+      "version": "0.9.58",
+      "sha256": "08b01d160b7fe16b2582a57e95b0d15d418d84e63b572e0f57a66ad520bc6dfd",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/windows-cleaner-0.9.58/WindowsCleanerSetup-0.9.58.exe",
       "manifest": "windows-cleaner-version.txt",
-      "size": 332953
+      "size": 335898
     },
     {
       "id": "iphone-companion",
