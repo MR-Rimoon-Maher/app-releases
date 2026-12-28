@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "1.6.1",
-  "apkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.6.1/VisionAssistant-1.6.1.apk",
-  "sha256": "246d3345ebd5243a5e5e488d4d23879bd3a574a04b7a41010856eb3aae81fb7a",
-  "notesAr": "الجديد في 1.6.1: زرار «عن البرنامج» جنب زرار الواتساب، وفيه الإصدار وسطر المطور والرقم ولينك صفحة عيون التقنية، والسطر بيتقال بالـTTS لما تفتح النافذة. وعلامة اتجاه قبل الرقم وبعده عشان الـ+ ما يقفزش.",
-  "notesEn": "New in 1.6.1: an About button beside the WhatsApp button, showing the version, the developer line, the number and the Ayon Al-Taqnia page link, read aloud by TTS when the window opens; directional marks before and after the number keep the + in place."
+  "versionCode": 12,
+  "versionName": "1.7.0",
+  "apkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.0/VisionAssistant-1.7.0.apk",
+  "sha256": "75facc6e87fea732b46bc70ded6fc959b0402dc33b14572fef88771d23a50e0d",
+  "notesAr": "1.7.0: خدمة وصف الصور بقت على عنوان جديد مافيهوش أي اسم شخصي، والمفتاح اللي بيسافر مع الصورة اتغيّر. الوظيفة زي ما هي: لقطة، وصف بالصوت، والصورة مش بتتخزن.",
+  "notesEn": "1.7.0: the description service now uses a new address that carries no personal name, and the key that travels with the picture has been rotated. Everything works as before: a capture, a spoken description, and the picture is never stored."
 }
