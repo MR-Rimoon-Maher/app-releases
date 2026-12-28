@@ -66,3 +66,14 @@ gate-tool/release-gate-latest.zip  # نفس الـzip اللي بيتنشر، و
 - لتشغيل البوابة على شجرة: `python3 gate-tool/<version>/gate.py --help`.
 - تحديث البوابة = فولدر جديد + استبدال `release-gate-latest.zip` + كوميت، مش تعديل في
   فولدر قديم.
+
+### تحذير: الرابط الخام بيتأخر، فمتقراش منه
+
+`raw.githubusercontent.com` بيرجّع نسخة قديمة من الملفات لدقايق بعد الرفع. اتقاس في 28/12/2026:
+بعد رفع البوابة 350، الرابط الخام لـ`gate-tool/gate-version.txt` فضل يرجّع 348 لثواني/دقايق،
+في وقت إن الزيب نفسه كان 350 بالفعل.
+
+- **المرجع هو `VERSION` جوه `gate-tool/release-gate-latest.zip` نفسه** — نزّله واحسب
+  `sha256` وقارنه بالبصمة في `gate-tool/gate-version.txt`، وبعدها اقرا `VERSION` من جوه الزيب.
+- للقراءة السريعة استخدم GitHub contents API (`/contents/<path>?ref=main`)، مش الرابط الخام.
+- اللي بيبني بقرار بوابة قديمة وهو فاكرها جديدة بيبني على قواعد مش موجودة.
