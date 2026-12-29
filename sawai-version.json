@@ -1,8 +1,8 @@
 {
-  "version": "0.9",
-  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-0.9/Al-Sawai-0.9-setup.exe",
-  "sha256": "700b121d8b3058066ba3a8e2f8640c9a11fd1ca0e5b4fe80f4dfbeb032185fc3",
-  "size": 693760,
-  "notes_ar": "الجديد في 0.9:\n- اتصلح عيب التنبيه المكرر: لو البرنامج شغال والمهمة المجدولة اشتغلت في نفس الوقت، التنبيه كان ممكن يطلع مرتين.\n- الإزالة بقت تشيل مهام الصلوات من مجدول المهام (كانت بتسيبها).\n- المهمة المجدولة بقت تصحّي الجهاز من السكون.\n\nقولنا رأيك في البرنامج على واتساب المطور: +201228114668",
-  "notes_en": "What's new in 0.9:\n- Fixed a duplicate reminder: if the program was running and the scheduled task fired at the same moment, the reminder could play twice.\n- Uninstalling now removes the prayer tasks from Task Scheduler (they used to be left behind).\n- The scheduled task now wakes the machine from sleep.\n\nTell us what you think on the developer's WhatsApp: +201228114668"
+  "version": "1.0",
+  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-1.0/Al-Sawai-1.0-setup.exe",
+  "sha256": "83dce17a78c42d34309441ed586c299cf67ffc6691a75232a7f80867ec0bf6ed",
+  "size": 696320,
+  "notes_ar": "الجديد في 1.0:\n- التسطيب الصامت (/S) بيعمل اختصار سطح المكتب واختصار قائمة ابدأ.\n- مفتاح «التطبيقات والميزات» بقى باسم عربي «السواعي»، والناشر Rimoon Programs، ومكان التسطيب ظاهر.\n- ملف التنبيه alert.mp3 بيتفك في مجلد بيانات البرنامج.\n- الإزالة وهي شغالة: بتقفل البرنامج وتكمّل، وبتشيل المجلد والاختصارات والمفتاح، وبتسيب بيانات المستخدم.\n\nقولنا رأيك في البرنامج على واتساب المطور: +201228114668",
+  "notes_en": "What's new in 1.0:\n- Silent install (/S) now creates the desktop shortcut and the Start menu shortcut.\n- The Add or Remove Programs entry now has the Arabic name \"السواعي\", the publisher Rimoon Programs, and shows the install location.\n- The alert.mp3 file is unpacked into the program's data folder.\n- Uninstalling while the program is running closes it and continues; it removes the folder, both shortcuts and the registry key, and keeps your data.\n\nTell us what you think on the developer's WhatsApp: +201228114668"
 }
