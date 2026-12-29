@@ -1,8 +1,8 @@
 {
-  "version": "0.6",
-  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-0.6/Al-Sawai-0.6-setup.exe",
-  "sha256": "102290b2c6cdb31a54d84a3a1056cf8a375b54fb01f7f4939632781b9d6491b2",
-  "size": 961536,
-  "notes_ar": "- البرنامج بقى بيكتب ملف مواعيد اسمه sawai-times.json جوه مجلد بياناته (%APPDATA%\\Sawai)، فيه كل الصلوات وساعاتها واللي مفعّل واللي مقفول. بيتحدّث لوحده أول ما تغيّر ميعاد أو تفتح البرنامج في يوم جديد.\n- الملف ده هو اللي بيقراه «السواعي» مساعد NVDA، فأي تعديل في المواعيد بيوصله أوتوماتيك.",
-  "notes_en": "- The program now writes a prayer-times file, sawai-times.json, in its data folder (%APPDATA%\\Sawai): every prayer, its time, and whether it is on or off. It refreshes as soon as you change a time or open the program on a new day.\n- That file is what the Al-Sawai companion for NVDA reads, so any change to the times reaches it automatically."
+  "version": "0.8",
+  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-0.8/Al-Sawai-0.8-setup.exe",
+  "sha256": "2cb25bccd6efb3cab92b14434b1ae8e810f0c134b17f340845999feaa673c912",
+  "size": 693760,
+  "notes_ar": "الجديد في 0.8:\n- التنبيه بقى صوت البابا شنودة «ربنا موجود» بس، من غير موسيقى، وقبل الميعاد بنص دقيقة.\n- بعد الميعاد بنص دقيقة رسالة فيها تاريخ اليوم قبطي وميلادي، وزرارين: تشغيل وإغلاق.\n- اتشالت جملة «حان الآن ميعاد صلاة» وأصوات الصلوات القديمة.\n\nقولنا رأيك في البرنامج على واتساب المطور: +201228114668",
+  "notes_en": "What's new in 0.8:\n- The reminder is now the voice of Pope Shenouda saying \"Rabena Mawgoud\" only, with no music, half a minute before the time.\n- Half a minute after the time, a message shows today's date in both the Coptic and Gregorian calendars, with two buttons: open and close.\n- The line \"the prayer time has come\" and the old prayer sounds were removed.\n\nTell us what you think on the developer's WhatsApp: +201228114668"
 }
