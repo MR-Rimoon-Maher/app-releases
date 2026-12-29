@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T01:03:18+02:00",
+  "updated": "2026-12-29T18:41:44+02:00",
   "base": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/",
   "apps": [
     {
@@ -187,6 +187,26 @@
         "إصلاح أصوات ويندوز"
       ],
       "manifest": "sapi5-voice-repair/latest.json",
+      "format": "json",
+      "self": false
+    },
+    {
+      "id": "vision-assistant",
+      "matchNames": [
+        "Vision Assistant",
+        "مساعد الرؤية"
+      ],
+      "manifest": "vision-assistant.json",
+      "format": "json",
+      "self": false
+    },
+    {
+      "id": "vision-assistant-jieshuo",
+      "matchNames": [
+        "JieShuo Plugin",
+        "إضافة جي شو لمساعد الرؤية"
+      ],
+      "manifest": "vision-assistant-jieshuo.json",
       "format": "json",
       "self": false
     }
