@@ -1,8 +1,8 @@
 {
-  "version": "0.3",
-  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-0.3/Al-Sawai-0.3-setup.exe",
-  "sha256": "c8dd266c29417515c222008b5418fc332ba0cf79e3ec3e67d514d312f091e117",
-  "size": 2836600,
-  "notes_ar": "الجديد في 0.3:\n- التحديث بقى شغال من جوه البرنامج: بيفحص عند الفتح، ويقارن الملف بالبصمة قبل ما يشغّله، ولو مش مطابق بيمسحه ويقولك.\n- «فحص التحديثات» في قائمة مساعدة.\n- كل الصناديق بقت من صنع البرنامج بأزرار عربية بأسمائها («موافق» و«إلغاء»)، النص بيتقري كامل، وEscape بيقفل.\n- الوضع الغامق Alt+T زي باقي البرامج، والتنبيه التجريبي Alt+N.\n- رقم الإصدار بقى في عنوان النافذة.\n- التسطيب في مجلد Al-Sawai جوه Rimoon Programs.\n- F1 بيفتح التعليمات من أي مكان.\n- قولنا رأيك في البرنامج على واتساب المطور: +201228114668",
-  "notes_en": "What's new in 0.3:\n- Updating now runs from inside the program: it checks at startup, compares the download with its fingerprint before running it, and deletes anything that does not match.\n- \"Check for updates\" in the Help menu.\n- Every message box is the program's own, with named buttons, the whole text readable, and Escape to close.\n- Dark mode is Alt+T like the other programs, and the test alert is Alt+N.\n- The version number is now in the window title.\n- Installs into the Al-Sawai folder inside Rimoon Programs.\n- F1 opens the help from anywhere.\n- Tell us what you think on the developer's WhatsApp: +201228114668"
+  "version": "0.4",
+  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-0.4/Al-Sawai-0.4-setup.exe",
+  "sha256": "f568419918c750775ca563a6d5671d800aa87c20e71b4e8bc2af539efa350391",
+  "size": 2845304,
+  "notes_ar": "- «تنزيل كل الصلوات مرة واحدة» في الإعدادات: بيوري التقدّم، واللي موجود عنده بيتخطّاه.\n- في الآخر ملخص: «المجموع» وبعده أربع سطور (نزلوا دلوقتي · كانوا موجودين · مفيش لهم لينك · فشلوا)، والفشل بيظهر فيه.\n- صوت التنبيه المخصص: حط ملف اسمه prealert.mp3 أو prealert.wav جنب البرنامج وهيشتغل تلقائي.\n- لينكات الصلوات بقت جاهزة جوه البرنامج.",
+  "notes_en": "- Download all prayers at once in Settings: it shows progress and skips what you already have.\n- Then a summary: the total, followed by four lines (downloaded now, already there, no link, failed), and failures always show.\n- A custom alert sound: put prealert.mp3 or prealert.wav next to the program and it is used automatically.\n- Prayer links now ship with the program."
 }
