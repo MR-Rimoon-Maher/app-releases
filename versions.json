@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T11:54:59Z",
+  "updated": "2026-12-29T12:24:52Z",
   "apps": [
     {
       "id": "windows-cleaner",
@@ -12,11 +12,11 @@
     },
     {
       "id": "iphone-companion",
-      "version": "1.4.9",
-      "sha256": "2ca02df55126f27e29968b708d657be04284b91fb982fec494b709755ce55d5f",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/iphone-companion-1.4.9/iPhoneCompanion-Setup-1.4.9.exe",
+      "version": "1.5.0",
+      "sha256": "33053dfce9c262abc7562fec0a56be41160871839634fc30cfcca5bc43185470",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/iphone-companion-1.5.0/iPhoneCompanion-Setup-1.5.0.exe",
       "manifest": "iphone-companion/latest.json",
-      "size": 6397541
+      "size": 6415394
     },
     {
       "id": "usb-doctor",
@@ -84,11 +84,11 @@
     },
     {
       "id": "download-manager",
-      "version": "1.0.52",
-      "sha256": "ecd33a93efe70e749c18f2e9687a48bb47fb72f9a70ab441e5d9ca1528bab05c",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.52/DownloadManagerSetup-1.0.52.exe",
+      "version": "1.0.54",
+      "sha256": "0c2bbf1f02b28d9d2e74e04ea1df7b9c808454de42878b183345c8f86f25f0c1",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.54/DownloadManagerSetup-1.0.54.exe",
       "manifest": "download-manager/latest.json",
-      "size": 980147
+      "size": 980853
     },
     {
       "id": "driver-manager",
@@ -124,11 +124,11 @@
     },
     {
       "id": "youtube-tools",
-      "version": "2.2.14",
-      "sha256": "c43682ab464b34e35e3a73b4c240bd90107cc9840261d24a5a7d2c0fd2c0be56",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.14/YouTubeToolsSetup-2.2.14.exe",
+      "version": "2.2.15",
+      "sha256": "1f0c2bbc7422734010b6f24a6dc71ba7022a76a79fbd6dee6217b176402f3240",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.15/YouTubeToolsSetup-2.2.15.exe",
       "manifest": "youtube-tools/latest.json",
-      "size": 25923857
+      "size": 25942497
     },
     {
       "id": "al-rawi",
