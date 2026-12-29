@@ -175,6 +175,20 @@
       "manifest": "al-rawi/latest.json",
       "format": "json",
       "self": false
+    },
+    {
+      "id": "sapi5-voice-repair",
+      "matchNames": [
+        "SAPI Voice Repair",
+        "إصلاح أصوات SAPI",
+        "Sapi5VoiceRepair",
+        "SapiVoiceRepair",
+        "SapiVoiceRepairSetup",
+        "إصلاح أصوات ويندوز"
+      ],
+      "manifest": "sapi5-voice-repair/latest.json",
+      "format": "json",
+      "self": false
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T12:24:52Z",
+  "updated": "2026-12-29T12:32:53Z",
   "apps": [
     {
       "id": "windows-cleaner",
@@ -137,6 +137,14 @@
       "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.37/Al-Rawi-Setup-0.2.37.exe",
       "manifest": "al-rawi/latest.json",
       "size": 4759260
+    },
+    {
+      "id": "sapi5-voice-repair",
+      "version": "1.0.3",
+      "sha256": "2d51d722004b9412412048d8c4583e86cab228428f2e33f10a71e6538d89212c",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sapi5-voice-repair-1.0.3/Sapi5VoiceRepair-1.0.3.exe",
+      "manifest": "sapi5-voice-repair/latest.json",
+      "size": 139389
     }
   ],
   "published_broken": [
