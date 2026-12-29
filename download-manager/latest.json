@@ -1,8 +1,7 @@
 {
- "version": "1.0.52",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.52/DownloadManagerSetup-1.0.52.exe",
- "sha256": "ecd33a93efe70e749c18f2e9687a48bb47fb72f9a70ab441e5d9ca1528bab05c",
- "notesAr": "- خطوات التسطيب في الريدُمي بقت مظبوطة: مفيش اختيار لغة، والبرنامج بيفتح عربي على طول.\n- ملفات البرنامج كلها بقت مسجلة باسمها وحجمها وبصمتها، فمفيش ملف بيتشحن من غير ما يبقى معروف.\n- تنظيف كود داخلي.\n- قولنا رأيك في اللي اتغيّر: الاستمارة https://tally.so/r/2j4DEj أو واتساب 201228114668 — مستنيين تعليقاتكم.",
- "notesEn": "- The install steps in the readme are right now: there is no language choice, and the program opens in Arabic straight away.\n- Every file the program ships is registered now with its name, its size and its fingerprint, so nothing goes out without being known.\n- Internal code cleanup.\n- Tell us what you think of what changed: the form https://tally.so/r/2j4DEj or WhatsApp 201228114668 - we are waiting for your comments."
+ "version": "1.0.54",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.54/DownloadManagerSetup-1.0.54.exe",
+ "sha256": "0c2bbf1f02b28d9d2e74e04ea1df7b9c808454de42878b183345c8f86f25f0c1",
+ "notesAr": "- سطر حالة البحث بقى عنصر بياخده التاب وقارئ الشاشة بيقراه، بدل نص على الشاشة بس.\n- قائمة التنزيلات وسطر الحالة بقى لكل واحد اسمه، فمفيش اسمين متكررين على الشاشة الرئيسية.\n- قولنا رأيك في اللي اتغيّر: الاستمارة https://tally.so/r/2j4DEj أو واتساب 201228114668 — مستنيين تعليقاتكم.",
+ "notesEn": "- The search status line is now an element Tab reaches and the screen reader reads, instead of text only on the glass.\n- The downloads list and the status line each carry their own name, so no two elements share a name on the main screen.\n- Tell us what you think of what changed: the form https://tally.so/r/2j4DEj or WhatsApp 201228114668 - we are waiting for your comments."
 }
-
