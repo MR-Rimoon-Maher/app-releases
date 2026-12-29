@@ -1,3 +1,3 @@
-1.4.37
-3807bd7df24a6c6dd788ab8d23ca600aa9edece1c7d9217698f34168b666a730
-https://github.com/MR-Rimoon-Maher/app-releases/releases/download/usb-doctor-1.4.37/USBDoctorSetup-1.4.37.exe
+1.4.38
+60eeed99ded078b1f99c5e249f73638218b044bc947cebcc008ffb5323d43af1
+https://github.com/MR-Rimoon-Maher/app-releases/releases/download/disk-doctor-1.4.38/DiskDoctor-1.4.38-setup.exe
