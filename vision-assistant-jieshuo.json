@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.3.4",
-  "ppkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-jieshuo-1.3.4/VisionAssistant-JieShuo-1.3.4.ppk",
-  "sha256": "8e7a3f2d8a3c56f6e596dedb25d069e207ff2a41f2614afd1732954b494f46fd",
-  "notesAr": "1.3.4: الإضافة بقت بتكلم عنوان جديد مافيهوش أي اسم شخصي، والمفتاح اللي بيسافر مع الصورة اتغيّر. كل حاجة تانية زي ما هي.",
-  "notesEn": "1.3.4: the add-on now talks to a new address that carries no personal name, and the key that travels with the picture has been rotated. Everything else is unchanged."
+  "versionCode": 11,
+  "versionName": "1.3.5",
+  "ppkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-jieshuo-1.3.5/VisionAssistant-JieShuo-1.3.5.ppk",
+  "sha256": "b7eb82f0f2e9cafa2880fcec7c5d41f66aa142bfc46a87a7fcb51c180c7fd1fb",
+  "notesAr": "1.3.5: فيه قائمة مساعدة واحدة فيها «عن البرنامج» و«مساعدة» و«فحص التحديث» و«صفحة المشاريع»، زي التطبيق. وكل حاجة من 1.3.4 زي ما هي.",
+  "notesEn": "1.3.5: one help menu holding About, Help, Check for updates and the Projects page, the same as the app. Everything from 1.3.4 is unchanged."
 }
