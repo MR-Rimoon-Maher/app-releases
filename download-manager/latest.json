@@ -1,7 +1,8 @@
 {
- "version": "1.0.53",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.53/DownloadManagerSetup-1.0.53.exe",
- "sha256": "f48137d4e25606113dc817128e1a20bf1476dc8a08c8614e778be54918640db9",
- "notesAr": "- خطوات التسطيب في الريدُمي اتشالت منها خطوة «اختر لغة التسطيب» — الشاشة دي مابقيتش موجودة أصلًا.\n- الإعدادات وتعديل تصنيف: مسار المجلد بقى بيتعرض من الشمال لليمين جوّه واجهة عربية، فمش بيتقلب ولا بيتلخبط وقت القراية.\n- أداة فحص الوصول بقت بتقيس تبويبات البرنامج وقائمة الصف كمان، مش الشاشة اللي ظاهرة بس.\n- محرك فحص الوصول بقى نسخة المرجع، وتنظيف كود داخلي.\n- قولنا رأيك في اللي اتّغير: الاستمارة https://tally.so/r/2j4DEj أو واتساب 201228114668 — مستنيين تعليقاتكم.",
- "notesEn": "- The install steps in the readme no longer mention choosing a setup language - that screen does not exist any more.\n- Settings and Edit category: the folder path is shown left to right inside the Arabic window, so it no longer jumps or reads scrambled.\n- The accessibility audit measures the program's tabs and the row menu as well, not only the screen that happens to be open.\n- The accessibility engine is now the reference copy, plus internal code cleanup.\n- Tell us what you think of what changed: the form https://tally.so/r/2j4DEj or WhatsApp 201228114668 - we are waiting for your comments."
+ "version": "1.0.52",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.52/DownloadManagerSetup-1.0.52.exe",
+ "sha256": "ecd33a93efe70e749c18f2e9687a48bb47fb72f9a70ab441e5d9ca1528bab05c",
+ "notesAr": "- خطوات التسطيب في الريدُمي بقت مظبوطة: مفيش اختيار لغة، والبرنامج بيفتح عربي على طول.\n- ملفات البرنامج كلها بقت مسجلة باسمها وحجمها وبصمتها، فمفيش ملف بيتشحن من غير ما يبقى معروف.\n- تنظيف كود داخلي.\n- قولنا رأيك في اللي اتغيّر: الاستمارة https://tally.so/r/2j4DEj أو واتساب 201228114668 — مستنيين تعليقاتكم.",
+ "notesEn": "- The install steps in the readme are right now: there is no language choice, and the program opens in Arabic straight away.\n- Every file the program ships is registered now with its name, its size and its fingerprint, so nothing goes out without being known.\n- Internal code cleanup.\n- Tell us what you think of what changed: the form https://tally.so/r/2j4DEj or WhatsApp 201228114668 - we are waiting for your comments."
 }
+
