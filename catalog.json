@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T18:41:44+02:00",
+  "updated": "2026-12-29T18:58:54+02:00",
   "base": "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/",
   "apps": [
     {
@@ -207,6 +207,16 @@
         "إضافة جي شو لمساعد الرؤية"
       ],
       "manifest": "vision-assistant-jieshuo.json",
+      "format": "json",
+      "self": false
+    },
+    {
+      "id": "sawai",
+      "matchNames": [
+        "Al-Sawai",
+        "السواعي"
+      ],
+      "manifest": "sawai-version.json",
       "format": "json",
       "self": false
     }
