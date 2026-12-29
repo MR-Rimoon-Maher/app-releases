@@ -1,8 +1,8 @@
 {
-  "version": "0.4",
-  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-0.4/Al-Sawai-0.4-setup.exe",
-  "sha256": "f568419918c750775ca563a6d5671d800aa87c20e71b4e8bc2af539efa350391",
-  "size": 2845304,
-  "notes_ar": "- «تنزيل كل الصلوات مرة واحدة» في الإعدادات: بيوري التقدّم، واللي موجود عنده بيتخطّاه.\n- في الآخر ملخص: «المجموع» وبعده أربع سطور (نزلوا دلوقتي · كانوا موجودين · مفيش لهم لينك · فشلوا)، والفشل بيظهر فيه.\n- صوت التنبيه المخصص: حط ملف اسمه prealert.mp3 أو prealert.wav جنب البرنامج وهيشتغل تلقائي.\n- لينكات الصلوات بقت جاهزة جوه البرنامج.",
-  "notes_en": "- Download all prayers at once in Settings: it shows progress and skips what you already have.\n- Then a summary: the total, followed by four lines (downloaded now, already there, no link, failed), and failures always show.\n- A custom alert sound: put prealert.mp3 or prealert.wav next to the program and it is used automatically.\n- Prayer links now ship with the program."
+  "version": "0.5",
+  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-0.5/Al-Sawai-0.5-setup.exe",
+  "sha256": "8512767f956b96869efde80e0f0703c1470749fc6323915a8583e7d1f040337a",
+  "size": 999936,
+  "notes_ar": "- «صلاة نصف الليل» بقت تلات خدمات، كل واحدة بملفها الصوتي، وتحت عنوان واحد في القايمة.\n- صلاة «الستار» اتشالت من البرنامج خالص (مالهاش تسجيلات).\n- الوضع الغامق بقى على كل النوافذ: «إيه الجديد»، والتحديث، والتنبيهات، ونافذة تنزيل كل الصلوات، والسؤال عن التنزيل، وشاشة المواعيد، والإعدادات، وتغيير الوقت، وصندوق الرسائل.",
+  "notes_en": "- The Midnight prayer is now three services, each with its own audio file, listed under one heading.\n- The Veil prayer is gone from the program entirely (there are no recordings for it).\n- Dark mode now covers every window: What's new, Update, notices, Download all prayers, the download question, the prayer times screen, Settings, Change time, and the message box."
 }
