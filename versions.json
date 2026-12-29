@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T16:39:30Z",
+  "updated": "2026-12-29T16:58:56Z",
   "apps": [
     {
       "id": "al-rawi",
@@ -161,6 +161,14 @@
       "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.15/YouTubeToolsSetup-2.2.15.exe",
       "manifest": "youtube-tools/latest.json",
       "size": 25942497
+    },
+    {
+      "id": "sawai",
+      "version": "1.0",
+      "sha256": "83dce17a78c42d34309441ed586c299cf67ffc6691a75232a7f80867ec0bf6ed",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-1.0/Al-Sawai-1.0-setup.exe",
+      "manifest": "sawai-version.json",
+      "size": 696320
     }
   ],
   "published_broken": [
