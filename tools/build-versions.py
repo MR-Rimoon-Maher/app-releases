@@ -22,8 +22,11 @@ def parse_manifest(path):
     raw = open(path, encoding='utf-8-sig').read()
     if path.endswith('.json'):
         d = json.loads(raw)
-        return (d.get('version'), d.get('sha256') or d.get('sha'),
-                d.get('url') or d.get('url_win'), d.get('size'))
+        # JSON manifests come in three shapes: version/url, versionName/apkUrl (Android), versionName/ppkUrl (add-ons).
+        ver = d.get('version') or d.get('versionName')
+        url = d.get('url') or d.get('url_win') or d.get('apkUrl') or d.get('ppkUrl')
+        return (ver, d.get('sha256') or d.get('sha'),
+                url, d.get('size'))
     lines = [l.strip() for l in raw.split('\n') if l.strip() and not l.startswith('#')]
     kv = {}
     for l in lines:
