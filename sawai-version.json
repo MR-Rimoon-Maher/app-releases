@@ -1,8 +1,8 @@
 {
-  "version": "1.0",
-  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-1.0/Al-Sawai-1.0-setup.exe",
-  "sha256": "83dce17a78c42d34309441ed586c299cf67ffc6691a75232a7f80867ec0bf6ed",
-  "size": 696320,
-  "notes_ar": "الجديد في 1.0:\n- التسطيب الصامت (/S) بيعمل اختصار سطح المكتب واختصار قائمة ابدأ.\n- مفتاح «التطبيقات والميزات» بقى باسم عربي «السواعي»، والناشر Rimoon Programs، ومكان التسطيب ظاهر.\n- ملف التنبيه alert.mp3 بيتفك في مجلد بيانات البرنامج.\n- الإزالة وهي شغالة: بتقفل البرنامج وتكمّل، وبتشيل المجلد والاختصارات والمفتاح، وبتسيب بيانات المستخدم.\n\nقولنا رأيك في البرنامج على واتساب المطور: +201228114668",
-  "notes_en": "What's new in 1.0:\n- Silent install (/S) now creates the desktop shortcut and the Start menu shortcut.\n- The Add or Remove Programs entry now has the Arabic name \"السواعي\", the publisher Rimoon Programs, and shows the install location.\n- The alert.mp3 file is unpacked into the program's data folder.\n- Uninstalling while the program is running closes it and continues; it removes the folder, both shortcuts and the registry key, and keeps your data.\n\nTell us what you think on the developer's WhatsApp: +201228114668"
+  "version": "1.1",
+  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-1.1/Al-Sawai-1.1-setup.exe",
+  "sha256": "b8e5a47e4c22fc299572b3f73e4214fb8504fec5dcea2f1d35a8b2730310b7d6",
+  "size": 698368,
+  "notes_ar": "الجديد في 1.1:\n- رسالة «خلص التسطيب» التركيز فيها على زر «موافق» على طول، فـEnter بيقفلها، والزر مش مقصوص.\n- الإزالة بتمسح مجلد البرنامج، وتمسح مجلد Rimoon Programs كمان لو فضل فاضي.\n- «ابدأ مع ويندوز» بقى متعلّم افتراضيًا.\n- صندوق الرسائل بيتقاس على قد الكلام، ومفيش شريط تمرير على سطر واحد.\n- الإزالة بتتأكد إن كل حاجة اتشالت فعلًا قبل ما تقول إنها نجحت، وبتكتب في ملف النتيجة RESULT=ok أو RESULT=failed واللي فضل في LEFT=.\n\nقولنا رأيك في البرنامج على واتساب المطور: +201228114668",
+  "notes_en": "What's new in 1.1:\n- The finish message now puts focus on the OK button straight away, so Enter closes it, and the button is no longer clipped.\n- Uninstall removes the program folder, and removes the Rimoon Programs folder too if it is left empty.\n- \"Start with Windows\" is now ticked by default.\n- Message boxes size to their text, with no scrollbar on a single line.\n- Uninstall checks that everything was really removed before reporting success, and writes RESULT=ok or RESULT=failed and what is left in LEFT= to the result file.\n\nTell us what you think on the developer's WhatsApp: +201228114668"
 }
