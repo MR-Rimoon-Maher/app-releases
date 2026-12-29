@@ -1,8 +1,8 @@
 {
-  "version": "0.5",
-  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-android-0.5/Al-Sawai-0.5.apk",
-  "sha256": "1619ed02ca2fab67f88f5010927fff4c405f65951e50f7c1d75472bc5aaa04df",
-  "size": 45551,
-  "notes_ar": "الجديد في 0.5:\n- بقى يوفّر مواعيده لإضافة «السواعي» على جي شو، فالإضافة تقولّك الصلاة الجاية وميعادها.\n- التحديث من جوه البرنامج زي ما هو: بيقولك فيه نسخة جديدة وتثبّتها من غير متصفح.\n\nقولنا رأيك في البرنامج على واتساب المطور: +201228114668",
-  "notes_en": "What's new in 0.5:\n- The app now shares its prayer times with the Al-Sawai add-on for JieShuo, so the add-on can tell you the next prayer and its time.\n- Updating from inside the app works as before: it tells you a new version is available and installs it without a browser.\n\nTell us what you think on the developer's WhatsApp: +201228114668"
+  "version": "0.6",
+  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-android-0.6/Al-Sawai-0.6.apk",
+  "sha256": "76a48b6eb95fd8f6105fd170be214dab715d9048a1859d1af9b6efae46fb8ec2",
+  "size": 70192,
+  "notes_ar": "الجديد في 0.6:\n- دي النسخة اللي إضافة جي شو 0.3 بتشتغل عليها: الإضافة بتقرا مواعيدك من التطبيق وتقول الصلاة الجاية وميعادها (الإضافة محتاجة أندرويد 0.6 أو أحدث).\n\nقولنا رأيك في البرنامج على واتساب المطور: +201228114668",
+  "notes_en": "What's new in 0.6:\n- This is the version the Al-Sawai add-on for JieShuo 0.3 works with: the add-on reads your times from the app and speaks the next prayer and its time (the add-on needs Android 0.6 or newer).\n\nTell us what you think on the developer's WhatsApp: +201228114668"
 }
