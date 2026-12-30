@@ -1,8 +1,8 @@
 {
-  "version": "1.1",
-  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-1.1/Al-Sawai-1.1-setup.exe",
-  "sha256": "b8e5a47e4c22fc299572b3f73e4214fb8504fec5dcea2f1d35a8b2730310b7d6",
-  "size": 698368,
-  "notes_ar": "الجديد في 1.1:\n- رسالة «خلص التسطيب» التركيز فيها على زر «موافق» على طول، فـEnter بيقفلها، والزر مش مقصوص.\n- الإزالة بتمسح مجلد البرنامج، وتمسح مجلد Rimoon Programs كمان لو فضل فاضي.\n- «ابدأ مع ويندوز» بقى متعلّم افتراضيًا.\n- صندوق الرسائل بيتقاس على قد الكلام، ومفيش شريط تمرير على سطر واحد.\n- الإزالة بتتأكد إن كل حاجة اتشالت فعلًا قبل ما تقول إنها نجحت، وبتكتب في ملف النتيجة RESULT=ok أو RESULT=failed واللي فضل في LEFT=.\n\nقولنا رأيك في البرنامج على واتساب المطور: +201228114668",
-  "notes_en": "What's new in 1.1:\n- The finish message now puts focus on the OK button straight away, so Enter closes it, and the button is no longer clipped.\n- Uninstall removes the program folder, and removes the Rimoon Programs folder too if it is left empty.\n- \"Start with Windows\" is now ticked by default.\n- Message boxes size to their text, with no scrollbar on a single line.\n- Uninstall checks that everything was really removed before reporting success, and writes RESULT=ok or RESULT=failed and what is left in LEFT= to the result file.\n\nTell us what you think on the developer's WhatsApp: +201228114668"
+  "version": "1.2",
+  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-1.2/Al-Sawai-1.2-setup.exe",
+  "sha256": "2101a5addc3a830429457e0c87b23d7d9f8ad82318a51705f5aad8a4a0f1879b",
+  "size": 239616,
+  "notes_ar": "الجديد في 1.2:\n- عنوان كل نافذة فيه اسم البرنامج ورقم الإصدار، زي «السواعي 1.2 — الإعدادات».\n- اسم الصلاة بقى أول سطر جوه نافذة التنبيه، وبعده التاريخ الميلادي والقبطي، وبعدهم زرار تشغيل وزرار إغلاق.\n- لو إضافة السواعي على NVDA مسطّبة على نفس الجهاز، التنبيه مش هيطلع مرتين: اللي بينبّه الأول بيسجّل علامة في ملف مشترك، والتاني بيسكت.\n\nقولنا رأيك في البرنامج على واتساب المطور: +201228114668",
+  "notes_en": "What's new in 1.2:\n- Every window title now carries the program name and version, e.g. \"Al-Sawai 1.2 - Settings\".\n- The prayer name is the first line inside the reminder window, followed by the Gregorian and Coptic dates, then a play button and a close button.\n- If the Al-Sawai NVDA add-on is installed on the same machine, the reminder will not fire twice: whichever fires first leaves a marker in a shared file and the other stays quiet.\n\nTell us what you think on the developer's WhatsApp: +201228114668"
 }
