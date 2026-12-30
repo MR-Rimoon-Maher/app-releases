@@ -1,8 +1,8 @@
 {
-  "version": "1.2",
-  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-1.2/Al-Sawai-1.2-setup.exe",
-  "sha256": "2101a5addc3a830429457e0c87b23d7d9f8ad82318a51705f5aad8a4a0f1879b",
-  "size": 239616,
-  "notes_ar": "الجديد في 1.2:\n- عنوان كل نافذة فيه اسم البرنامج ورقم الإصدار، زي «السواعي 1.2 — الإعدادات».\n- اسم الصلاة بقى أول سطر جوه نافذة التنبيه، وبعده التاريخ الميلادي والقبطي، وبعدهم زرار تشغيل وزرار إغلاق.\n- لو إضافة السواعي على NVDA مسطّبة على نفس الجهاز، التنبيه مش هيطلع مرتين: اللي بينبّه الأول بيسجّل علامة في ملف مشترك، والتاني بيسكت.\n\nقولنا رأيك في البرنامج على واتساب المطور: +201228114668",
-  "notes_en": "What's new in 1.2:\n- Every window title now carries the program name and version, e.g. \"Al-Sawai 1.2 - Settings\".\n- The prayer name is the first line inside the reminder window, followed by the Gregorian and Coptic dates, then a play button and a close button.\n- If the Al-Sawai NVDA add-on is installed on the same machine, the reminder will not fire twice: whichever fires first leaves a marker in a shared file and the other stays quiet.\n\nTell us what you think on the developer's WhatsApp: +201228114668"
+  "version": "1.3",
+  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-1.3/Al-Sawai-1.3-setup.exe",
+  "sha256": "4d299d583a0d364700a8d679ad5996d8109c76464e8d516394393060ad9b01f0",
+  "size": 244736,
+  "notes_ar": "الجديد في 1.3:\n- قايمة «عرض» بقت بتقول «تكبير الخط» أو «تصغير الخط» حسب الحالة، والاختصار Alt+G بيعمل نفس اللي البند بيقوله.\n- القوايم بتكبر مع الخط الكبير من غير ما أي كلمة تتقص أو تتراكب.\n- زرار X بيقفل البرنامج فعلًا، ومفيش عملية تفضل شغالة في الخلفية.\n- التسطيب الصامت مبقاش بيفتح البرنامج بعد ما يخلص.\n- مقاس النافذة صريح: 820×640 في الخط الكبير و760×640 في العادي، والأعمدة بتتحسب من أطول نص فمفيش قص ولا «…».\n- رقم الإصدار في عنوان كل نافذة، وخصائص الملف بقت تعرض 1.3.\n\nقولنا رأيك في البرنامج على واتساب المطور: +201228114668",
+  "notes_en": "What's new in 1.3:\n- The View menu says \"Bigger text\" or \"Smaller text\" depending on the state, and Alt+G does what the item says.\n- The menus grow with the big text instead of cutting any word.\n- The X button really closes the program; no hidden process is left running.\n- A silent install no longer opens the program when it finishes.\n- Window size is explicit (820x640 big text / 760x640 normal) and columns are computed from the longest label, so nothing is clipped.\n- The version number is in every window title, and file properties show 1.3.\n\nTell us what you think on the developer's WhatsApp: +201228114668"
 }
