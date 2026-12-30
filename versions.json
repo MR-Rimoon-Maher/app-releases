@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T06:05:33Z",
+  "updated": "2026-12-30T09:34:00Z",
   "apps": [
     {
       "id": "al-rawi",
@@ -164,11 +164,11 @@
     },
     {
       "id": "sawai",
-      "version": "1.2",
-      "sha256": "2101a5addc3a830429457e0c87b23d7d9f8ad82318a51705f5aad8a4a0f1879b",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-1.2/Al-Sawai-1.2-setup.exe",
+      "version": "1.3",
+      "sha256": "4d299d583a0d364700a8d679ad5996d8109c76464e8d516394393060ad9b01f0",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-1.3/Al-Sawai-1.3-setup.exe",
       "manifest": "sawai-version.json",
-      "size": 239616
+      "size": 244736
     }
   ],
   "published_broken": [
