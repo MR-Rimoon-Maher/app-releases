@@ -14,7 +14,6 @@
 السيتاب: ContactsCleanerSetup-1.0.59.exe — 300503 بايت — sha256 1fd43e36e1542bfbb58e405c8fde78be7f1e9b42d19af53f76bd6a9e3a5c2348
 ستَب NSIS: 3.08-3+deb12u1
 جوه السيتاب: ContactsCleaner.exe — 226816 بايت — sha256 79c8d7deb4273953d773d65ff6b2aa766bc1eb03afb7e8f61601283b2c7ce36a
-السورس: /workspace/cc/1.0.59/contacts-cleaner_v1.0.59_source
 تقرير فحص الوصول: موجود
 تقرير الاختصارات: مش موجود
 الأدلة: تشغيل
