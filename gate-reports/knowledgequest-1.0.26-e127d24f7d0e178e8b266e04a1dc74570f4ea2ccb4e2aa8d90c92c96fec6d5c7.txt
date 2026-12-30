@@ -7,7 +7,6 @@
 الملف المبني: KnowledgeQuest.exe — 1562624 بايت — sha256 9e76fb8bb96e1d2f1df8d1c0b50bc54549e718e9317eb4b7d0d5568f526cd79a
 السيتاب: KnowledgeQuestSetup-1.0.26.exe — 498082 بايت — sha256 e127d24f7d0e178e8b266e04a1dc74570f4ea2ccb4e2aa8d90c92c96fec6d5c7
 جوه السيتاب: KnowledgeQuest.exe — 1562624 بايت — sha256 9e76fb8bb96e1d2f1df8d1c0b50bc54549e718e9317eb4b7d0d5568f526cd79a
-السورس: /workspace/kq-base
 تقرير فحص الوصول: موجود
 تقرير الاختصارات: مش موجود
 الأدلة: تشغيل
