@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T13:49:00Z",
+  "updated": "2026-12-30T15:37:00Z",
   "apps": [
     {
       "id": "al-rawi",
@@ -92,11 +92,11 @@
     },
     {
       "id": "pc-speed-up",
-      "version": "1.0.7",
-      "sha256": "f56c163e89bdf2aa70206621c00490550944f78f184057b5750830f821371013",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/pc-speed-up-1.0.7/PCSpeedUpSetup-1.0.7.exe",
+      "version": "1.0.12",
+      "sha256": "184b1c04e2432ee70761241271839bd23f123f6eba88b0cab20503cb3d834689",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/pc-speed-up-1.0.12/PCSpeedUp-Setup-1.0.12.exe",
       "manifest": "pc-speed-up-version.txt",
-      "size": 145408
+      "size": 155136
     },
     {
       "id": "sapi5-voice-repair",
