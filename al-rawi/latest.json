@@ -1,15 +1,15 @@
 {
- "version": "0.2.37",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.37/Al-Rawi-Setup-0.2.37.exe",
- "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.37/Al-Rawi-Setup-0.2.37.exe",
- "sha256": "6e59f5f7a68fd75203a7a3242eac801229a6d19fcf03f6d3aa181eee265aa67f",
- "sha256_win": "6e59f5f7a68fd75203a7a3242eac801229a6d19fcf03f6d3aa181eee265aa67f",
- "size": 4759260,
+ "version": "0.2.40",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.40/Al-Rawi-Setup-0.2.40.exe",
+ "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.40/Al-Rawi-Setup-0.2.40.exe",
+ "sha256": "8d7c52303db3939d53ef577c025c9499ac0c97f133ebb58f40bf2a1abfa04e9d",
+ "sha256_win": "8d7c52303db3939d53ef577c025c9499ac0c97f133ebb58f40bf2a1abfa04e9d",
+ "size": 5691835,
  "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.37/Rawi-0.2.37.apk",
  "sha256_android": "18f418174770ed38c57fe2ac66aff8772fd3da51f55645156a2c7927f58d6f54",
  "size_android": 6683688,
  "notes": {
-  "ar": "- صناديق الأسئلة والتنبيهات بقت بتقرا الثيم: في الوضع الغامق بقت غامقة زي الشاشة الرئيسية، وشريط عنوانها كمان.\n- قبل كده كانت بتطلع بألوان ويندوز الفاتحة في نص الشغل بالليل.\n- رأيك يهمنا: لو حاجة مش مظبوطة أو ناقصة، قول لنا عليها — من الاستمارة tally.so/r/X5DEjg أو من واتساب ‎+201228114668.",
-  "en": "- The question and notice boxes now read the theme: in dark mode they are dark like the main screen, title bar included.\n- Before this they came up in the Windows light colours in the middle of night work.\n- Your opinion matters: if something is wrong or missing, tell us — through the form tally.so/r/X5DEjg or on WhatsApp +201228114668."
+  "ar": "- صندوق «إيه الجديد في النسخة» بقى بياخد ألوان الثيم: في الوضع الغامق كان بيطلع فاضي لأن النص أبيض على خلفية بيضا.\n- نافذة الإزالة بقت عربي بالكامل.\n- ملف نتيجة الإزالة بيتكتب في %LOCALAPPDATA%\\Al-Rawi-uninstall.txt ونسخة في %TEMP%.\n- رأيك يهمنا: لو حاجة مش مظبوطة أو ناقصة، قول لنا عليها — من الاستمارة tally.so/r/X5DEjg أو من واتساب ‎+201228114668.",
+  "en": "- The \"What's new\" box now follows the theme: in dark mode it used to come up empty because the text was white on a white background.\n- The uninstall window is fully Arabic now.\n- The uninstall result file is written to %LOCALAPPDATA%\\Al-Rawi-uninstall.txt with a copy in %TEMP%.\n- Your opinion matters: if something is wrong or missing, tell us — through the form tally.so/r/X5DEjg or on WhatsApp +201228114668."
  }
 }
