@@ -1,15 +1,15 @@
 {
- "version": "0.2.40",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.40/Al-Rawi-Setup-0.2.40.exe",
- "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.40/Al-Rawi-Setup-0.2.40.exe",
- "sha256": "8d7c52303db3939d53ef577c025c9499ac0c97f133ebb58f40bf2a1abfa04e9d",
- "sha256_win": "8d7c52303db3939d53ef577c025c9499ac0c97f133ebb58f40bf2a1abfa04e9d",
- "size": 5691835,
+ "version": "0.2.43",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.43/Al-Rawi-Setup-0.2.43.exe",
+ "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.43/Al-Rawi-Setup-0.2.43.exe",
+ "sha256": "1dc8510a9657bf646b5f3a5a52de36ffb8b91660955cd5e18956ac08d3eeb99d",
+ "sha256_win": "1dc8510a9657bf646b5f3a5a52de36ffb8b91660955cd5e18956ac08d3eeb99d",
+ "size": 5692922,
  "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.37/Rawi-0.2.37.apk",
  "sha256_android": "18f418174770ed38c57fe2ac66aff8772fd3da51f55645156a2c7927f58d6f54",
  "size_android": 6683688,
  "notes": {
-  "ar": "- صندوق «إيه الجديد في النسخة» بقى بياخد ألوان الثيم: في الوضع الغامق كان بيطلع فاضي لأن النص أبيض على خلفية بيضا.\n- نافذة الإزالة بقت عربي بالكامل.\n- ملف نتيجة الإزالة بيتكتب في %LOCALAPPDATA%\\Al-Rawi-uninstall.txt ونسخة في %TEMP%.\n- رأيك يهمنا: لو حاجة مش مظبوطة أو ناقصة، قول لنا عليها — من الاستمارة tally.so/r/X5DEjg أو من واتساب ‎+201228114668.",
-  "en": "- The \"What's new\" box now follows the theme: in dark mode it used to come up empty because the text was white on a white background.\n- The uninstall window is fully Arabic now.\n- The uninstall result file is written to %LOCALAPPDATA%\\Al-Rawi-uninstall.txt with a copy in %TEMP%.\n- Your opinion matters: if something is wrong or missing, tell us — through the form tally.so/r/X5DEjg or on WhatsApp +201228114668."
+  "ar": "- البرنامج مابقاش يعلن لك «الجديد» أول ما تفتحه. بقى مكتوب في سطر تحت، وتقراه وقت ما تحب.\n- القوايم بقت تقول لك اللي هيحصل لما تدوس: وانت على الغامق تلاقي «الوضع الفاتح»، ووانت على الفاتح تلاقي «الوضع الغامق».\n- الإزالة مابقتش تمسح إعداداتك: مكان آخر قراءة واللغة وحجم الخط بيفضلوا. اللي بيتشال ملفات البرنامج نفسه.\n- اختصار البرنامج على سطح المكتب وفي قايمة ابدأ اسمه Al-Rawi في كل اللغات، ومكانه مابيتغيّرش.\n- رأيك يهمنا: لو حاجة مش مظبوطة أو ناقصة، قول لنا عليها — من الاستمارة tally.so/r/X5DEjg أو من واتساب ‎+201228114668.",
+  "en": "- The app no longer announces \"what's new\" when you open it. It is written on a line underneath, and you read it whenever you like.\n- Menus now tell you what pressing will do: on dark mode you see \"Light mode\", and on light mode you see \"Dark mode\".\n- Uninstalling no longer wipes your settings: last reading position, language and font size stay. Only the program's own files are removed.\n- The desktop and Start-menu shortcut is named Al-Rawi in every language, and it does not move.\n- Your opinion matters: if something is wrong or missing, tell us — through the form tally.so/r/X5DEjg or on WhatsApp +201228114668."
  }
 }
