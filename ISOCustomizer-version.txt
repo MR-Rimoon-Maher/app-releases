@@ -1,3 +1,3 @@
-1.2.30
-5e422cf13a2116dc647d6f51d91d337923c4304158e8c09c41844c25ddfe0c51
-https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.30/ISOCustomizerSetup-1.2.30.exe
+1.2.33
+de19438ed99ede3d8e089eea52fab65622674f85aa39a7043925dfbb3612d81e
+https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.33/ISOCustomizerSetup-1.2.33.exe
