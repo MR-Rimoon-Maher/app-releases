@@ -1,5 +1,5 @@
-version=1.16.12
-url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.12/TextEditor-Setup-1.16.12.exe
-sha256=95996302adf379c2f2f0a9395c95b19245d99dc444aebc9017dc28f9c973d847
-notes_ar=أداة فحص الوصول وفحص الاختصارات مابقوش يغيّروا لغتك: كانوا بيفحصوا بلغة وبيسيبوها محفوظة، فلما تفتح البرنامج بعدهم تلاقيه بلغة تانية. دلوقتي بيرجّعوا لغتك زي ما كانت قبل الفحص، والتقرير بيقول كده في سطر واحد.
-notes_en=The accessibility audit and the shortcut audit no longer change your language: they ran in the language they were asked to check and left it saved, so the program opened in the other language afterwards. They now put your language back as it was before the audit, and the report says so in one line.
+version=1.16.23
+url=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.23/TextEditor-Setup-1.16.23.exe
+sha256=37c40420f1045cc4e1285547cc91ba855794b9e229f119f68234bd620cb23417
+notes_ar=- ملف نتيجة الإزالة بقى UTF-8 بدل UTF-16، فأي أداة تقراه تشوف القيم نص عادي.
+notes_en=- The uninstall result file is UTF-8 now instead of UTF-16, so any tool that reads it sees the values as plain text.
