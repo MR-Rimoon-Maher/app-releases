@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T11:39:00Z",
+  "updated": "2026-12-30T12:32:00Z",
   "apps": [
     {
       "id": "al-rawi",
@@ -169,6 +169,14 @@
       "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-1.3/Al-Sawai-1.3-setup.exe",
       "manifest": "sawai-version.json",
       "size": 244736
+    },
+    {
+      "id": "window-reader",
+      "version": "1.0.4",
+      "sha256": "9af61614f3c4a147bb8b0ccd9b93d3de3b39d6d95406b107ad23efb1d50d2aa9",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/window-reader-1.0.4/WindowReader-Setup-1.0.4.exe",
+      "manifest": "window-reader-version.txt",
+      "size": 583479
     }
   ],
   "published_broken": [
