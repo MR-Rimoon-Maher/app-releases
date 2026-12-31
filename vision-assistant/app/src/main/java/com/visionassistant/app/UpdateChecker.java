@@ -22,7 +22,7 @@ public class UpdateChecker {
             "https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/vision-assistant.json";
 
     public interface Callback {
-        void onUpdate(int versionCode, String versionName, String apkUrl, String notes);
+        void onUpdate(int versionCode, String versionName, String apkUrl, String sha256, String notes);
         void onNone();
         void onError();
     }
@@ -47,7 +47,9 @@ public class UpdateChecker {
                     String notes = j.optString("ar".equals(Prefs.lang(ctx)) ? "notesAr" : "notesEn", "");
                     String vname = j.optString("versionName", "" + vc);
                     String apkUrl = j.getString("apkUrl");
-                    h.post(() -> cb.onUpdate(vc, vname, apkUrl, notes));
+                    // The fingerprint of the file, from the manifest. Without it nothing is installed.
+                    String sha = j.optString("sha256", "").trim();
+                    h.post(() -> cb.onUpdate(vc, vname, apkUrl, sha, notes));
                 } else {
                     h.post(cb::onNone);
                 }
@@ -60,18 +62,24 @@ public class UpdateChecker {
     public interface InstallCallback {
         void onStarted();
         void onFailed();
+        /** The file did not match the fingerprint in the manifest. It was deleted and not installed. */
+        void onChecksumFailed();
+        /** The manifest carried no fingerprint, so the file could not be checked. It was deleted. */
+        void onNoChecksum();
     }
 
-    public static void downloadAndInstall(Context ctx, String apkUrl, InstallCallback cb) {
+    public static void downloadAndInstall(Context ctx, String apkUrl, String expectedSha256, InstallCallback cb) {
         Handler h = new Handler(Looper.getMainLooper());
         new Thread(() -> {
             try {
                 File out = new File(ctx.getCacheDir(), "update.apk");
-                HttpURLConnection c = (HttpURLConnection) new URL(apkUrl).openConnection();
+                String fresh = apkUrl + (apkUrl.contains("?") ? "&" : "?") + "v=" + System.currentTimeMillis();
+                HttpURLConnection c = (HttpURLConnection) new URL(fresh).openConnection();
                 c.setConnectTimeout(15000);
                 c.setReadTimeout(60000);
                 c.setUseCaches(false);
-                c.setRequestProperty("Cache-Control", "no-cache");
+                c.setRequestProperty("Cache-Control", "no-cache, no-store, max-age=0");
+                c.setRequestProperty("Pragma", "no-cache");
                 if (c.getResponseCode() != 200) { h.post(cb::onFailed); return; }
                 InputStream in = c.getInputStream();
                 OutputStream fos = new java.io.FileOutputStream(out);
@@ -80,6 +88,20 @@ public class UpdateChecker {
                 while ((n = in.read(buf)) != -1) fos.write(buf, 0, n);
                 fos.close();
                 in.close();
+
+                // Rimoon's rule, Dec 31: never install a file whose fingerprint was not checked.
+                String want = expectedSha256 == null ? "" : expectedSha256.trim().toLowerCase(java.util.Locale.ROOT);
+                if (want.isEmpty()) {
+                    out.delete();
+                    h.post(cb::onNoChecksum);
+                    return;
+                }
+                String got = sha256Of(out);
+                if (!got.equalsIgnoreCase(want)) {
+                    out.delete();
+                    h.post(cb::onChecksumFailed);
+                    return;
+                }
 
                 PackageInstaller installer = ctx.getPackageManager().getPackageInstaller();
                 PackageInstaller.SessionParams params = new PackageInstaller.SessionParams(
@@ -103,6 +125,18 @@ public class UpdateChecker {
                 h.post(cb::onFailed);
             }
         }).start();
+    }
+
+    private static String sha256Of(File f) throws Exception {
+        java.security.MessageDigest md = java.security.MessageDigest.getInstance("SHA-256");
+        FileInputStream in = new FileInputStream(f);
+        byte[] buf = new byte[65536];
+        int n;
+        while ((n = in.read(buf)) != -1) md.update(buf, 0, n);
+        in.close();
+        StringBuilder sb = new StringBuilder();
+        for (byte b : md.digest()) sb.append(String.format(java.util.Locale.ROOT, "%02x", b));
+        return sb.toString();
     }
 
     private static String readAll(InputStream in) throws Exception {

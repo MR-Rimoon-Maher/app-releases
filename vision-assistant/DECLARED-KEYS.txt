@@ -35,4 +35,9 @@ OTHER
   speech speed   preference key "rate"
   last version seen  preference key "lastSeen"
   update check   UpdateChecker.VERSION_URL (vision-assistant.json), no cache, ?v=<time>
+  update fingerprint
+                 vision-assistant.json field "sha256" holds the SHA-256 of the published APK
+                 UpdateChecker.sha256Of(File) hashes the downloaded file with MessageDigest SHA-256
+                 the file is installed only when the hash equals the manifest value; otherwise it
+                 is deleted and nothing is installed (also when the manifest carries no sha256)
   free relay     FreeClient (address and app token ship inside every published APK)

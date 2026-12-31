@@ -115,7 +115,7 @@
     <string name="desc_check_update">البحث عن تحديث. بيتأكد من وجود نسخة جديدة ويقولك لو فيه.</string>
     <string name="desc_switch_lang">تغيير اللغة. بيفتح شاشة اختيار اللغة العربية أو الإنجليزية.</string>
     <string name="desc_test_voice">تجربة الصوت. بيقرأ جملة قصيرة بسرعة الكلام اللي اخترتها.</string>
-    <string name="whats_new_body">بقى فيه تكبير وتصغير لخط التطبيق كله من الإعدادات، وزرار «حجم الخط الطبيعي» بيرجّع الحجم بالظبط زي ما كان. والحجم بيتحفظ ويفضل بعد ما تقفل التطبيق وتفتحه تاني.</string>
+    <string name="whats_new_body">التطبيق بقى بيتأكد من بصمة ملف التحديث بعد التنزيل، ولو مش مطابقة بيمسح الملف وميثبتوش. مفيش أي تغيير في الشاشات.</string>
     <string name="dev_line">لو في أي مشكلة كلم المطور على واتساب ‎+201228114668‎</string>
     <string name="btn_hub">صفحة عيون التقنية</string>
     <string name="btn_dev_wa">رقم المطور على واتساب</string>
@@ -142,4 +142,6 @@
     <string name="desc_font_up">تكبير الخط. بيكبّر خط التطبيق كله درجة واحدة.</string>
     <string name="desc_font_down">تصغير الخط. بيصغّر خط التطبيق كله درجة واحدة.</string>
     <string name="desc_font_reset">حجم الخط الطبيعي. بيرجّع خط التطبيق للحجم الطبيعي بالظبط.</string>
+    <string name="update_incomplete">الملف ناقص، جرّب تاني.</string>
+    <string name="update_no_checksum">مش لاقي بصمة الملف، فمثبتوش. جرّب تاني.</string>
 </resources>

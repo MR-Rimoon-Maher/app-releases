@@ -115,7 +115,7 @@
     <string name="desc_check_update">Check for updates. Checks whether a new version exists and tells you.</string>
     <string name="desc_switch_lang">Switch language. Opens the screen to choose Arabic or English.</string>
     <string name="desc_test_voice">Test the voice. Reads a short sentence at the speech speed you chose.</string>
-    <string name="whats_new_body">The app now has its own bigger and smaller text, in settings, with a Normal text size button that puts it back exactly as it was. The size is saved and stays after you close the app and open it again.</string>
+    <string name="whats_new_body">The app now checks the fingerprint of the update file after downloading it, and if it does not match it deletes the file and does not install it. Nothing on the screens changed.</string>
     <string name="dev_line">If anything is wrong, call the developer on WhatsApp ‎+201228114668‎</string>
     <string name="btn_hub">Ayon Al-Taqnia page</string>
     <string name="btn_dev_wa">The developer WhatsApp number</string>
@@ -142,4 +142,6 @@
     <string name="desc_font_up">Bigger text. Makes all the text in the app one step larger.</string>
     <string name="desc_font_down">Smaller text. Makes all the text in the app one step smaller.</string>
     <string name="desc_font_reset">Normal text size. Puts all the text in the app back to the normal size exactly.</string>
+    <string name="update_incomplete">The file is incomplete. Try again.</string>
+    <string name="update_no_checksum">There is no fingerprint for the file, so it was not installed. Try again.</string>
 </resources>

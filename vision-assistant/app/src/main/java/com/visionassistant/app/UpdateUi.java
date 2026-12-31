@@ -17,7 +17,7 @@ public class UpdateUi {
         if (manual) Toast.makeText(a, R.string.checking_update, Toast.LENGTH_SHORT).show();
         UpdateChecker.check(a, new UpdateChecker.Callback() {
             @Override
-            public void onUpdate(int versionCode, String versionName, String apkUrl, String notes) {
+            public void onUpdate(int versionCode, String versionName, String apkUrl, String sha256, String notes) {
                 if (a.isFinishing() || a.isDestroyed()) return;
                 // Rimoon's rule, Dec 31: the box names both the new version and the one you are on.
                 String msg = a.getString(R.string.update_available, versionName, BuildConfig.VERSION_NAME);
@@ -25,7 +25,7 @@ public class UpdateUi {
                 new AlertDialog.Builder(a)
                         .setTitle(R.string.whats_new_title)
                         .setMessage(msg)
-                        .setPositiveButton(R.string.btn_update_now, (d, w) -> install(a, apkUrl, tts))
+                        .setPositiveButton(R.string.btn_update_now, (d, w) -> install(a, apkUrl, sha256, tts))
                         .setNegativeButton(R.string.btn_cancel, null)
                         .show();
                 if (tts != null) tts.speak(a.getString(R.string.update_available, versionName, BuildConfig.VERSION_NAME));
@@ -43,7 +43,7 @@ public class UpdateUi {
         });
     }
 
-    public static void install(Activity a, String apkUrl, TtsSpeaker tts) {
+    public static void install(Activity a, String apkUrl, String sha256, TtsSpeaker tts) {
         if (!a.getPackageManager().canRequestPackageInstalls()) {
             new AlertDialog.Builder(a)
                     .setMessage(R.string.install_permission)
@@ -56,10 +56,18 @@ public class UpdateUi {
         }
         Toast.makeText(a, R.string.update_downloading, Toast.LENGTH_LONG).show();
         if (tts != null) tts.speak(a.getString(R.string.update_downloading));
-        UpdateChecker.downloadAndInstall(a, apkUrl, new UpdateChecker.InstallCallback() {
+        UpdateChecker.downloadAndInstall(a, apkUrl, sha256, new UpdateChecker.InstallCallback() {
             @Override public void onStarted() {}
             @Override public void onFailed() {
                 Toast.makeText(a, R.string.update_failed, Toast.LENGTH_LONG).show();
+            }
+            @Override public void onChecksumFailed() {
+                Toast.makeText(a, R.string.update_incomplete, Toast.LENGTH_LONG).show();
+                if (tts != null) tts.speak(a.getString(R.string.update_incomplete));
+            }
+            @Override public void onNoChecksum() {
+                Toast.makeText(a, R.string.update_no_checksum, Toast.LENGTH_LONG).show();
+                if (tts != null) tts.speak(a.getString(R.string.update_no_checksum));
             }
         });
     }
