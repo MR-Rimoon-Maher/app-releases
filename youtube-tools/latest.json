@@ -1,7 +1,7 @@
 {
- "version": "2.2.29",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.29/YouTubeToolsSetup-2.2.29.exe",
- "sha256": "514fcf8363470c617c207cf47645aa9fbc822e129624b557a9d986a8166c3b13",
+ "version": "2.2.30",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.30/YouTubeToolsSetup-2.2.30.exe",
+ "sha256": "0501d7abd7a921ed4f9b7476d86a064b063a4a136196249e5a6630dfb812f7a6",
  "notesAr": "- تقرير الإزالة بقى بيتكتب من القرص بعد المسح: بيقول النتيجة، والإعدادات، وأسماء أي حاجة فضلت مكانها.",
  "notesEn": "- The removal report is now written from disk after the uninstall: it says the result, the settings, and the names of anything left behind."
 }
