@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "1.7.6",
-  "sha256": "041245cf356a6083fe88d261e8ed5d20b27d7694f20c176b847a835068c03a91",
-  "notesAr": "1.7.6: بقى فيه نتيجتين منفصلتين: خانة للنص اللي في الصورة وخانة لوصف الصورة نفسه، وزرارين بس: «موافق» ينسخ النص وبعده الوصف، و«إلغاء» يقفل. ولو مفيش نص، خانة النص بتقول «مفيش نص في الصورة» بصوت واضح.",
-  "notesEn": "1.7.6: the result now has two separate fields, the text inside the picture and the description of the picture itself, and two buttons only: OK copies the text and then the description, Cancel closes. When there is no text, the text field says there is no text, out loud.",
-  "apkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.6/VisionAssistant-1.7.6.apk"
+  "apkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.7/VisionAssistant-1.7.7.apk",
+  "versionCode": 19,
+  "versionName": "1.7.7",
+  "sha256": "2838fc9f6c53d88f9c8a435415ab4a3b4265040c84363e021d4873a83c8af06c",
+  "notesAr": "1.7.7: الريدُمي العربي والإنجليزي بقوا جوه التطبيق نفسه. ومفيش أي تغيير في الشاشات ولا في الوظيفة.",
+  "notesEn": "1.7.7: the Arabic and English readmes are inside the app itself. Nothing changed on the screens or in the function."
 }
