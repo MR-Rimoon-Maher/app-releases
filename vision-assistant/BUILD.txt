@@ -2,24 +2,26 @@ Vision Assistant (Android) - source in the repository
 =====================================================
 
 VERSION IN THIS FOLDER
-  versionName 1.7.2
-  versionCode 14
+  versionName 1.7.3
+  versionCode 15
   applicationId com.visionassistant.app
 
 PUBLISHED ARTEFACT THIS SOURCE BUILDS
-  VisionAssistant-1.7.2.apk
-    111,851 bytes
-    sha256 5743a30af6495560bbf7f1912cbe58691cb35c021c2ca0000ab95d6213bfe46c
-    https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.2/VisionAssistant-1.7.2.apk
+  VisionAssistant-1.7.3.apk
+    123,227 bytes
+    sha256 654b8f8c2100413fe9e3f1d84654c2677013e7fe1570c17f88da135a0eea731d
+    https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.3/VisionAssistant-1.7.3.apk
   Signer certificate SHA-256
     6C:EF:77:29:31:F4:DE:96:84:0C:47:EC:86:3B:E3:CB:73:63:65:FD:2F:44:B0:50:CC:7F:58:CC:3B:47:5F:09
 
 WHAT IS IN THIS FOLDER
-  app/src/main/java/com/visionassistant/app/   MainActivity (the launcher), CaptureService,
-      FreeClient, GeminiClient, UpdateChecker, TtsSpeaker, Prefs, ResultActivity, tile, receivers
+  app/src/main/java/com/visionassistant/app/   MainActivity (the launcher: status, the enable button,
+      the More menu), SettingsActivity (the settings and the first-run choosers), HelpActivity (what the
+      app does, the shortcuts, how to report a problem), CaptureService, FreeClient, GeminiClient,
+      UpdateChecker, UpdateUi, TtsSpeaker, Prefs, ResultActivity, tile, receivers
   app/src/main/res/                            Arabic and English strings, layouts, themes, icons
-  app/src/main/AndroidManifest.xml             MainActivity is the LAUNCHER; the language chooser
-                                               is not exported and is only reachable from settings
+  app/src/main/AndroidManifest.xml             MainActivity is the LAUNCHER; the language chooser,
+                                               settings and help are not exported
   app/build.gradle, build.gradle, settings.gradle, gradle.properties, gradlew
 
 BUILD

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/helpTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/help_title" android:textSize="26sp" android:textStyle="bold"
+            android:minHeight="48dp" android:gravity="center_vertical"
+            android:layout_marginBottom="16dp" android:focusable="true" />
+
+        <TextView android:id="@+id/helpWhatHeader" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/help_what_header" android:textSize="22sp" android:textStyle="bold"
+            android:minHeight="48dp" android:gravity="center_vertical"
+            android:layout_marginBottom="8dp" android:focusable="true" />
+        <TextView android:id="@+id/helpWhatBody" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/help_what_body" android:textSize="19sp" android:minHeight="48dp"
+            android:layout_marginBottom="20dp" android:focusable="true" />
+
+        <TextView android:id="@+id/helpKeysHeader" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/help_keys_header" android:textSize="22sp" android:textStyle="bold"
+            android:minHeight="48dp" android:gravity="center_vertical"
+            android:layout_marginBottom="8dp" android:focusable="true" />
+        <TextView android:id="@+id/helpKeysBody" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/help_keys_body" android:textSize="19sp" android:minHeight="48dp"
+            android:layout_marginBottom="20dp" android:focusable="true" />
+
+        <TextView android:id="@+id/helpReportHeader" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/help_report_header" android:textSize="22sp" android:textStyle="bold"
+            android:minHeight="48dp" android:gravity="center_vertical"
+            android:layout_marginBottom="8dp" android:focusable="true" />
+        <TextView android:id="@+id/helpReportBody" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/help_report_body" android:textSize="19sp" android:minHeight="48dp"
+            android:layout_marginBottom="16dp" android:focusable="true" />
+
+        <Button android:id="@+id/btnHelpWa" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/btn_dev_wa" android:textSize="20sp" android:minHeight="64dp"
+            android:layout_marginBottom="8dp" />
+        <Button android:id="@+id/btnHelpForm" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/btn_feedback" android:textSize="20sp" android:minHeight="64dp"
+            android:layout_marginBottom="8dp" />
+        <Button android:id="@+id/btnHelpVersion" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/btn_about" android:textSize="20sp" android:minHeight="64dp"
+            android:layout_marginBottom="8dp" />
+        <Button android:id="@+id/btnHelpClose" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/btn_back" android:textSize="20sp" android:minHeight="64dp" />
+    </LinearLayout>
+</ScrollView>

@@ -17,6 +17,8 @@
             </intent-filter>
         </activity>
         <activity android:name=".LanguageChooserActivity" android:exported="false" />
+        <activity android:name=".SettingsActivity" android:exported="false" />
+        <activity android:name=".HelpActivity" android:exported="false" />
         <activity android:name=".ResultActivity" android:exported="false" android:excludeFromRecents="true" />
         <service
             android:name=".CaptureService"

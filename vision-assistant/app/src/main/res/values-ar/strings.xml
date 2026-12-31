@@ -34,7 +34,7 @@
     <string name="btn_switch_language">تغيير اللغة</string>
     <string name="btn_check_update">البحث عن تحديث</string>
     <string name="checking_update">جاري البحث عن تحديث…</string>
-    <string name="update_available">يوجد إصدار جديد رقم %1$s.</string>
+    <string name="update_available">فيه إصدار %1$s وإنت على %2$s.</string>
     <string name="update_none">لديك أحدث إصدار.</string>
     <string name="update_check_failed">تعذر البحث عن تحديث. تأكد من الإنترنت.</string>
     <string name="btn_update_now">حدّث الآن</string>
@@ -115,11 +115,23 @@
     <string name="desc_check_update">البحث عن تحديث. بيتأكد من وجود نسخة جديدة ويقولك لو فيه.</string>
     <string name="desc_switch_lang">تغيير اللغة. بيفتح شاشة اختيار اللغة العربية أو الإنجليزية.</string>
     <string name="desc_test_voice">تجربة الصوت. بيقرأ جملة قصيرة بسرعة الكلام اللي اخترتها.</string>
-    <string name="whats_new_body">التحديث بقى بيتأكد إنه بيقرأ آخر نسخة من السيرفر مش نسخة قديمة متخزنة، فمش هيقولك «مفيش تحديث» وهو فيه تحديث. ومفيش أي تغيير في الشاشات.</string>
+    <string name="whats_new_body">الإعدادات بقت جوه قائمة «المزيد» اللي فوق، والشاشة الرئيسية بقت للوظيفة بس. وفيه شاشة مساعدة جديدة فيها البرنامج بيعمل إيه، والاختصارات، وإزاي تبلّغ عن مشكلة. وصندوق التحديث بقى يقولك النسخة الجديدة والنسخة اللي إنت عليها.</string>
     <string name="dev_line">لو في أي مشكلة كلم المطور على واتساب ‎+201228114668‎</string>
     <string name="btn_hub">صفحة عيون التقنية</string>
     <string name="btn_dev_wa">رقم المطور على واتساب</string>
     <string name="btn_about">عن البرنامج</string>
     <string name="about_title">عن البرنامج</string>
     <string name="about_body">الإصدار %1$s۔ مساعد الرؤية بيوصفلك اللي على الشاشة۔ كل البرامج على صفحة عيون التقنية https://apps-hub-2ca.pages.dev۔</string>
+    <string name="btn_more">المزيد</string>
+    <string name="settings_title">الإعدادات</string>
+    <string name="help_title">المساعدة</string>
+    <string name="btn_back">رجوع</string>
+    <string name="help_what_header">البرنامج بيعمل إيه</string>
+    <string name="help_what_body">مساعد الرؤية بياخد لقطة للشاشة لما تطلبه بس، ويوصفلك اللي فيها بصوت عالٍ. تقدر تشغّله بالزر العائم فوق التطبيقات، أو بالضغط مرتين على زر خفض الصوت، أو بالإشعار في شريط الإشعارات، أو بزر «وصف الشاشة» في لوحة الإعدادات السريعة. الصورة بتتحلل ومش بتتحفظ على الجهاز نهائيًا.</string>
+    <string name="help_keys_header">الاختصارات</string>
+    <string name="help_keys_body">من أي تطبيق: اضغط الزر العائم، أو اضغط زر خفض الصوت مرتين بسرعة، أو اسحب شريط الإشعارات واضغط «وصف الشاشة». ولما يوصفلك اللي على الشاشة، تلاقي في شاشة الوصف زر «نسخ النص» وزر «إغلاق».</string>
+    <string name="help_report_header">إزاي تبلّغ عن مشكلة</string>
+    <string name="help_report_body">لو حصلت مشكلة، كلّم المطور على واتساب ‎+201228114668‎ وقول: إيه اللي كنت بتعمله، وإيه اللي حصل، وإصدار البرنامج اللي في «عن البرنامج». ولو تحب تكتب بدل ما تتكلم، استخدم نموذج الملاحظات.</string>
+    <string name="desc_more">المزيد. بيفتح قائمة فيها الإعدادات والمساعدة والبحث عن تحديث.</string>
+    <string name="menu_spoken">المزيد: %1$s، %2$s، %3$s</string>
 </resources>

@@ -34,7 +34,7 @@
     <string name="btn_switch_language">Switch language</string>
     <string name="btn_check_update">Check for updates</string>
     <string name="checking_update">Checking for updates…</string>
-    <string name="update_available">Version %1$s is available.</string>
+    <string name="update_available">Version %1$s is available. You are on %2$s.</string>
     <string name="update_none">You have the latest version.</string>
     <string name="update_check_failed">Could not check for updates. Check the internet.</string>
     <string name="btn_update_now">Update now</string>
@@ -115,11 +115,23 @@
     <string name="desc_check_update">Check for updates. Checks whether a new version exists and tells you.</string>
     <string name="desc_switch_lang">Switch language. Opens the screen to choose Arabic or English.</string>
     <string name="desc_test_voice">Test the voice. Reads a short sentence at the speech speed you chose.</string>
-    <string name="whats_new_body">The update check now makes sure it reads the latest copy from the server instead of a cached old one, so it will not say there is no update when there is one. Nothing on the screens changed.</string>
+    <string name="whats_new_body">The settings moved into the More menu at the top, and the main screen is for the function only. There is a new help screen with what the app does, the shortcuts and how to report a problem. The update box now names both the new version and the one you are on.</string>
     <string name="dev_line">If anything is wrong, call the developer on WhatsApp ‎+201228114668‎</string>
     <string name="btn_hub">Ayon Al-Taqnia page</string>
     <string name="btn_dev_wa">The developer WhatsApp number</string>
     <string name="btn_about">About</string>
     <string name="about_title">About</string>
     <string name="about_body">Version %1$s. Vision Assistant describes what is on the screen for you. All the programs are on the Ayn al-Taqniya page, https://apps-hub-2ca.pages.dev.</string>
+    <string name="btn_more">More</string>
+    <string name="settings_title">Settings</string>
+    <string name="help_title">Help</string>
+    <string name="btn_back">Back</string>
+    <string name="help_what_header">What the app does</string>
+    <string name="help_what_body">Vision Assistant takes a screenshot only when you ask, and describes what is on it aloud. It runs from the floating button over other apps, from a quick double-press of volume-down, from the notification in the notification bar, or from the Describe screen tile in the quick settings panel. The picture is analyzed and never saved on the device.</string>
+    <string name="help_keys_header">Shortcuts</string>
+    <string name="help_keys_body">From any app: press the floating button, or press volume-down twice quickly, or pull down the notification bar and press Describe screen. When the description comes up, the screen has a Copy the text button and a Close button.</string>
+    <string name="help_report_header">How to report a problem</string>
+    <string name="help_report_body">If something goes wrong, message the developer on WhatsApp ‎+201228114668‎ and say what you were doing, what happened, and the version from About. If you would rather write than talk, use the feedback form.</string>
+    <string name="desc_more">More. Opens a menu with settings, help and check for updates.</string>
+    <string name="menu_spoken">More: %1$s, %2$s, %3$s</string>
 </resources>
