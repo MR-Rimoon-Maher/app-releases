@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/title" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/app_name" android:textSize="26sp" android:textStyle="bold"
+            android:layout_marginBottom="16dp" android:focusable="true" />
+        <TextView android:id="@+id/serviceStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="20sp" android:textStyle="bold" android:layout_marginBottom="8dp" android:focusable="true" />
+        <Button android:id="@+id/btnEnableService" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/btn_enable_service" android:textSize="20sp" android:minHeight="64dp"
+            android:layout_marginBottom="8dp" />
+        <TextView android:id="@+id/serviceMode" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="20sp" android:textStyle="bold" android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp" android:focusable="true" />
+        <Button android:id="@+id/btnChangeService" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/btn_change_service" android:textSize="20sp" android:minHeight="64dp"
+            android:layout_marginBottom="16dp" />
+        <TextView android:id="@+id/serviceHint" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/service_hint" android:textSize="18sp" android:layout_marginBottom="20dp" android:focusable="true" />
+        <TextView android:id="@+id/emailLabel" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/email_label" android:textSize="20sp" android:textStyle="bold"
+            android:labelFor="@+id/email" android:focusable="true" />
+        <EditText android:id="@+id/email" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="20sp" android:minHeight="56dp" android:inputType="textEmailAddress"
+            android:layout_marginBottom="8dp" />
+        <Button android:id="@+id/btnPickEmail" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/btn_pick_email" android:textSize="20sp" android:minHeight="64dp"
+            android:layout_marginBottom="20dp" />
+        <TextView android:id="@+id/apiKeyLabel" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/api_key_label" android:textSize="20sp" android:textStyle="bold"
+            android:labelFor="@+id/apiKey" android:focusable="true" />
+        <EditText android:id="@+id/apiKey" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="20sp" android:minHeight="56dp" android:inputType="textVisiblePassword"
+            android:layout_marginBottom="8dp" />
+        <Button android:id="@+id/btnSaveKey" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/btn_save_key" android:textSize="20sp" android:minHeight="64dp"
+            android:layout_marginBottom="8dp" />
+        <Button android:id="@+id/btnCopyKey" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/btn_copy_key" android:textSize="20sp" android:minHeight="64dp"
+            android:layout_marginBottom="8dp" />
+        <Button android:id="@+id/btnHowKey" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/btn_how_to_key" android:textSize="20sp" android:minHeight="64dp"
+            android:layout_marginBottom="20dp" />
+        <TextView android:id="@+id/modelLabel" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/model_label" android:textSize="18sp" android:labelFor="@+id/model" android:focusable="true" />
+        <EditText android:id="@+id/model" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="18sp" android:minHeight="56dp" android:inputType="text"
+            android:layout_marginBottom="20dp" />
+        <TextView android:id="@+id/triggersHeader" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/section_triggers" android:textSize="22sp" android:textStyle="bold"
+            android:layout_marginBottom="8dp" android:focusable="true" />
+        <CheckBox android:id="@+id/toggleFloating" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/toggle_floating" android:textSize="20sp" android:minHeight="56dp" />
+        <CheckBox android:id="@+id/toggleVolume" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/toggle_volume" android:textSize="20sp" android:minHeight="56dp"
+            android:layout_marginBottom="8dp" />
+        <CheckBox android:id="@+id/toggleNotif" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/toggle_notif" android:textSize="20sp" android:minHeight="56dp" />
+        <Button android:id="@+id/btnChangeTrigger" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/btn_change_trigger" android:textSize="20sp" android:minHeight="64dp"
+            android:layout_marginBottom="8dp" />
+        <TextView android:id="@+id/tileHint" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/tile_hint" android:textSize="18sp" android:layout_marginBottom="20dp" android:focusable="true" />
+        <CheckBox android:id="@+id/toggleDark" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/toggle_dark" android:textSize="20sp" android:minHeight="56dp"
+            android:layout_marginBottom="12dp" />
+        <TextView android:id="@+id/rateLabel" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/speech_rate_label" android:textSize="20sp" android:textStyle="bold"
+            android:labelFor="@+id/rate" android:focusable="true" />
+        <SeekBar android:id="@+id/rate" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:max="15" android:minHeight="56dp" android:layout_marginBottom="12dp" />
+        <Button android:id="@+id/btnTestVoice" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/btn_test_voice" android:textSize="20sp" android:minHeight="64dp"
+            android:layout_marginBottom="8dp" />
+        <Button android:id="@+id/btnSwitchLang" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/btn_switch_language" android:textSize="20sp" android:minHeight="64dp"
+            android:layout_marginBottom="8dp" />
+        <Button android:id="@+id/btnCheckUpdate" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/btn_check_update" android:textSize="20sp" android:minHeight="64dp"
+            android:layout_marginBottom="20dp" />
+        <Button android:id="@+id/btnFeedback" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/btn_feedback" android:textSize="20sp" android:minHeight="64dp"
+            android:layout_marginTop="8dp" android:layout_marginBottom="20dp" />
+        <TextView android:id="@+id/privacyNote" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/privacy_note" android:textSize="18sp" android:focusable="true" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,23 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.visionassistant.app'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.visionassistant.app'
+        minSdk 30
+        targetSdk 34
+        versionCode 14
+        versionName '1.7.2'
+    }
+    buildFeatures { buildConfig true }
+    signingConfigs {
+        release {
+            storeFile file(System.getenv('HOME') + '/build/vision.keystore')
+            keyAlias 'vision'
+            storePassword System.getenv('KS_PASS')
+            keyPassword System.getenv('KS_PASS')
+        }
+    }
+    buildTypes { release { signingConfig signingConfigs.release; minifyEnabled false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
