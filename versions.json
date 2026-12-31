@@ -116,11 +116,11 @@
   },
   {
    "id": "usb-doctor",
-   "version": "1.4.39",
-   "sha256": "dbcbed30eb52fa314a651816dd236d26bfb6d75c986a666264b89708cf889fc3",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/disk-doctor-1.4.39/DiskDoctor-Setup-1.4.39.exe",
+   "version": "1.4.43",
+   "sha256": "a3e0a61217223a4047894e2ce14ebb1d1a9ff9ea617b4a45e16d778dd82732c8",
+   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/disk-doctor-1.4.43/DiskDoctor-Setup-1.4.43.exe",
    "manifest": "usb-doctor-version.txt",
-   "size": 279040
+   "size": 251904
   },
   {
    "id": "virus-scanner",
