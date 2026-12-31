@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-31T18:16:58Z",
+ "updated": "2026-12-31T20:16:18Z",
  "apps": [
   {
    "id": "al-rawi",
@@ -180,11 +180,11 @@
   },
   {
    "id": "orthodox-quiz-pk-android",
-   "version": "1.0.5",
-   "sha256": "4cdd4f7ac14dd7d0dc9efee61917e07b667db1880479930171951223ca3f066b",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-pk-android-1.0.5/OrthodoxQuizPK-Android-1.0.5.apk",
+   "version": "1.0.6",
+   "sha256": "1ce3d45dce69ce45791195ffc1a4ab3bbfd1532ccb11374a9830524c88a3d54d",
+   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-pk-android-1.0.6/OrthodoxQuizPK-Android-1.0.6.apk",
    "manifest": "orthodox-quiz-pk-android-version.txt",
-   "size": 262821
+   "size": 262845
   }
  ],
  "published_broken": [
