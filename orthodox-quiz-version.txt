@@ -1,3 +1,3 @@
 1.8.21
-6bad683ee1df54178e8bea1c9604c65c8debcb91b7c0138f3614db72162afb3b8
+6bad683ee1df54178e8bea1c9604c65c8debc91b7c0138f3614db72162afb3b8
 https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-1.8.21/OrthodoxQuizSetup-1.8.21.exe
