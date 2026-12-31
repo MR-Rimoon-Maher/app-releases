@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "1.7.4",
-  "apkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.4/VisionAssistant-1.7.4.apk",
-  "sha256": "4dbca644550f5980e08b7886976508c1cbd22df8e3494b809416ca1e29b3ae21",
-  "notesAr": "1.7.4: الإعدادات بقت جوه قائمة «المزيد» اللي فوق، والشاشة الرئيسية بقت للوظيفة بس. وفيه شاشة مساعدة جديدة فيها البرنامج بيعمل إيه، والاختصارات، وإزاي تبلّغ عن مشكلة. وصندوق التحديث بقى يقولك النسخة الجديدة والنسخة اللي إنت عليها.",
-  "notesEn": "1.7.4: the settings moved into the More menu at the top and the main screen is for the function only. New help screen with what the app does, the shortcuts and how to report a problem. The update box now names both the new version and the one you are on."
+  "versionCode": 17,
+  "versionName": "1.7.5",
+  "apkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.5/VisionAssistant-1.7.5.apk",
+  "sha256": "d7e542b88ea690ad0c855bca890845d29fed7926e3b84dc0b962b2682d7ab76a",
+  "notesAr": "1.7.5: الإعدادات بقت جوه قائمة «المزيد» اللي فوق، والشاشة الرئيسية بقت للوظيفة بس. وفيه شاشة مساعدة جديدة فيها البرنامج بيعمل إيه، والاختصارات، وإزاي تبلّغ عن مشكلة. وصندوق التحديث بقى يقولك النسخة الجديدة والنسخة اللي إنت عليها.",
+  "notesEn": "1.7.5: the settings moved into the More menu at the top and the main screen is for the function only. New help screen with what the app does, the shortcuts and how to report a problem. The update box now names both the new version and the one you are on."
 }
