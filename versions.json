@@ -1,228 +1,228 @@
 {
- "schema": 1,
- "updated": "2026-12-31T21:21:46Z",
- "apps": [
-  {
-   "id": "al-rawi",
-   "version": "0.2.65",
-   "sha256": "31a6f2792cb04b8e21800897eff29180b5fac8b83cdcaa507bd0a8cc52297476",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.65/Al-Rawi-Setup-0.2.65.exe",
-   "manifest": "al-rawi/latest.json",
-   "size": 6050775
-  },
-  {
-   "id": "channel-updater",
-   "version": "1.0.28",
-   "sha256": "6d0c76777c883c493b9873804b9790a1eb9c944bd1297e78118d103cb067177a",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/channel-updater-1.0.28/ChannelUpdaterSetup-1.0.28.exe",
-   "manifest": "channel-updater/version.txt",
-   "size": 182272
-  },
-  {
-   "id": "contacts-cleaner",
-   "version": "1.0.83",
-   "sha256": "60599cb2132167c9d6e3a2e4d59f3b6da876d7fd6a38b860771ed3ab41c38f95",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/contacts-cleaner-1.0.83/ContactsCleanerSetup-1.0.83.exe",
-   "manifest": "contacts-cleaner/version.txt",
-   "size": 291814
-  },
-  {
-   "id": "download-manager",
-   "version": "1.0.54",
-   "sha256": "0c2bbf1f02b28d9d2e74e04ea1df7b9c808454de42878b183345c8f86f25f0c1",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.54/DownloadManagerSetup-1.0.54.exe",
-   "manifest": "download-manager/latest.json",
-   "size": 980853
-  },
-  {
-   "id": "driver-manager",
-   "version": "1.0.29",
-   "sha256": "51f378611459ce7efa6e1a03d5a5909fc575ed4fb1d3d8eeb017cd799dbd7580",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/driver-manager-1.0.29/DriverManagerSetup-1.0.29.exe",
-   "manifest": "driver-doctor-version.json",
-   "size": 219682
-  },
-  {
-   "id": "iphone-companion",
-   "version": "1.5.0",
-   "sha256": "33053dfce9c262abc7562fec0a56be41160871839634fc30cfcca5bc43185470",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/iphone-companion-1.5.0/iPhoneCompanion-Setup-1.5.0.exe",
-   "manifest": "iphone-companion/latest.json",
-   "size": 6415394
-  },
-  {
-   "id": "iso-customizer",
-   "version": "1.2.58",
-   "sha256": "4bd1ca413fb7c4a1eaa5dc606febd856970541a1359c5535183912d03fea78e3",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/iso-customizer-1.2.58/ISOCustomizer-Setup-1.2.58.exe",
-   "manifest": "ISOCustomizer-version.txt",
-   "size": 356516
-  },
-  {
-   "id": "knowledge-quest",
-   "version": "1.0.40",
-   "sha256": "04c9ce37626ddad48e92e3a69190efd7dd9a435f784039be672d06efa23291fb",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/knowledge-quest-1.0.40/KnowledgeQuestSetup-1.0.40.exe",
-   "manifest": "knowledgequest-version.txt",
-   "size": 509487
-  },
-  {
-   "id": "media-player",
-   "version": "1.2.53",
-   "sha256": "39a6bf539303cc29acd0e8534331db08cbe2128e6a77dd550e15c70b2a2090f5",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/media-player-1.2.53/MultimediaPlayer-Setup-1.2.53.exe",
-   "manifest": "media-player.json",
-   "size": 41290752
-  },
-  {
-   "id": "orthodox-quiz",
-   "version": "1.8.29",
-   "sha256": "27e26ad233b4b987ace798f2508a847c987c7fcfb833ec94a29af8292e4d217d",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-1.8.29/OrthodoxQuizSetup-1.8.29.exe",
-   "manifest": "orthodox-quiz-version.txt",
-   "size": 705491
-  },
-  {
-   "id": "orthodox-quiz-pk",
-   "version": "1.0.23",
-   "sha256": "15ed0c1153aaa4aeaa3c28caae33954a52b361e42813ae6d8dd8802879fd99b1",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-pk-1.0.23/OrthodoxQuizPKSetup-1.0.23.exe",
-   "manifest": "orthodox-quiz-pk-version.txt",
-   "size": 542923
-  },
-  {
-   "id": "pc-speed-up",
-   "version": "1.0.20",
-   "sha256": "43cfa7bd230fa5d66cc541b9e980bf64abe09866d77387c0b08b2adba96bf435",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/pc-speed-up-1.0.20/PCSpeedUp-Setup-1.0.20.exe",
-   "manifest": "pc-speed-up-version.txt",
-   "size": 169984
-  },
-  {
-   "id": "sapi5-voice-repair",
-   "version": "1.0.4",
-   "sha256": "51f794e5cf611da2d8ba0b1c8caf271018c4485422646b64750d95ca7a641e1f",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sapi5-voice-repair-1.0.4/Sapi5VoiceRepair-1.0.4.exe",
-   "manifest": "sapi5-voice-repair/latest.json",
-   "size": 157154
-  },
-  {
-   "id": "text-editor",
-   "version": "1.16.23",
-   "sha256": "37c40420f1045cc4e1285547cc91ba855794b9e229f119f68234bd620cb23417",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.23/TextEditor-Setup-1.16.23.exe",
-   "manifest": "TextEditor-version.txt",
-   "size": 4548018
-  },
-  {
-   "id": "usb-doctor",
-   "version": "1.4.43",
-   "sha256": "a3e0a61217223a4047894e2ce14ebb1d1a9ff9ea617b4a45e16d778dd82732c8",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/disk-doctor-1.4.43/DiskDoctor-Setup-1.4.43.exe",
-   "manifest": "usb-doctor-version.txt",
-   "size": 251904
-  },
-  {
-   "id": "virus-scanner",
-   "version": "1.3.27",
-   "sha256": "77009388c1ecaef3e7b731f31e7ea6c00be9be590d831ab8053e73afd55582dd",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/virus-scanner-1.3.27/ActiveAntivirusSetup-1.3.27.exe",
-   "manifest": "virus-scanner/latest.json",
-   "size": 22805504
-  },
-  {
-   "id": "vision-assistant",
-   "version": "1.7.6",
-   "sha256": "041245cf356a6083fe88d261e8ed5d20b27d7694f20c176b847a835068c03a91",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.6/VisionAssistant-1.7.6.apk",
-   "manifest": "vision-assistant.json",
-   "size": 135459
-  },
-  {
-   "id": "vision-assistant-jieshuo",
-   "version": "1.3.6",
-   "sha256": "9a8f2e09b95101853948cb43d2d3f083381156481a068f41621b4d6dedaeade4",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-jieshuo-1.3.6/VisionAssistant-JieShuo-1.3.6.ppk",
-   "manifest": "vision-assistant-jieshuo.json",
-   "size": 12214
-  },
-  {
-   "id": "windows-cleaner",
-   "version": "0.9.73",
-   "sha256": "fe2a98ee436a2a6d56b5b0255331b12d89d777ddf0aa03ca30b561bbad9b3b66",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/windows-cleaner-0.9.73/WindowsCleanerSetup-0.9.73.exe",
-   "manifest": "windows-cleaner-version.txt",
-   "size": 339999
-  },
-  {
-   "id": "youtube-tools",
-   "version": "2.2.30",
-   "sha256": "0501d7abd7a921ed4f9b7476d86a064b063a4a136196249e5a6630dfb812f7a6",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.30/YouTubeToolsSetup-2.2.30.exe",
-   "manifest": "youtube-tools/latest.json",
-   "size": 25953626
-  },
-  {
-   "id": "sawai",
-   "version": "1.10",
-   "sha256": "a726da4416514fac8dd02d888503c859be750855a0e91edabc089022be04e2a2",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-1.10/Al-Sawai-Setup-1.10.exe",
-   "manifest": "sawai-version.json",
-   "size": 308224
-  },
-  {
-   "id": "window-reader",
-   "version": "1.0.4",
-   "sha256": "9af61614f3c4a147bb8b0ccd9b93d3de3b39d6d95406b107ad23efb1d50d2aa9",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/window-reader-1.0.4/WindowReader-Setup-1.0.4.exe",
-   "manifest": "window-reader-version.txt",
-   "size": 583479
-  },
-  {
-   "id": "orthodox-quiz-pk-android",
-   "version": "1.0.6",
-   "sha256": "1ce3d45dce69ce45791195ffc1a4ab3bbfd1532ccb11374a9830524c88a3d54d",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-pk-android-1.0.6/OrthodoxQuizPK-Android-1.0.6.apk",
-   "manifest": "orthodox-quiz-pk-android-version.txt",
-   "size": 262845
-  }
- ],
- "published_broken": [
-  {
-   "id": "contacts-cleaner",
-   "version": "1.0.40",
-   "size": 254871,
-   "sha256": "7b4a7304e9e6727189a3f3ba939b0b595a20eb4c2940e67aab89828c59a50073",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/contacts-cleaner-1.0.40/ContactsCleanerSetup-1.0.40.exe",
-   "reason": "السيتاب بيقارن حجم البرنامج على الديسك (192,512) برقم ثابت قديم (192000) فبيرفض نفسه ويوقف التسطيب. البرنامج نفسه سليم؛ العيب في السيتاب.",
-   "published_at": "2026-12-24T11:28:08Z"
-  },
-  {
-   "id": "iso-customizer",
-   "version": "1.2.15",
-   "size": 713915,
-   "sha256": "04ac6458bb136106e96cbc8f2e37c8925c119d570a45d96eec47b1919488afb1",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.15/ISOCustomizerSetup-1.2.15.exe",
-   "reason": "R-69: اسم عنصر «حجم الخط» ثابت ومش بيقول الحجم الحالي. بوابة 119 لقتها بعد ما 1.2.15 اتنشرت؛ 1.2.16 بتصلّحها.",
-   "published_at": "2026-12-24T11:42:02Z"
-  },
-  {
-   "id": "iso-customizer",
-   "version": "1.2.16",
-   "size": 703427,
-   "sha256": "b0bcdb3bfd3aac94a14f09d613a0291415dc06420ed11cb208d784b2a244e8d2",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.16/ISOCustomizerSetup-1.2.16.exe",
-   "reason": "Uninstall.exe /S بيرجع rc=0 ومابيشيلش حاجة: الفولدر والاختصارات والسجل كله فاضل. اتصلحت في 1.2.17.",
-   "published_at": "2026-12-24T11:44:56Z"
-  },
-  {
-   "id": "media-player",
-   "version": "1.2.28",
-   "size": 40912896,
-   "sha256": "37f76757c7cb68a3547df3467a51352821f320c20d95ce864f8b5de0a704b4dd",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/media-player-1.2.28/MediaPlayerSetup-1.2.28.exe",
-   "reason": "قائمة ملفات التثبيت مش مطابقة — السيتاب اتبنى من شجرة 1.2.26 وقايمة التثبيت قديمة، فالتسطيب بيفشل برسالة «ملفات التثبيت ناقصة» والمجلد بيتعمل فاضي.",
-   "published_at": "2026-12-24T11:34:00Z"
-  }
- ]
+  "schema": 1,
+  "updated": "2026-12-31T22:42:04Z",
+  "apps": [
+    {
+      "id": "al-rawi",
+      "version": "0.2.65",
+      "sha256": "31a6f2792cb04b8e21800897eff29180b5fac8b83cdcaa507bd0a8cc52297476",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.65/Al-Rawi-Setup-0.2.65.exe",
+      "manifest": "al-rawi/latest.json",
+      "size": 6050775
+    },
+    {
+      "id": "channel-updater",
+      "version": "1.0.28",
+      "sha256": "6d0c76777c883c493b9873804b9790a1eb9c944bd1297e78118d103cb067177a",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/channel-updater-1.0.28/ChannelUpdaterSetup-1.0.28.exe",
+      "manifest": "channel-updater/version.txt",
+      "size": 182272
+    },
+    {
+      "id": "contacts-cleaner",
+      "version": "1.0.83",
+      "sha256": "60599cb2132167c9d6e3a2e4d59f3b6da876d7fd6a38b860771ed3ab41c38f95",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/contacts-cleaner-1.0.83/ContactsCleanerSetup-1.0.83.exe",
+      "manifest": "contacts-cleaner/version.txt",
+      "size": 291814
+    },
+    {
+      "id": "download-manager",
+      "version": "1.0.54",
+      "sha256": "0c2bbf1f02b28d9d2e74e04ea1df7b9c808454de42878b183345c8f86f25f0c1",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.54/DownloadManagerSetup-1.0.54.exe",
+      "manifest": "download-manager/latest.json",
+      "size": 980853
+    },
+    {
+      "id": "driver-manager",
+      "version": "1.0.29",
+      "sha256": "51f378611459ce7efa6e1a03d5a5909fc575ed4fb1d3d8eeb017cd799dbd7580",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/driver-manager-1.0.29/DriverManagerSetup-1.0.29.exe",
+      "manifest": "driver-doctor-version.json",
+      "size": 219682
+    },
+    {
+      "id": "iphone-companion",
+      "version": "1.5.0",
+      "sha256": "33053dfce9c262abc7562fec0a56be41160871839634fc30cfcca5bc43185470",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/iphone-companion-1.5.0/iPhoneCompanion-Setup-1.5.0.exe",
+      "manifest": "iphone-companion/latest.json",
+      "size": 6415394
+    },
+    {
+      "id": "iso-customizer",
+      "version": "1.2.58",
+      "sha256": "4bd1ca413fb7c4a1eaa5dc606febd856970541a1359c5535183912d03fea78e3",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/iso-customizer-1.2.58/ISOCustomizer-Setup-1.2.58.exe",
+      "manifest": "ISOCustomizer-version.txt",
+      "size": 356516
+    },
+    {
+      "id": "knowledge-quest",
+      "version": "1.0.40",
+      "sha256": "04c9ce37626ddad48e92e3a69190efd7dd9a435f784039be672d06efa23291fb",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/knowledge-quest-1.0.40/KnowledgeQuestSetup-1.0.40.exe",
+      "manifest": "knowledgequest-version.txt",
+      "size": 509487
+    },
+    {
+      "id": "media-player",
+      "version": "1.2.53",
+      "sha256": "39a6bf539303cc29acd0e8534331db08cbe2128e6a77dd550e15c70b2a2090f5",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/media-player-1.2.53/MultimediaPlayer-Setup-1.2.53.exe",
+      "manifest": "media-player.json",
+      "size": 41290752
+    },
+    {
+      "id": "orthodox-quiz",
+      "version": "1.8.29",
+      "sha256": "27e26ad233b4b987ace798f2508a847c987c7fcfb833ec94a29af8292e4d217d",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-1.8.29/OrthodoxQuizSetup-1.8.29.exe",
+      "manifest": "orthodox-quiz-version.txt",
+      "size": 705491
+    },
+    {
+      "id": "orthodox-quiz-pk",
+      "version": "1.0.23",
+      "sha256": "15ed0c1153aaa4aeaa3c28caae33954a52b361e42813ae6d8dd8802879fd99b1",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-pk-1.0.23/OrthodoxQuizPKSetup-1.0.23.exe",
+      "manifest": "orthodox-quiz-pk-version.txt",
+      "size": 542923
+    },
+    {
+      "id": "pc-speed-up",
+      "version": "1.0.20",
+      "sha256": "43cfa7bd230fa5d66cc541b9e980bf64abe09866d77387c0b08b2adba96bf435",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/pc-speed-up-1.0.20/PCSpeedUp-Setup-1.0.20.exe",
+      "manifest": "pc-speed-up-version.txt",
+      "size": 169984
+    },
+    {
+      "id": "sapi5-voice-repair",
+      "version": "1.0.4",
+      "sha256": "51f794e5cf611da2d8ba0b1c8caf271018c4485422646b64750d95ca7a641e1f",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sapi5-voice-repair-1.0.4/Sapi5VoiceRepair-1.0.4.exe",
+      "manifest": "sapi5-voice-repair/latest.json",
+      "size": 157154
+    },
+    {
+      "id": "text-editor",
+      "version": "1.16.23",
+      "sha256": "37c40420f1045cc4e1285547cc91ba855794b9e229f119f68234bd620cb23417",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/text-editor-1.16.23/TextEditor-Setup-1.16.23.exe",
+      "manifest": "TextEditor-version.txt",
+      "size": 4548018
+    },
+    {
+      "id": "usb-doctor",
+      "version": "1.4.43",
+      "sha256": "a3e0a61217223a4047894e2ce14ebb1d1a9ff9ea617b4a45e16d778dd82732c8",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/disk-doctor-1.4.43/DiskDoctor-Setup-1.4.43.exe",
+      "manifest": "usb-doctor-version.txt",
+      "size": 251904
+    },
+    {
+      "id": "virus-scanner",
+      "version": "1.3.27",
+      "sha256": "77009388c1ecaef3e7b731f31e7ea6c00be9be590d831ab8053e73afd55582dd",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/virus-scanner-1.3.27/ActiveAntivirusSetup-1.3.27.exe",
+      "manifest": "virus-scanner/latest.json",
+      "size": 22805504
+    },
+    {
+      "id": "vision-assistant",
+      "version": "1.7.7",
+      "sha256": "2838fc9f6c53d88f9c8a435415ab4a3b4265040c84363e021d4873a83c8af06c",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.7/VisionAssistant-1.7.7.apk",
+      "manifest": "vision-assistant.json",
+      "size": 138191
+    },
+    {
+      "id": "vision-assistant-jieshuo",
+      "version": "1.3.6",
+      "sha256": "9a8f2e09b95101853948cb43d2d3f083381156481a068f41621b4d6dedaeade4",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-jieshuo-1.3.6/VisionAssistant-JieShuo-1.3.6.ppk",
+      "manifest": "vision-assistant-jieshuo.json",
+      "size": 12214
+    },
+    {
+      "id": "windows-cleaner",
+      "version": "0.9.73",
+      "sha256": "fe2a98ee436a2a6d56b5b0255331b12d89d777ddf0aa03ca30b561bbad9b3b66",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/windows-cleaner-0.9.73/WindowsCleanerSetup-0.9.73.exe",
+      "manifest": "windows-cleaner-version.txt",
+      "size": 339999
+    },
+    {
+      "id": "youtube-tools",
+      "version": "2.2.30",
+      "sha256": "0501d7abd7a921ed4f9b7476d86a064b063a4a136196249e5a6630dfb812f7a6",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.30/YouTubeToolsSetup-2.2.30.exe",
+      "manifest": "youtube-tools/latest.json",
+      "size": 25953626
+    },
+    {
+      "id": "sawai",
+      "version": "1.10",
+      "sha256": "a726da4416514fac8dd02d888503c859be750855a0e91edabc089022be04e2a2",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-1.10/Al-Sawai-Setup-1.10.exe",
+      "manifest": "sawai-version.json",
+      "size": 308224
+    },
+    {
+      "id": "window-reader",
+      "version": "1.0.4",
+      "sha256": "9af61614f3c4a147bb8b0ccd9b93d3de3b39d6d95406b107ad23efb1d50d2aa9",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/window-reader-1.0.4/WindowReader-Setup-1.0.4.exe",
+      "manifest": "window-reader-version.txt",
+      "size": 583479
+    },
+    {
+      "id": "orthodox-quiz-pk-android",
+      "version": "1.0.6",
+      "sha256": "1ce3d45dce69ce45791195ffc1a4ab3bbfd1532ccb11374a9830524c88a3d54d",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-pk-android-1.0.6/OrthodoxQuizPK-Android-1.0.6.apk",
+      "manifest": "orthodox-quiz-pk-android-version.txt",
+      "size": 262845
+    }
+  ],
+  "published_broken": [
+    {
+      "id": "contacts-cleaner",
+      "version": "1.0.40",
+      "size": 254871,
+      "sha256": "7b4a7304e9e6727189a3f3ba939b0b595a20eb4c2940e67aab89828c59a50073",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/contacts-cleaner-1.0.40/ContactsCleanerSetup-1.0.40.exe",
+      "reason": "السيتاب بيقارن حجم البرنامج على الديسك (192,512) برقم ثابت قديم (192000) فبيرفض نفسه ويوقف التسطيب. البرنامج نفسه سليم؛ العيب في السيتاب.",
+      "published_at": "2026-12-24T11:28:08Z"
+    },
+    {
+      "id": "iso-customizer",
+      "version": "1.2.15",
+      "size": 713915,
+      "sha256": "04ac6458bb136106e96cbc8f2e37c8925c119d570a45d96eec47b1919488afb1",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.15/ISOCustomizerSetup-1.2.15.exe",
+      "reason": "R-69: اسم عنصر «حجم الخط» ثابت ومش بيقول الحجم الحالي. بوابة 119 لقتها بعد ما 1.2.15 اتنشرت؛ 1.2.16 بتصلّحها.",
+      "published_at": "2026-12-24T11:42:02Z"
+    },
+    {
+      "id": "iso-customizer",
+      "version": "1.2.16",
+      "size": 703427,
+      "sha256": "b0bcdb3bfd3aac94a14f09d613a0291415dc06420ed11cb208d784b2a244e8d2",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/isocustomizer-1.2.16/ISOCustomizerSetup-1.2.16.exe",
+      "reason": "Uninstall.exe /S بيرجع rc=0 ومابيشيلش حاجة: الفولدر والاختصارات والسجل كله فاضل. اتصلحت في 1.2.17.",
+      "published_at": "2026-12-24T11:44:56Z"
+    },
+    {
+      "id": "media-player",
+      "version": "1.2.28",
+      "size": 40912896,
+      "sha256": "37f76757c7cb68a3547df3467a51352821f320c20d95ce864f8b5de0a704b4dd",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/media-player-1.2.28/MediaPlayerSetup-1.2.28.exe",
+      "reason": "قائمة ملفات التثبيت مش مطابقة — السيتاب اتبنى من شجرة 1.2.26 وقايمة التثبيت قديمة، فالتسطيب بيفشل برسالة «ملفات التثبيت ناقصة» والمجلد بيتعمل فاضي.",
+      "published_at": "2026-12-24T11:34:00Z"
+    }
+  ]
 }
