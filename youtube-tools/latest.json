@@ -1,7 +1,7 @@
 {
- "version": "2.2.15",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.15/YouTubeToolsSetup-2.2.15.exe",
- "sha256": "1f0c2bbc7422734010b6f24a6dc71ba7022a76a79fbd6dee6217b176402f3240",
- "notesAr": "- السيتاب مابقاش يسألك عن اللغة: بيفتح عربي من أول شاشة، ولو عايز إنجليزي بتغيّرها من جوه البرنامج بـAlt+L.\n- كل صناديق الأسئلة بقت من البرنامج نفسه مش من ويندوز: أزرارها عربية، واسم كل زرار فيه اختصاره، وبتتبع الوضع الغامق وحجم الخط اللي إنت مختاره.\n- صندوق التحديث بقى يقولك النسختين بالأرقام: النسخة اللي هتتنزّل والنسخة اللي إنت عليها دلوقتي. والافتراضي «لأ»، فدوسة Enter بالغلط مابتنزّلش حاجة.\n- الإزالة بتسألك الأول: تحب تشيل قائمتك وإعداداتك مع البرنامج؟ الافتراضي «نعم». والإزالة الصامتة بتشيل كل حاجة من غير ما تسأل. وبقت تخلّص فعلًا وتشيل المجلد، بدل ما تخرج وتقول تمّ والمجلد لسه مكانه.",
- "notesEn": "- The setup no longer asks you to pick a language. It opens in Arabic from the first screen, and you can switch to English inside the program with Alt+L.\n- Every question is the program's own window now, not a Windows box: Arabic buttons, each with its shortcut in the name, and it follows your dark mode and text size.\n- The update box tells you both versions by number: the one about to be installed and the one you are on now. The default is No, so a stray Enter installs nothing.\n- Removing the program asks first whether to take your list and settings with it (the default is yes), and a silent removal takes everything without asking. It also finishes the job and removes the folder, instead of exiting as if done while the folder is still there."
+ "version": "2.2.20",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.20/YouTubeToolsSetup-2.2.20.exe",
+ "sha256": "f60794513537ed32f963ab988f9c0cb542d6dad72c92f6fb54a0e10e9d2ad6c7",
+ "notesAr": "- تقرير الإزالة بقى بيتكتب من القرص بعد المسح: بيقول النتيجة، والإعدادات، وأسماء أي حاجة فضلت مكانها.",
+ "notesEn": "- The removal report is now written from disk after the uninstall: it says the result, the settings, and the names of anything left behind."
 }
