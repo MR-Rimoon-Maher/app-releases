@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-31T10:22:59Z",
+ "updated": "2026-12-31T10:23:07Z",
  "apps": [
   {
    "id": "al-rawi",
@@ -177,6 +177,14 @@
    "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/window-reader-1.0.4/WindowReader-Setup-1.0.4.exe",
    "manifest": "window-reader-version.txt",
    "size": 583479
+  },
+  {
+   "id": "orthodox-quiz-pk-android",
+   "version": "1.0.5",
+   "sha256": "4cdd4f7ac14dd7d0dc9efee61917e07b667db1880479930171951223ca3f066b",
+   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-pk-android-1.0.5/OrthodoxQuizPK-Android-1.0.5.apk",
+   "manifest": "orthodox-quiz-pk-android-version.txt",
+   "size": 262821
   }
  ],
  "published_broken": [
