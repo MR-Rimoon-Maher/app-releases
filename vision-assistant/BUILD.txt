@@ -2,20 +2,21 @@ Vision Assistant (Android) - source in the repository
 =====================================================
 
 VERSION IN THIS FOLDER
-  versionName 1.7.6
-  versionCode 18
+  versionName 1.7.7
+  versionCode 19
   applicationId com.visionassistant.app
 
 PUBLISHED ARTEFACT THIS SOURCE BUILDS
-  VisionAssistant-1.7.6.apk
-    135,459 bytes
-    sha256 041245cf356a6083fe88d261e8ed5d20b27d7694f20c176b847a835068c03a91
-    https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.6/VisionAssistant-1.7.6.apk
+  VisionAssistant-1.7.7.apk
+    138,191 bytes
+    sha256 2838fc9f6c53d88f9c8a435415ab4a3b4265040c84363e021d4873a83c8af06c
+    https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.7/VisionAssistant-1.7.7.apk
   Signer certificate SHA-256
     6C:EF:77:29:31:F4:DE:96:84:0C:47:EC:86:3B:E3:CB:73:63:65:FD:2F:44:B0:50:CC:7F:58:CC:3B:47:5F:09
 
 WHAT IS IN THIS FOLDER
   DECLARED-KEYS.txt                            every key and id a check needs, written out
+  app/src/main/assets/README-AR.txt, README-EN.txt   the two readmes, inside the APK
   app/src/main/java/com/visionassistant/app/   MainActivity (the launcher: status, the enable button,
       the More menu), SettingsActivity (settings, text size, first-run choosers), HelpActivity,
       FontScale (the text size), VisionSplit (the two fields: the text in the picture and the
