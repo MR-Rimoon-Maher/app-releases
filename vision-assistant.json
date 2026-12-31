@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "1.7.1",
-  "apkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.1/VisionAssistant-1.7.1.apk",
-  "sha256": "31f8eacca4319cc9dceae975bad41d1e227a236a8545ff842312ad28cab837b1",
-  "notesAr": "1.7.1: التطبيق بقى بيفتح على الشاشة الرئيسية بلغتك اللي اخترتها قبل كده، من غير أي سؤال لغة عند الفتح. تغيير اللغة في الإعدادات من زرار «تغيير اللغة».",
-  "notesEn": "1.7.1: the app opens straight on the main screen in the language you chose before, with no language question at launch. Changing the language is in the settings, with the Switch language button."
+  "versionCode": 14,
+  "versionName": "1.7.2",
+  "apkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.2/VisionAssistant-1.7.2.apk",
+  "sha256": "5743a30af6495560bbf7f1912cbe58691cb35c021c2ca0000ab95d6213bfe46c",
+  "notesAr": "1.7.2: فحص التحديث بقى بيتأكد إنه بيقرأ آخر نسخة من السيرفر مش نسخة قديمة متخزنة، فمش هيقول «مفيش تحديث» وهو فيه تحديث. ومفيش تغيير في الشاشات.",
+  "notesEn": "1.7.2: the update check now makes sure it reads the latest copy from the server instead of a cached old one, so it will not say there is no update when there is one. Nothing on the screens changed."
 }
