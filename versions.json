@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-31T17:47:36Z",
+ "updated": "2026-12-31T17:48:30Z",
  "apps": [
   {
    "id": "al-rawi",
@@ -156,11 +156,11 @@
   },
   {
    "id": "youtube-tools",
-   "version": "2.2.29",
-   "sha256": "514fcf8363470c617c207cf47645aa9fbc822e129624b557a9d986a8166c3b13",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.29/YouTubeToolsSetup-2.2.29.exe",
+   "version": "2.2.30",
+   "sha256": "0501d7abd7a921ed4f9b7476d86a064b063a4a136196249e5a6630dfb812f7a6",
+   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.30/YouTubeToolsSetup-2.2.30.exe",
    "manifest": "youtube-tools/latest.json",
-   "size": 25953117
+   "size": 25953626
   },
   {
    "id": "sawai",
