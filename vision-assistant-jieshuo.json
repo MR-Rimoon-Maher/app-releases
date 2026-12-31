@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "1.3.6",
-  "sha256": "9a8f2e09b95101853948cb43d2d3f083381156481a068f41621b4d6dedaeade4",
-  "notesAr": "1.3.6: نفس التغيير زي الأندرويد: خانة للنص اللي في الصورة وخانة لوصف الصورة، وزرارين بس: «موافق» ينسخ النص وبعده الوصف، و«إلغاء» يقفل. ولو مفيش نص بتقول «مفيش نص في الصورة» بصوت واضح.",
-  "notesEn": "1.3.6: the same change as the app: one field for the text inside the picture and one for the description of the picture, and two buttons only: OK copies the text and then the description, Cancel closes. When there is no text it says so out loud.",
-  "ppkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-jieshuo-1.3.6/VisionAssistant-JieShuo-1.3.6.ppk"
+  "ppkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-jieshuo-1.3.7/VisionAssistant-JieShuo-1.3.7.ppk",
+  "versionCode": 13,
+  "versionName": "1.3.7",
+  "sha256": "91af7eb1a939d66358ebe051ca0d8f61b51c7068d54b192338607118756064fe",
+  "notesAr": "1.3.7: الإضافة بقت تتأكد من بصمة ملف التحديث (sha256) قبل ما تستورده، ولو مش مطابقة بتمسح الملف ومستوردش وتقول إن التحديث مش سليم. ولو المانيفست مالوش بصمة بت refuse كمان.",
+  "notesEn": "1.3.7: the add-on now checks the SHA-256 of the update file against the manifest before importing it; a mismatch deletes the file, imports nothing and says the update is not sound. A manifest with no fingerprint is refused too."
 }
