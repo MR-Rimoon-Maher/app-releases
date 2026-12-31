@@ -115,7 +115,7 @@
     <string name="desc_check_update">Check for updates. Checks whether a new version exists and tells you.</string>
     <string name="desc_switch_lang">Switch language. Opens the screen to choose Arabic or English.</string>
     <string name="desc_test_voice">Test the voice. Reads a short sentence at the speech speed you chose.</string>
-    <string name="whats_new_body">The settings moved into the More menu at the top, and the main screen is for the function only. There is a new help screen with what the app does, the shortcuts and how to report a problem. The update box now names both the new version and the one you are on.</string>
+    <string name="whats_new_body">The app now has its own bigger and smaller text, in settings, with a Normal text size button that puts it back exactly as it was. The size is saved and stays after you close the app and open it again.</string>
     <string name="dev_line">If anything is wrong, call the developer on WhatsApp ‎+201228114668‎</string>
     <string name="btn_hub">Ayon Al-Taqnia page</string>
     <string name="btn_dev_wa">The developer WhatsApp number</string>
@@ -134,4 +134,12 @@
     <string name="help_report_body">If something goes wrong, message the developer on WhatsApp ‎+201228114668‎ and say what you were doing, what happened, and the version from About. If you would rather write than talk, use the feedback form.</string>
     <string name="desc_more">More. Opens a menu with settings, help and check for updates.</string>
     <string name="menu_spoken">More: %1$s, %2$s, %3$s</string>
+    <string name="font_scale_header">Text size</string>
+    <string name="font_scale_status">Current text size: %1$s percent</string>
+    <string name="btn_font_up">Bigger text</string>
+    <string name="btn_font_down">Smaller text</string>
+    <string name="btn_font_reset">Normal text size</string>
+    <string name="desc_font_up">Bigger text. Makes all the text in the app one step larger.</string>
+    <string name="desc_font_down">Smaller text. Makes all the text in the app one step smaller.</string>
+    <string name="desc_font_reset">Normal text size. Puts all the text in the app back to the normal size exactly.</string>
 </resources>

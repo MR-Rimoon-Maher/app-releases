@@ -45,6 +45,8 @@ public class SettingsActivity extends BaseActivity {
     private CheckBox toggleNotif;
     private CheckBox toggleDark;
     private SeekBar rate;
+    private TextView fontScaleStatus;
+    private static boolean announceScale;
     private TtsSpeaker tts;
 
     @Override
@@ -69,6 +71,15 @@ public class SettingsActivity extends BaseActivity {
         toggleVolume.setChecked(Prefs.volume(this));
         toggleDark.setChecked(Prefs.dark(this));
         rate.setProgress(Math.round(Prefs.rate(this) * 10) - 5);
+
+        fontScaleStatus = findViewById(R.id.fontScaleStatus);
+        findViewById(R.id.btnFontUp).setOnClickListener(v -> changeFont(FontScale.up(Prefs.fontScale(this))));
+        findViewById(R.id.btnFontDown).setOnClickListener(v -> changeFont(FontScale.down(Prefs.fontScale(this))));
+        findViewById(R.id.btnFontReset).setOnClickListener(v -> changeFont(FontScale.DEFAULT));
+        describe(R.id.btnFontUp, R.string.desc_font_up);
+        describe(R.id.btnFontDown, R.string.desc_font_down);
+        describe(R.id.btnFontReset, R.string.desc_font_reset);
+        updateFontStatus();
 
         findViewById(R.id.btnSaveKey).setOnClickListener(v -> {
             String k = apiKey.getText().toString().trim();
@@ -161,6 +172,19 @@ public class SettingsActivity extends BaseActivity {
             guidePending = true;
             showTriggerChooser(true);
         }
+    }
+
+    /** The one place the text size changes. The reset button writes the exact normal size. */
+    private void changeFont(float value) {
+        Prefs.setFontScale(this, value);
+        announceScale = true;
+        recreate();
+    }
+
+    private void updateFontStatus() {
+        if (fontScaleStatus == null) return;
+        fontScaleStatus.setText(getString(R.string.font_scale_status,
+                String.valueOf(FontScale.percent(Prefs.fontScale(this)))));
     }
 
     private void describe(int id, int textRes) {
@@ -402,6 +426,14 @@ public class SettingsActivity extends BaseActivity {
     @Override
     protected void onResume() {
         super.onResume();
+        updateFontStatus();
+        if (announceScale) {
+            announceScale = false;
+            String spoken = getString(R.string.font_scale_status,
+                    String.valueOf(FontScale.percent(Prefs.fontScale(this))));
+            fontScaleStatus.announceForAccessibility(spoken);
+            tts.speak(spoken);
+        }
         updateServiceUi();
         if (!guidePending) maybeShowGuide();
         if ("google".equals(Prefs.mode(this))

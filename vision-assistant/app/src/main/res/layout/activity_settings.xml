@@ -7,6 +7,22 @@
             android:text="@string/settings_title" android:textSize="26sp" android:textStyle="bold"
             android:minHeight="48dp" android:gravity="center_vertical"
             android:layout_marginBottom="16dp" android:focusable="true" />
+        <TextView android:id="@+id/fontScaleHeader" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/font_scale_header" android:textSize="22sp" android:textStyle="bold"
+            android:minHeight="48dp" android:gravity="center_vertical"
+            android:layout_marginBottom="8dp" android:focusable="true" />
+        <TextView android:id="@+id/fontScaleStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="20sp" android:textStyle="bold" android:minHeight="48dp"
+            android:gravity="center_vertical" android:layout_marginBottom="8dp" android:focusable="true" />
+        <Button android:id="@+id/btnFontUp" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/btn_font_up" android:textSize="20sp" android:minHeight="64dp"
+            android:layout_marginBottom="8dp" />
+        <Button android:id="@+id/btnFontDown" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/btn_font_down" android:textSize="20sp" android:minHeight="64dp"
+            android:layout_marginBottom="8dp" />
+        <Button android:id="@+id/btnFontReset" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/btn_font_reset" android:textSize="20sp" android:minHeight="64dp"
+            android:layout_marginBottom="20dp" />
         <TextView android:id="@+id/serviceMode" android:layout_width="match_parent" android:layout_height="wrap_content"
             android:textSize="20sp" android:textStyle="bold" android:minHeight="48dp"
             android:gravity="center_vertical" android:layout_marginBottom="8dp" android:focusable="true" />

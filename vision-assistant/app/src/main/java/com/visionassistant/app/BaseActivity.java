@@ -15,6 +15,8 @@ public abstract class BaseActivity extends Activity {
         Configuration cfg = new Configuration(base.getResources().getConfiguration());
         cfg.setLocale(loc);
         cfg.setLayoutDirection(loc);
+        // Rimoon's rule, Dec 31: the app has its own text size, saved between launches.
+        cfg.fontScale = FontScale.clamp(Prefs.fontScale(base));
         super.attachBaseContext(base.createConfigurationContext(cfg));
     }
 

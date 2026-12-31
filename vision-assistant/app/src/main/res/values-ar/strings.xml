@@ -115,7 +115,7 @@
     <string name="desc_check_update">البحث عن تحديث. بيتأكد من وجود نسخة جديدة ويقولك لو فيه.</string>
     <string name="desc_switch_lang">تغيير اللغة. بيفتح شاشة اختيار اللغة العربية أو الإنجليزية.</string>
     <string name="desc_test_voice">تجربة الصوت. بيقرأ جملة قصيرة بسرعة الكلام اللي اخترتها.</string>
-    <string name="whats_new_body">الإعدادات بقت جوه قائمة «المزيد» اللي فوق، والشاشة الرئيسية بقت للوظيفة بس. وفيه شاشة مساعدة جديدة فيها البرنامج بيعمل إيه، والاختصارات، وإزاي تبلّغ عن مشكلة. وصندوق التحديث بقى يقولك النسخة الجديدة والنسخة اللي إنت عليها.</string>
+    <string name="whats_new_body">بقى فيه تكبير وتصغير لخط التطبيق كله من الإعدادات، وزرار «حجم الخط الطبيعي» بيرجّع الحجم بالظبط زي ما كان. والحجم بيتحفظ ويفضل بعد ما تقفل التطبيق وتفتحه تاني.</string>
     <string name="dev_line">لو في أي مشكلة كلم المطور على واتساب ‎+201228114668‎</string>
     <string name="btn_hub">صفحة عيون التقنية</string>
     <string name="btn_dev_wa">رقم المطور على واتساب</string>
@@ -134,4 +134,12 @@
     <string name="help_report_body">لو حصلت مشكلة، كلّم المطور على واتساب ‎+201228114668‎ وقول: إيه اللي كنت بتعمله، وإيه اللي حصل، وإصدار البرنامج اللي في «عن البرنامج». ولو تحب تكتب بدل ما تتكلم، استخدم نموذج الملاحظات.</string>
     <string name="desc_more">المزيد. بيفتح قائمة فيها الإعدادات والمساعدة والبحث عن تحديث.</string>
     <string name="menu_spoken">المزيد: %1$s، %2$s، %3$s</string>
+    <string name="font_scale_header">حجم الخط</string>
+    <string name="font_scale_status">حجم الخط الحالي: %1$s بالميّة</string>
+    <string name="btn_font_up">تكبير الخط</string>
+    <string name="btn_font_down">تصغير الخط</string>
+    <string name="btn_font_reset">حجم الخط الطبيعي</string>
+    <string name="desc_font_up">تكبير الخط. بيكبّر خط التطبيق كله درجة واحدة.</string>
+    <string name="desc_font_down">تصغير الخط. بيصغّر خط التطبيق كله درجة واحدة.</string>
+    <string name="desc_font_reset">حجم الخط الطبيعي. بيرجّع خط التطبيق للحجم الطبيعي بالظبط.</string>
 </resources>

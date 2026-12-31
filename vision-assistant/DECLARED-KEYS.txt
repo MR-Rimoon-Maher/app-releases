@@ -1,0 +1,38 @@
+Vision Assistant - keys declared in the source
+==============================================
+A check cannot measure something the source does not declare. Everything a check
+needs to find is listed here, and each one also appears with the same name in the
+code.
+
+TEXT SIZE (added in 1.7.4)
+  code           app/src/main/java/com/visionassistant/app/FontScale.java
+  preference key "font_scale", a float in SharedPreferences file "va_prefs"
+  default        1.0f   (100 percent, the normal size)
+  smallest       0.8f   (80 percent)
+  largest        2.0f   (200 percent)
+  step           0.1f   (10 percent per press)
+  where it is applied   BaseActivity.attachBaseContext sets Configuration.fontScale,
+                        so every screen and every dialog of the app follows it
+  reset         btnFontReset writes FontScale.DEFAULT exactly (1.0f), not a step towards it
+  saved         SharedPreferences, so it stays after the app is closed and opened again
+  view ids      btnFontUp, btnFontDown, btnFontReset, fontScaleStatus, fontScaleHeader
+  strings       font_scale_header, font_scale_status, btn_font_up, btn_font_down,
+                btn_font_reset, desc_font_up, desc_font_down, desc_font_reset
+  layout        app/src/main/res/layout/activity_settings.xml
+
+LANGUAGE
+  preference key "lang" ("ar" or "en") in "va_prefs"
+  chooser        LanguageChooserActivity, reachable from settings only, not the launcher
+
+SERVICE
+  preference key "mode" ("free" or "google") and "mode_chosen" in "va_prefs"
+  Google key     preference key "api_key"; model "model"
+  run method     preference keys "floating", "volume", "notif", "trigger_chosen"
+  overlay place  preference keys "ox", "oy"
+
+OTHER
+  dark mode      preference key "dark"
+  speech speed   preference key "rate"
+  last version seen  preference key "lastSeen"
+  update check   UpdateChecker.VERSION_URL (vision-assistant.json), no cache, ?v=<time>
+  free relay     FreeClient (address and app token ship inside every published APK)

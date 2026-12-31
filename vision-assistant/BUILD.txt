@@ -2,23 +2,25 @@ Vision Assistant (Android) - source in the repository
 =====================================================
 
 VERSION IN THIS FOLDER
-  versionName 1.7.3
-  versionCode 15
+  versionName 1.7.4
+  versionCode 16
   applicationId com.visionassistant.app
 
 PUBLISHED ARTEFACT THIS SOURCE BUILDS
-  VisionAssistant-1.7.3.apk
-    123,227 bytes
-    sha256 654b8f8c2100413fe9e3f1d84654c2677013e7fe1570c17f88da135a0eea731d
-    https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.3/VisionAssistant-1.7.3.apk
+  VisionAssistant-1.7.4.apk
+    127,515 bytes
+    sha256 4dbca644550f5980e08b7886976508c1cbd22df8e3494b809416ca1e29b3ae21
+    https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.4/VisionAssistant-1.7.4.apk
   Signer certificate SHA-256
     6C:EF:77:29:31:F4:DE:96:84:0C:47:EC:86:3B:E3:CB:73:63:65:FD:2F:44:B0:50:CC:7F:58:CC:3B:47:5F:09
 
 WHAT IS IN THIS FOLDER
+  DECLARED-KEYS.txt                            every key and id a check needs, written out
   app/src/main/java/com/visionassistant/app/   MainActivity (the launcher: status, the enable button,
-      the More menu), SettingsActivity (the settings and the first-run choosers), HelpActivity (what the
-      app does, the shortcuts, how to report a problem), CaptureService, FreeClient, GeminiClient,
-      UpdateChecker, UpdateUi, TtsSpeaker, Prefs, ResultActivity, tile, receivers
+      the More menu), SettingsActivity (the settings, the text size and the first-run choosers),
+      HelpActivity (what the app does, the shortcuts, how to report a problem), FontScale (the text
+      size: key, default, bounds, step), CaptureService, FreeClient, GeminiClient, UpdateChecker,
+      UpdateUi, TtsSpeaker, Prefs, ResultActivity, tile, receivers
   app/src/main/res/                            Arabic and English strings, layouts, themes, icons
   app/src/main/AndroidManifest.xml             MainActivity is the LAUNCHER; the language chooser,
                                                settings and help are not exported

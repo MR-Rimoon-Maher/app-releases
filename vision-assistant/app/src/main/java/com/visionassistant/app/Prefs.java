@@ -33,6 +33,8 @@ public class Prefs {
     public static void setLastSeenVersion(Context c, int v) { p(c).edit().putInt("lastSeen", v).apply(); }
     public static String email(Context c) { return p(c).getString("email", ""); }
     public static void setEmail(Context c, String v) { p(c).edit().putString("email", v.trim()).apply(); }
+    public static float fontScale(Context c) { return p(c).getFloat(FontScale.PREF_KEY, FontScale.DEFAULT); }
+    public static void setFontScale(Context c, float v) { p(c).edit().putFloat(FontScale.PREF_KEY, FontScale.clamp(v)).apply(); }
     public static int overlayX(Context c) { return p(c).getInt("ox", -1); }
     public static int overlayY(Context c) { return p(c).getInt("oy", -1); }
     public static void setOverlayPos(Context c, int x, int y) { p(c).edit().putInt("ox", x).putInt("oy", y).apply(); }
