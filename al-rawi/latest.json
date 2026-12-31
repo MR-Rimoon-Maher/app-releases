@@ -1,15 +1,29 @@
 {
  "version": "0.2.50",
  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.50/Al-Rawi-Setup-0.2.50.exe",
- "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.47/Al-Rawi-Setup-0.2.47.exe",
+ "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.50/Al-Rawi-Setup-0.2.50.exe",
  "sha256": "d1b618d480584d929310e53cfec863ff11dcf4eaef25749641f34183e2916c43",
- "sha256_win": "83d826bc3cdb6137fd090f321487b1373929c3329385e81ea8ecab4cfd4bf61d",
+ "sha256_win": "d1b618d480584d929310e53cfec863ff11dcf4eaef25749641f34183e2916c43",
  "size": 5672148,
- "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.37/Rawi-0.2.37.apk",
- "sha256_android": "18f418174770ed38c57fe2ac66aff8772fd3da51f55645156a2c7927f58d6f54",
- "size_android": 6683688,
+ "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-android-0.2.40/Rawi-0.2.40.apk",
+ "sha256_android": "9992405ff582dbccb14b653cab4a433768cbb2864bd3ca15725b2214f922f3af",
+ "size_android": 8043560,
  "notes": {
-  "ar": "- أيقونة البرنامج بقت على السيتاب والبرنامج والاختصار وجنب الاسم في شريط العنوان.\n- سطر إزالة صامت في ويندوز، فبرامج إزالة البرامج بقت تشيله من غير أسئلة.\n- السيتاب أصغر شوية بنفس المحتوى.\n- الحلقة ١٩ من «كوارث فريق التحريات» جوه النسخة.\n- رأيك يهمنا: من الاستمارة tally.so/r/X5DEjg أو واتساب ‎+201228114668.",
-  "en": "- The app icon is now on the setup, the program, the shortcut and beside the name in the title bar.\n- A silent uninstall entry in Windows, so uninstaller tools can remove it without questions.\n- A slightly smaller setup with the same content.\n- Episode 19 of «كوارث فريق التحريات» is included.\n- Your opinion matters: tally.so/r/X5DEjg or WhatsApp +201228114668."
+  "ar": [
+   "المزيل بقى بيمسح الاختصارات بمسارها الحقيقي: السيتاب بيكتب المسار اللي عمله في ملف shortcuts.txt جوه مجلد البرنامج، والمزيل بيمسح من الملف ده. قبل كده كان بيستخدم $DESKTOP و$SMPROGRAMS وهو مرفوع الصلاحية، يعني كان بيدوّر في بروفايل المسؤول والاختصار بيفضل مكانه.",
+   "المزيل بيسجّل السياق اللي اشتغل بيه (context=current) قبل ما يقرا مجلدات المستخدم، فلو حد شاف ملف نتيجة غلط، الملف نفسه هيقول السياق اللي جابه.",
+   "اختبار «البرنامج شغال» بقى بكود خروج find بدل ما يستنى ناتج tasklist يبقى فاضي. tasklist مابيرجعش فاضي أبدًا (فيه سطر INFO)، فالاختبار القديم كان بيستنى خمستاشر ثانية كل مرة على الفاضي.",
+   "المساعدة بتعلن Alt+Plus و Alt+Minus: زرار + وزرار - بيعملوا زي Alt+W و Alt+K، ومن لوحة الأرقام كمان.",
+   "الستَبّات القديمة خرجت من الشجرة، فالشجرة بقت سورس بس ومفيش فيها رقم إصدار تاني غير رقم النسخة اللي بتتبني.",
+   "مفيش تغيير في القراءة ولا في المحتوى: نفس الشاشات ونفس المفاتيح."
+  ],
+  "en": [
+   "The uninstaller deletes shortcuts by the path the setup actually made: the setup writes shortcuts.txt inside the program folder and the uninstaller deletes from that file. It used $DESKTOP and $SMPROGRAMS while running elevated, which is the administrator's profile, so the shortcut stayed where it was.",
+   "The uninstaller writes the shell context it ran with (context=current) before it reads the user's folders, so a result file from a wrong profile says which context produced it.",
+   "The \"is the program running\" test uses find's exit code instead of waiting for tasklist to come back empty. tasklist never comes back empty, it prints an INFO line, so the old test waited fifteen seconds every time for nothing.",
+   "The help screen declares Alt+Plus and Alt+Minus: the + and - keys do the same as Alt+W and Alt+K, on the number pad too.",
+   "Old setups are out of the tree, so the tree is source only and carries no version number other than the one being built.",
+   "Nothing changed in the reading or the content: the same screens, the same keys."
+  ]
  }
 }
