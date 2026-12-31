@@ -4,11 +4,11 @@
  "apps": [
   {
    "id": "al-rawi",
-   "version": "0.2.44",
-   "sha256": "c9d312a40bdc879399b5d8a7a3a904d129658340c3e2a1b86c514c47844e4cb3",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.44/Al-Rawi-Setup-0.2.44.exe",
+   "version": "0.2.45",
+   "sha256": "760db8848a7abde4c4cdd7692aefa36f57f75ef784cd6972d9181171a23705cb",
+   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.45/Al-Rawi-Setup-0.2.45.exe",
    "manifest": "al-rawi/latest.json",
-   "size": 5693691
+   "size": 5694418
   },
   {
    "id": "channel-updater",
