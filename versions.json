@@ -12,11 +12,11 @@
   },
   {
    "id": "channel-updater",
-   "version": "1.0.26",
-   "sha256": "1e8ff37599d61922e4d419ec0bf6c481b4b7c246270f45ba91eb6a1c90f47269",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/channel-updater-1.0.26/ChannelUpdaterSetup-1.0.26.exe",
+   "version": "1.0.27",
+   "sha256": "dbd164ceeb2b938fbb5a04faaff2f89f3547f9780be0e90578a45af4ad243148",
+   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/channel-updater-1.0.27/ChannelUpdaterSetup-1.0.27.exe",
    "manifest": "channel-updater/version.txt",
-   "size": 180736
+   "size": 182272
   },
   {
    "id": "contacts-cleaner",
