@@ -100,11 +100,11 @@
   },
   {
    "id": "sapi5-voice-repair",
-   "version": "1.0.3",
-   "sha256": "2d51d722004b9412412048d8c4583e86cab228428f2e33f10a71e6538d89212c",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sapi5-voice-repair-1.0.3/Sapi5VoiceRepair-1.0.3.exe",
+   "version": "1.0.4",
+   "sha256": "51f794e5cf611da2d8ba0b1c8caf271018c4485422646b64750d95ca7a641e1f",
+   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sapi5-voice-repair-1.0.4/Sapi5VoiceRepair-1.0.4.exe",
    "manifest": "sapi5-voice-repair/latest.json",
-   "size": 139389
+   "size": 157154
   },
   {
    "id": "text-editor",
