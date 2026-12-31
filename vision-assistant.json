@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "1.7.2",
-  "apkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.2/VisionAssistant-1.7.2.apk",
-  "sha256": "5743a30af6495560bbf7f1912cbe58691cb35c021c2ca0000ab95d6213bfe46c",
-  "notesAr": "1.7.2: فحص التحديث بقى بيتأكد إنه بيقرأ آخر نسخة من السيرفر مش نسخة قديمة متخزنة، فمش هيقول «مفيش تحديث» وهو فيه تحديث. ومفيش تغيير في الشاشات.",
-  "notesEn": "1.7.2: the update check now makes sure it reads the latest copy from the server instead of a cached old one, so it will not say there is no update when there is one. Nothing on the screens changed."
+  "versionCode": 15,
+  "versionName": "1.7.3",
+  "apkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.3/VisionAssistant-1.7.3.apk",
+  "sha256": "654b8f8c2100413fe9e3f1d84654c2677013e7fe1570c17f88da135a0eea731d",
+  "notesAr": "1.7.3: الإعدادات بقت جوه قائمة «المزيد» اللي فوق، والشاشة الرئيسية بقت للوظيفة بس. وفيه شاشة مساعدة جديدة فيها البرنامج بيعمل إيه، والاختصارات، وإزاي تبلّغ عن مشكلة. وصندوق التحديث بقى يقولك النسخة الجديدة والنسخة اللي إنت عليها.",
+  "notesEn": "1.7.3: the settings moved into the More menu at the top and the main screen is for the function only. New help screen with what the app does, the shortcuts and how to report a problem. The update box now names both the new version and the one you are on."
 }
