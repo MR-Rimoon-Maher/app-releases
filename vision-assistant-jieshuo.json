@@ -3,6 +3,6 @@
   "versionCode": 13,
   "versionName": "1.3.7",
   "sha256": "91af7eb1a939d66358ebe051ca0d8f61b51c7068d54b192338607118756064fe",
-  "notesAr": "1.3.7: الإضافة بقت تتأكد من بصمة ملف التحديث (sha256) قبل ما تستورده، ولو مش مطابقة بتمسح الملف ومستوردش وتقول إن التحديث مش سليم. ولو المانيفست مالوش بصمة بت refuse كمان.",
+  "notesAr": "1.3.7: الإضافة بقت تتأكد من بصمة ملف التحديث (sha256) قبل ما تستورده، ولو مش مطابقة بتمسح الملف ومستوردش وتقول إن التحديث مش سليم. ولو المانيفست مالوش بصمة بترفض كمان.",
   "notesEn": "1.3.7: the add-on now checks the SHA-256 of the update file against the manifest before importing it; a mismatch deletes the file, imports nothing and says the update is not sound. A manifest with no fingerprint is refused too."
 }
