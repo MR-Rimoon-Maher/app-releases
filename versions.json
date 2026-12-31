@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-31T11:39:58Z",
+ "updated": "2026-12-31T11:46:27Z",
  "apps": [
   {
    "id": "al-rawi",
@@ -12,11 +12,11 @@
   },
   {
    "id": "channel-updater",
-   "version": "1.0.22",
-   "sha256": "a686f3454cf83f687700b06492ddcb72f2f82b637d9320b180cb78680fef5d5c",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/channel-updater-1.0.22/ChannelUpdaterSetup-1.0.22.exe",
+   "version": "1.0.26",
+   "sha256": "1e8ff37599d61922e4d419ec0bf6c481b4b7c246270f45ba91eb6a1c90f47269",
+   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/channel-updater-1.0.26/ChannelUpdaterSetup-1.0.26.exe",
    "manifest": "channel-updater/version.txt",
-   "size": 180224
+   "size": 180736
   },
   {
    "id": "contacts-cleaner",
