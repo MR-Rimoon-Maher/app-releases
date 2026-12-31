@@ -1,15 +1,15 @@
 {
- "version": "0.2.44",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.44/Al-Rawi-Setup-0.2.44.exe",
- "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.44/Al-Rawi-Setup-0.2.44.exe",
- "sha256": "c9d312a40bdc879399b5d8a7a3a904d129658340c3e2a1b86c514c47844e4cb3",
- "sha256_win": "c9d312a40bdc879399b5d8a7a3a904d129658340c3e2a1b86c514c47844e4cb3",
- "size": 5693691,
+ "version": "0.2.45",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.45/Al-Rawi-Setup-0.2.45.exe",
+ "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.45/Al-Rawi-Setup-0.2.45.exe",
+ "sha256": "760db8848a7abde4c4cdd7692aefa36f57f75ef784cd6972d9181171a23705cb",
+ "sha256_win": "760db8848a7abde4c4cdd7692aefa36f57f75ef784cd6972d9181171a23705cb",
+ "size": 5694418,
  "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.37/Rawi-0.2.37.apk",
  "sha256_android": "18f418174770ed38c57fe2ac66aff8772fd3da51f55645156a2c7927f58d6f54",
  "size_android": 6683688,
  "notes": {
-  "ar": "- الوضع الغامق بقى هو الافتراضي في صفحة القراءة، ومعاه ترحيل مرة واحدة.\n- زرار تغيير الخلفية بقى يقول اسم الوضع اللي جاي فعلًا.\n- Alt+R بيبدأ الاستماع على طول وانت في صفحة القراءة.\n- لو محرك النطق مش موجود، السبب بقى مكتوب في speech.log.\n- الإزالة بتشيل ملفات البرنامج والروايات اللي نزّلها، وبسيب إعداداتك.\n- رأيك يهمنا: من الاستمارة tally.so/r/X5DEjg أو واتساب ‎+201228114668.",
-  "en": "- Dark mode is now the default on the reading page, with a one-time migration.\n- The background button now names the mode you are switching to.\n- Alt+R starts listening straight away in the reading view.\n- If the speech engine is missing, the reason is written in speech.log.\n- Uninstall removes the program's own files and the novels it downloaded, and keeps your settings.\n- Your opinion matters: tally.so/r/X5DEjg or WhatsApp +201228114668."
+  "ar": "- الإزالة الصامتة مابقتش تلمس ملفاتك: الروايات اللي نزّلتها وملف حالة المحتوى بيفضلوا مكانهم.\n- اللي بيتشال ملفات البرنامج نفسه بس.\n- ده تصحيح لـ0.2.44.\n- رأيك يهمنا: من الاستمارة tally.so/r/X5DEjg أو واتساب ‎+201228114668.",
+  "en": "- A silent uninstall no longer touches your files: the novels you downloaded and the content-state file stay where they are.\n- Only the program's own files are removed.\n- This corrects 0.2.44.\n- Your opinion matters: tally.so/r/X5DEjg or WhatsApp +201228114668."
  }
 }
