@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "1.7.0",
-  "apkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.0/VisionAssistant-1.7.0.apk",
-  "sha256": "75facc6e87fea732b46bc70ded6fc959b0402dc33b14572fef88771d23a50e0d",
-  "notesAr": "1.7.0: خدمة وصف الصور بقت على عنوان جديد مافيهوش أي اسم شخصي، والمفتاح اللي بيسافر مع الصورة اتغيّر. الوظيفة زي ما هي: لقطة، وصف بالصوت، والصورة مش بتتخزن.",
-  "notesEn": "1.7.0: the description service now uses a new address that carries no personal name, and the key that travels with the picture has been rotated. Everything works as before: a capture, a spoken description, and the picture is never stored."
+  "versionCode": 13,
+  "versionName": "1.7.1",
+  "apkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.1/VisionAssistant-1.7.1.apk",
+  "sha256": "31f8eacca4319cc9dceae975bad41d1e227a236a8545ff842312ad28cab837b1",
+  "notesAr": "1.7.1: التطبيق بقى بيفتح على الشاشة الرئيسية بلغتك اللي اخترتها قبل كده، من غير أي سؤال لغة عند الفتح. تغيير اللغة في الإعدادات من زرار «تغيير اللغة».",
+  "notesEn": "1.7.1: the app opens straight on the main screen in the language you chose before, with no language question at launch. Changing the language is in the settings, with the Switch language button."
 }
