@@ -1,4 +1,4 @@
 1.1.0
 cf18f5be15e77faacfd448a3fbad0ddbe8a54b6c5798eaefc727c56941e99a05
 https://github.com/MR-Rimoon-Maher/app-releases/releases/download/qanawati-android-1.1.0/Qanawati-Android-1.1.0.apk
-checks_android=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/checks/qanawati-1.1.0.txt
+checks_android=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/qanawati-android-1.1.0/check-qanawati-1.1.0.txt
