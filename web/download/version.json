@@ -1,0 +1,40 @@
+{
+ "version": "0.2.50",
+ "notes": {
+  "ar": [
+   "مسار الإزالة الصامت بقى مكتوب في الريجستري: «البرامج والميزات» كان فيه المسار العادي بس، فأي حد بيشيل البرنامج من غير ما حد قدامه ماكانش عنده طريق صامت. دلوقتي فيه QuietUninstallString جنبه.",
+   "السيتاب بقى يضغط البيانات أقوى (قاموس ٦٤ ميجا بدل ٣٢)، والحجم قلّ — والرقم مقاس مش تقديري.",
+   "أيقونة البرنامج موجودة في السيتاب والبرنامج والاختصار وشريط العنوان، وشريط العنوان مكتوب فيه «الراوي 0.2.47».",
+   "مفيش تغيير في القراءة ولا في المحتوى: نفس الشاشات ونفس المفاتيح."
+  ],
+  "en": [
+   "The silent uninstall path is in the registry now: «Programs and Features» carried only the interactive UninstallString, so removing the program unattended had no silent route. QuietUninstallString sits beside it.",
+   "The setup compresses its payload harder (64 MB dictionary instead of 32) and the file is smaller; the number is measured, not estimated.",
+   "The program icon is in the setup, the exe, the shortcut and the title bar, and the title bar reads «الراوي 0.2.47».",
+   "Nothing changed in the reading or the content: the same screens and the same keys."
+  ]
+ },
+ "url": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.50.exe",
+ "url_win": "https://al-rawi.pages.dev/download/Al-Rawi-Setup-0.2.50.exe",
+ "url_android": "https://al-rawi.pages.dev/download/Rawi-0.2.40.apk",
+ "sha256_win": "d1b618d480584d929310e53cfec863ff11dcf4eaef25749641f34183e2916c43",
+ "sha256_android": "9992405ff582dbccb14b653cab4a433768cbb2864bd3ca15725b2214f922f3af",
+ "web_version": "0.2.50",
+ "size": 5672148,
+ "size_android": 8043560,
+ "sha256": "83d826bc3cdb6137fd090f321487b1373929c3329385e81ea8ecab4cfd4bf61d",
+ "version_android": "0.2.40",
+ "notes_android": {
+  "ar": [
+   "Alt+Backspace بقى بيشتغل على الكيبورد الخارجي: المساعدة كانت بتقول Alt+Backspace والكود كان بيربط زرار الرجوع بس، فاتضاف زرار المسح (Backspace) جنبه بنفس الفعل.",
+   "قاموس النصوص الإنجليزي كان فيه مفتاحين مكررين (listen و stopListen) واتشالوا — القاموسين بقوا ١٢٥ مفتاح من غير تكرار.",
+   "النسخ الاحتياطي التلقائي اتقفل، وزر التحديث بيثبّت من جوه التطبيق ويرفض أي ملف بصمته مش مطابقة للمنشورة."
+  ],
+  "en": [
+   "Alt+Backspace now works on a hardware keyboard: the help promised Alt+Backspace while the code bound only the phone's back button, so the Backspace key was added beside it with the same action.",
+   "The English dictionary carried two duplicate keys (listen and stopListen); both are gone and both dictionaries are 125 unique keys.",
+   "Automatic backup is off, and the update button installs inside the app and refuses any file whose checksum does not match the published one."
+  ]
+ },
+ "version_windows": "0.2.50"
+}
