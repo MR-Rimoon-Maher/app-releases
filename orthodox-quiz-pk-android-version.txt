@@ -1,4 +1,4 @@
 1.0.5
 4cdd4f7ac14dd7d0dc9efee61917e07b667db1880479930171951223ca3f066b
 https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-pk-android-1.0.5/OrthodoxQuizPK-Android-1.0.5.apk
-checks_android=https://raw.githubusercontent.com/MR-Rimoon-Maher/app-releases/main/check-oqpk-1.0.5.txt
+checks_android=https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-pk-android-1.0.5/check-oqpk-1.0.5.txt
