@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-31T20:57:54Z",
+  "updated": "2026-12-31T20:58:02Z",
   "apps": [
     {
       "id": "al-rawi",
@@ -140,11 +140,11 @@
     },
     {
       "id": "vision-assistant-jieshuo",
-      "version": "1.3.5",
-      "sha256": "b7eb82f0f2e9cafa2880fcec7c5d41f66aa142bfc46a87a7fcb51c180c7fd1fb",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-jieshuo-1.3.5/VisionAssistant-JieShuo-1.3.5.ppk",
+      "version": "1.3.6",
+      "sha256": "9a8f2e09b95101853948cb43d2d3f083381156481a068f41621b4d6dedaeade4",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-jieshuo-1.3.6/VisionAssistant-JieShuo-1.3.6.ppk",
       "manifest": "vision-assistant-jieshuo.json",
-      "size": 11410
+      "size": 12214
     },
     {
       "id": "windows-cleaner",
