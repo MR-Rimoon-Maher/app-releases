@@ -1,3 +1,3 @@
-1.0.74
-https://github.com/MR-Rimoon-Maher/app-releases/releases/download/contacts-cleaner-1.0.74/ContactsCleanerSetup-1.0.74.exe
-c871f2a9af7475dfbabadd3865abcf94d4670d479fe5549ec7c892d934e49a69
+1.0.76
+https://github.com/MR-Rimoon-Maher/app-releases/releases/download/contacts-cleaner-1.0.76/ContactsCleanerSetup-1.0.76.exe
+14f60f2a3af85019dccaf0f05cb27a5adc392c57db65fe0ef2a0f2dbea333b09
