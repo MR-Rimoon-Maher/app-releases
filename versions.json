@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-31T08:37:28Z",
+  "updated": "2026-12-31T08:41:44Z",
   "apps": [
     {
       "id": "al-rawi",
@@ -132,11 +132,11 @@
     },
     {
       "id": "vision-assistant",
-      "version": "1.7.1",
-      "sha256": "31f8eacca4319cc9dceae975bad41d1e227a236a8545ff842312ad28cab837b1",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.1/VisionAssistant-1.7.1.apk",
+      "version": "1.7.2",
+      "sha256": "5743a30af6495560bbf7f1912cbe58691cb35c021c2ca0000ab95d6213bfe46c",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.2/VisionAssistant-1.7.2.apk",
       "manifest": "vision-assistant.json",
-      "size": 111483
+      "size": 111851
     },
     {
       "id": "vision-assistant-jieshuo",
