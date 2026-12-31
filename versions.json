@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-31T14:24:06Z",
+ "updated": "2026-12-31T14:27:39Z",
  "apps": [
   {
    "id": "al-rawi",
@@ -76,11 +76,11 @@
   },
   {
    "id": "orthodox-quiz",
-   "version": "1.8.28",
-   "sha256": "d4bad221dccb8372440fd6c5f8f9d36b151b84f76338f63c38a93db114dd7c5b",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-1.8.28/OrthodoxQuizSetup-1.8.28.exe",
+   "version": "1.8.29",
+   "sha256": "27e26ad233b4b987ace798f2508a847c987c7fcfb833ec94a29af8292e4d217d",
+   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-1.8.29/OrthodoxQuizSetup-1.8.29.exe",
    "manifest": "orthodox-quiz-version.txt",
-   "size": 705164
+   "size": 705491
   },
   {
    "id": "orthodox-quiz-pk",
