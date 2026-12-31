@@ -1,3 +1,3 @@
-1.0.12
-184b1c04e2432ee70761241271839bd23f123f6eba88b0cab20503cb3d834689
-https://github.com/MR-Rimoon-Maher/app-releases/releases/download/pc-speed-up-1.0.12/PCSpeedUp-Setup-1.0.12.exe
+1.0.20
+43cfa7bd230fa5d66cc541b9e980bf64abe09866d77387c0b08b2adba96bf435
+https://github.com/MR-Rimoon-Maher/app-releases/releases/download/pc-speed-up-1.0.20/PCSpeedUp-Setup-1.0.20.exe
