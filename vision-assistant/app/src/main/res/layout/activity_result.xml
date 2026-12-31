@@ -4,17 +4,29 @@
     android:orientation="vertical" android:padding="20dp">
     <TextView android:id="@+id/resultTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
         android:text="@string/result_title" android:textSize="24sp" android:textStyle="bold"
-        android:layout_marginBottom="12dp" android:focusable="true" />
-    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        android:minHeight="48dp" android:gravity="center_vertical"
+        android:layout_marginBottom="8dp" android:focusable="true" />
+    <TextView android:id="@+id/labelText" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/result_text_label" android:textSize="20sp" android:textStyle="bold"
+        android:minHeight="48dp" android:gravity="center_vertical"
+        android:labelFor="@+id/resultText" android:focusable="true" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:minHeight="96dp" android:layout_marginBottom="8dp">
         <TextView android:id="@+id/resultText" android:layout_width="match_parent" android:layout_height="wrap_content"
             android:textSize="22sp" android:textIsSelectable="true" android:focusable="true" />
     </ScrollView>
-    <Button android:id="@+id/btnCopyText" android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:text="@string/btn_copy_text" android:textSize="20sp" android:minHeight="64dp"
-        android:layout_marginTop="12dp" />
+    <TextView android:id="@+id/labelDesc" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/result_desc_label" android:textSize="20sp" android:textStyle="bold"
+        android:minHeight="48dp" android:gravity="center_vertical"
+        android:labelFor="@+id/resultDesc" android:focusable="true" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="2"
+        android:minHeight="120dp" android:layout_marginBottom="8dp">
+        <TextView android:id="@+id/resultDesc" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="22sp" android:textIsSelectable="true" android:focusable="true" />
+    </ScrollView>
     <Button android:id="@+id/btnOk" android:layout_width="match_parent" android:layout_height="wrap_content"
         android:text="@string/btn_ok" android:textSize="20sp" android:minHeight="64dp"
-        android:layout_marginTop="12dp" />
+        android:layout_marginBottom="8dp" />
     <Button android:id="@+id/btnCancel" android:layout_width="match_parent" android:layout_height="wrap_content"
         android:text="@string/btn_cancel" android:textSize="20sp" android:minHeight="64dp" />
 </LinearLayout>

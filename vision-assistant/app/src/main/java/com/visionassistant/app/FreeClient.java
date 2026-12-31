@@ -31,7 +31,9 @@ public class FreeClient {
 
             JSONObject body = new JSONObject()
                     .put("image", Base64.encodeToString(jpeg, Base64.NO_WRAP))
-                    .put("prompt", prompt);
+                    .put("prompt", prompt)
+                    // Ask the relay for the two fields apart: the text in the picture, then the picture.
+                    .put("split", true);
 
             OutputStream os = c.getOutputStream();
             os.write(body.toString().getBytes(StandardCharsets.UTF_8));
@@ -39,10 +41,18 @@ public class FreeClient {
 
             int code = c.getResponseCode();
             if (code == 200) {
-                JSONObject j = new JSONObject(readAll(c.getInputStream()));
+                String raw = readAll(c.getInputStream());
+                JSONObject j = new JSONObject(raw);
+                if (j.has("error")) {
+                    String e = j.optString("error", "");
+                    if ("unauthorized".equals(e)) throw new AuthException();
+                    throw new BusyException();
+                }
                 String t = j.optString("text", "").trim();
-                if (t.isEmpty()) throw new Exception("empty");
-                return t;
+                String d = j.optString("description", "").trim();
+                if (t.isEmpty() && d.isEmpty()) throw new Exception("empty");
+                // The whole body goes back, so the caller reads both fields.
+                return raw;
             } else if (code == 401 || code == 403) {
                 throw new AuthException();
             } else {

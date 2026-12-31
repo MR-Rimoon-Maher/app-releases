@@ -107,7 +107,7 @@
     <string name="feedback_opened">Opened the feedback form in the browser.</string>
     <string name="btn_copy_text">Copy the text</string>
     <string name="copied_text">Text copied.</string>
-    <string name="desc_copy_text">Copy the text. Copies the description to the clipboard so you can paste it anywhere.</string>
+    <string name="desc_copy_text">Copy the text. Copies the text found inside the picture alone to the clipboard.</string>
     <string name="desc_ok_close">Close. Closes the description screen and takes you back to the app you were in.</string>
     <string name="desc_enable_service">Enable accessibility service. Opens the phone accessibility settings so you can turn the service on.</string>
     <string name="desc_change_service">Change service. Opens the choice between the free service and a Google key.</string>
@@ -115,7 +115,7 @@
     <string name="desc_check_update">Check for updates. Checks whether a new version exists and tells you.</string>
     <string name="desc_switch_lang">Switch language. Opens the screen to choose Arabic or English.</string>
     <string name="desc_test_voice">Test the voice. Reads a short sentence at the speech speed you chose.</string>
-    <string name="whats_new_body">The app now checks the fingerprint of the update file after downloading it, and if it does not match it deletes the file and does not install it. Nothing on the screens changed.</string>
+    <string name="whats_new_body">The result now has two separate fields: the text inside the picture, and the description of the picture itself, each with its own copy button. When there is no text, the text field says there is no text in the picture, out loud.</string>
     <string name="dev_line">If anything is wrong, call the developer on WhatsApp ‎+201228114668‎</string>
     <string name="btn_hub">Ayon Al-Taqnia page</string>
     <string name="btn_dev_wa">The developer WhatsApp number</string>
@@ -144,4 +144,12 @@
     <string name="desc_font_reset">Normal text size. Puts all the text in the app back to the normal size exactly.</string>
     <string name="update_incomplete">The file is incomplete. Try again.</string>
     <string name="update_no_checksum">There is no fingerprint for the file, so it was not installed. Try again.</string>
+    <string name="result_text_label">The text in the picture</string>
+    <string name="result_desc_label">The description of the picture</string>
+    <string name="no_text">There is no text in the picture.</string>
+    <string name="copied_desc">The description is copied.</string>
+    <string name="vision_prompt_split">You are an assistant for a blind or low-vision person. You have two separate jobs on the same picture, and you must never mix them. The first is the text: every piece of text written inside the picture, copied exactly as it is with no correction, each line or block on its own line, in order from top to bottom. The second is the description: describe the picture itself in clear English, the scene, the people and their count and approximate ages, the objects, the colors, the shapes, the place, and where the text sits if there is any (on a frame, inside a television screen, inside a computer screen, on a flower, on a sign), and do not repeat the whole text inside the description, just say where it is. Ignore completely every phone interface element: the status bar (clock, network, battery), app buttons, and any words that are not inside the picture. If there is no text at all in the picture, leave the text value empty. Your answer must be JSON only, with nothing before or after it, exactly in this shape: {"text":"...","description":"..."}</string>
+    <string name="copied_both">The text and the description are copied.</string>
+    <string name="desc_ok_copy_both">OK. Copies the text and the description to the clipboard, the text first and then the description.</string>
+    <string name="desc_cancel_close">Cancel. Closes this screen and takes you back to the app you were in.</string>
 </resources>

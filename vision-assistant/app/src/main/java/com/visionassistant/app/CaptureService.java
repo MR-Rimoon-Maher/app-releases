@@ -222,14 +222,15 @@ public class CaptureService extends AccessibilityService {
                     final byte[] jpeg = bos.toByteArray();
                     new Thread(() -> {
                         try {
-                            String text;
+                            String raw;
                             if ("free".equals(Prefs.mode(CaptureService.this))) {
-                                text = FreeClient.describe(jpeg, getString(R.string.gemini_prompt));
+                                raw = FreeClient.describe(jpeg, getString(R.string.vision_prompt_split));
                             } else {
-                                text = GeminiClient.describe(jpeg, Prefs.key(CaptureService.this),
-                                        Prefs.model(CaptureService.this), getString(R.string.gemini_prompt));
+                                raw = GeminiClient.describe(jpeg, Prefs.key(CaptureService.this),
+                                        Prefs.model(CaptureService.this), getString(R.string.vision_prompt_split));
                             }
-                            done(text);
+                            VisionSplit split = VisionSplit.of(raw);
+                            done(split.text, split.description);
                         } catch (FreeClient.BusyException e) {
                             fail(getString(R.string.api_error_busy_free));
                         } catch (FreeClient.AuthException e) {
@@ -261,10 +262,15 @@ public class CaptureService extends AccessibilityService {
         return Bitmap.createScaledBitmap(src, Math.round(w * f), Math.round(h * f), true);
     }
 
-    private void done(String text) {
+    private void done(String text, String description) {
         busy = false;
-        ResultStore.text = text;
-        tts.speak(text);
+        ResultStore.text = text == null ? "" : text;
+        ResultStore.description = description == null ? "" : description;
+        // Two fields, read in order: the text first (or "there is no text"), then the picture.
+        String first = ResultStore.text.isEmpty()
+                ? getString(R.string.no_text)
+                : getString(R.string.result_text_label) + ": " + ResultStore.text;
+        tts.speakAll(first, getString(R.string.result_desc_label) + ": " + ResultStore.description);
         Intent i = new Intent(this, ResultActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
         startActivity(i);
     }

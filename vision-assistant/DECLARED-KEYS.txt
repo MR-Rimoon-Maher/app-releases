@@ -30,6 +30,17 @@ SERVICE
   run method     preference keys "floating", "volume", "notif", "trigger_chosen"
   overlay place  preference keys "ox", "oy"
 
+TWO FIELDS (added in 1.7.6)
+  string         vision_prompt_split (ar and en) asks for JSON only: {"text":"...","description":"..."}
+  relay flag     the free request body carries "split": true; the relay answers with
+                 {"text":"...","description":"...","split":true}
+  code           VisionSplit.of(raw) strips code fences, takes the first { to the last },
+                 reads "text" and "description"; a plain answer falls back to description
+  view ids       resultText (the text in the picture), resultDesc (the picture), btnOk (copies
+                 both, text first), btnCancel (closes)
+  strings        result_text_label, result_desc_label, no_text, copied_both, copied_desc,
+                 desc_ok_copy_both, desc_cancel_close
+
 OTHER
   dark mode      preference key "dark"
   speech speed   preference key "rate"
