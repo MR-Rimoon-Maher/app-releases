@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-31T14:07:49Z",
+ "updated": "2026-12-31T14:15:09Z",
  "apps": [
   {
    "id": "al-rawi",
@@ -68,11 +68,11 @@
   },
   {
    "id": "media-player",
-   "version": "1.2.47",
-   "sha256": "75eed4e05809e3570ee7bb051976c512c175d19bbe9a288bee6dd0aa84e95294",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/media-player-1.2.47/MultimediaPlayer-Setup-1.2.47.exe",
+   "version": "1.2.50",
+   "sha256": "4df36f4ceaf5fe2dd385296089b2a25cad5527eaa5b3c6e07cbf7f58d5a8c1ef",
+   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/media-player-1.2.50/MultimediaPlayer-Setup-1.2.50.exe",
    "manifest": "media-player.json",
-   "size": 41275904
+   "size": 41277952
   },
   {
    "id": "orthodox-quiz",
