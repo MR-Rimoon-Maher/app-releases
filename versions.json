@@ -12,9 +12,9 @@
   },
   {
    "id": "channel-updater",
-   "version": "1.0.27",
-   "sha256": "dbd164ceeb2b938fbb5a04faaff2f89f3547f9780be0e90578a45af4ad243148",
-   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/channel-updater-1.0.27/ChannelUpdaterSetup-1.0.27.exe",
+   "version": "1.0.28",
+   "sha256": "6d0c76777c883c493b9873804b9790a1eb9c944bd1297e78118d103cb067177a",
+   "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/channel-updater-1.0.28/ChannelUpdaterSetup-1.0.28.exe",
    "manifest": "channel-updater/version.txt",
    "size": 182272
   },
