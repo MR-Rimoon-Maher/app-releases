@@ -1,15 +1,15 @@
 {
- "version": "0.2.45",
- "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.45/Al-Rawi-Setup-0.2.45.exe",
- "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.45/Al-Rawi-Setup-0.2.45.exe",
- "sha256": "760db8848a7abde4c4cdd7692aefa36f57f75ef784cd6972d9181171a23705cb",
- "sha256_win": "760db8848a7abde4c4cdd7692aefa36f57f75ef784cd6972d9181171a23705cb",
- "size": 5694418,
+ "version": "0.2.46",
+ "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.46/Al-Rawi-Setup-0.2.46.exe",
+ "url_win": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.46/Al-Rawi-Setup-0.2.46.exe",
+ "sha256": "3a610fed5152373199546def15b5c00d08e66a960bb74a7a6128c1f9ed89aceb",
+ "sha256_win": "3a610fed5152373199546def15b5c00d08e66a960bb74a7a6128c1f9ed89aceb",
+ "size": 5688971,
  "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/al-rawi-0.2.37/Rawi-0.2.37.apk",
  "sha256_android": "18f418174770ed38c57fe2ac66aff8772fd3da51f55645156a2c7927f58d6f54",
  "size_android": 6683688,
  "notes": {
-  "ar": "- الإزالة الصامتة مابقتش تلمس ملفاتك: الروايات اللي نزّلتها وملف حالة المحتوى بيفضلوا مكانهم.\n- اللي بيتشال ملفات البرنامج نفسه بس.\n- ده تصحيح لـ0.2.44.\n- رأيك يهمنا: من الاستمارة tally.so/r/X5DEjg أو واتساب ‎+201228114668.",
-  "en": "- A silent uninstall no longer touches your files: the novels you downloaded and the content-state file stay where they are.\n- Only the program's own files are removed.\n- This corrects 0.2.44.\n- Your opinion matters: tally.so/r/X5DEjg or WhatsApp +201228114668."
+  "ar": "- التسطيب الصامت بقى بيفتح البرنامج بعد ما يخلّص، ولو مش عايزه يفتح استخدم --no-launch.\n- الإزالة الصامتة مابقتش تلمس حاجة من بتاعتك: الروايات وملف حالة المحتوى والإعدادات بيفضلوا مكانهم.\n- مفيش تغيير في البرنامج نفسه: نفس الشاشات ونفس المفاتيح.\n- رأيك يهمنا: من الاستمارة tally.so/r/X5DEjg أو واتساب ‎+201228114668.",
+  "en": "- A silent install now opens the program when it finishes; use --no-launch to stop that.\n- A silent uninstall no longer touches your files: the novels, the content-state file and your settings stay where they are.\n- No change in the program itself: same screens, same keys.\n- Your opinion matters: tally.so/r/X5DEjg or WhatsApp +201228114668."
  }
 }
