@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T14:16:23Z",
+  "updated": "2027-01-01T15:09:47Z",
   "apps": [
     {
       "id": "active-antivirus",
@@ -32,6 +32,14 @@
       "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/contacts-cleaner-1.0.83/ContactsCleanerSetup-1.0.83.exe",
       "manifest": "contacts-cleaner/version.txt",
       "size": 291814
+    },
+    {
+      "id": "contacts-cleaner-android",
+      "version": "1.0.2",
+      "sha256": "54df47d1ace10f58524ee984efa69fad6a98398ff265fbdb524bdc8e2b8a75e1",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/contacts-cleaner-android-1.0.2/ContactsCleaner-Android-1.0.2.apk",
+      "manifest": "contacts-cleaner-android-version.txt",
+      "size": 78844
     },
     {
       "id": "coptic-speech",
