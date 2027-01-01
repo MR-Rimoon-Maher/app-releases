@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T10:55:12Z",
+  "updated": "2027-01-01T11:21:42Z",
   "apps": [
     {
       "id": "active-antivirus",
@@ -35,11 +35,11 @@
     },
     {
       "id": "download-manager",
-      "version": "1.0.54",
-      "sha256": "0c2bbf1f02b28d9d2e74e04ea1df7b9c808454de42878b183345c8f86f25f0c1",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.54/DownloadManagerSetup-1.0.54.exe",
+      "version": "1.0.58",
+      "sha256": "f32c15fa467b87dbdfdb94713a354d64fb889f4fe4bf39a4162aca8bafcec0ae",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.58/DownloadManagerSetup-1.0.58.exe",
       "manifest": "download-manager/latest.json",
-      "size": 980853
+      "size": 983790
     },
     {
       "id": "driver-doctor",
@@ -122,11 +122,11 @@
     },
     {
       "id": "sapi5-voice-repair",
-      "version": "1.0.4",
-      "sha256": "51f794e5cf611da2d8ba0b1c8caf271018c4485422646b64750d95ca7a641e1f",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sapi5-voice-repair-1.0.4/Sapi5VoiceRepair-1.0.4.exe",
+      "version": "1.0.5",
+      "sha256": "ca28dd91710a04e94de7bd488a386fb8436f1193624a4b810199d141c3355438",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sapi5-voice-repair-1.0.5/Sapi5VoiceRepair-Setup-1.0.5.exe",
       "manifest": "sapi5-voice-repair/latest.json",
-      "size": 157154
+      "size": 216112
     },
     {
       "id": "sawai",
