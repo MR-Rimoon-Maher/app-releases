@@ -1,7 +1,8 @@
 {
-  "version": "1.0.4",
-  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sapi5-voice-repair-1.0.4/Sapi5VoiceRepair-1.0.4.exe",
-  "sha256": "51f794e5cf611da2d8ba0b1c8caf271018c4485422646b64750d95ca7a641e1f",
+  "version": "1.0.5",
+  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sapi5-voice-repair-1.0.5/Sapi5VoiceRepair-Setup-1.0.5.exe",
+  "sha256": "ca28dd91710a04e94de7bd488a386fb8436f1193624a4b810199d141c3355438",
   "notesAr": "- التحديث بقى من جوه نفس الملف: الصندوق بيقولك لو فيه نسخة أحدث، وتنزّلها منه.",
-  "notesEn": "- The update is inside the same file: the box tells you when a newer version exists and downloads it."
+  "notesEn": "- The update is inside the same file: the box tells you when a newer version exists and downloads it.",
+  "size": 216112
 }
