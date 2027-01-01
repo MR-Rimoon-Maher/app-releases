@@ -1,8 +1,8 @@
 version: 5.1
 date: 2027-01-01
 zip: android-checker-latest.zip
-size: 75672
-sha256: 48a81c87657f7da77a1b07a633ddc6f01ba0d50197503def6dd1741f1a8a9675
+size: 77476
+sha256: 25f8737b4f72b483ebb69d74edcf3a7e916a0fd8c35c282656a249ac145e9871
 rules: 59
-files: 10
-note: rules 59 - same count as 5.0, new content (the false positives on A-20, A-47 and AG-22 are fixed). Label 5.1 is the publisher number; rename it if the builder uses another.
+files: 11
+note: the checker now prints its version from android/VERSION.txt (5.1), so the label on this channel and the label inside the tool agree.
