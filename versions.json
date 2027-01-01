@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T11:21:42Z",
+  "updated": "2027-01-01T12:19:30Z",
   "apps": [
     {
       "id": "active-antivirus",
@@ -32,6 +32,27 @@
       "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/contacts-cleaner-1.0.83/ContactsCleanerSetup-1.0.83.exe",
       "manifest": "contacts-cleaner/version.txt",
       "size": 291814
+    },
+    {
+      "id": "coptic-speech",
+      "version": "1.4.4",
+      "sha256": "5ab04b3ab1f7e0a0040cce7c1ace4087fe72115b08f76d572382df4c9b3a9871",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/coptic-speech-1.4.4/copticSpeech-1.4.4.nvda-addon",
+      "size": 7155
+    },
+    {
+      "id": "coptic-voice",
+      "version": "2026.12.29",
+      "sha256": "6287bb073c77a1f44f9370f37525aca50be3708fe8932adc51f9bb63b42ef703",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/coptic-voice-2026.12.29/CopticVoiceSetup-2026.12.29.exe",
+      "size": 100864
+    },
+    {
+      "id": "disk-doctor",
+      "version": "1.4.43",
+      "sha256": "a3e0a61217223a4047894e2ce14ebb1d1a9ff9ea617b4a45e16d778dd82732c8",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/disk-doctor-1.4.43/DiskDoctor-Setup-1.4.43.exe",
+      "size": 251904
     },
     {
       "id": "download-manager",
@@ -73,12 +94,26 @@
       "size": 356516
     },
     {
+      "id": "istimarat",
+      "version": "1.1.2",
+      "sha256": "10cc7abc363d80cb6dd3de0b3e5d7434dfc35c8413eed43033db00c754ecc398",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/istimarat-1.1.2/Istimarat-1.1.2.apk",
+      "size": 262774
+    },
+    {
       "id": "knowledge-quest",
       "version": "1.0.40",
       "sha256": "04c9ce37626ddad48e92e3a69190efd7dd9a435f784039be672d06efa23291fb",
       "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/knowledge-quest-1.0.40/KnowledgeQuestSetup-1.0.40.exe",
       "manifest": "knowledgequest-version.txt",
       "size": 509487
+    },
+    {
+      "id": "knowledgequest-android",
+      "version": "1.0.7",
+      "sha256": "db52bac47695ef4e02e39ea609ca39d9200920cf75810cc5d582a1a6de77d6d6",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/knowledgequest-android-1.0.7/KnowledgeQuest-Android-1.0.7.apk",
+      "size": 454709
     },
     {
       "id": "media-player",
@@ -95,6 +130,13 @@
       "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-1.8.29/OrthodoxQuizSetup-1.8.29.exe",
       "manifest": "orthodox-quiz-version.txt",
       "size": 705491
+    },
+    {
+      "id": "orthodox-quiz-android",
+      "version": "1.0.11",
+      "sha256": "d2211d7966531f8c9e097f9e29871f279b90f0e882aa6690068762e2b495d3d1",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-android-1.0.11/OrthodoxQuiz-Android-1.0.11.apk",
+      "size": 414397
     },
     {
       "id": "orthodox-quiz-pk",
@@ -121,6 +163,13 @@
       "size": 169984
     },
     {
+      "id": "qanawati-android",
+      "version": "1.1.0",
+      "sha256": "cf18f5be15e77faacfd448a3fbad0ddbe8a54b6c5798eaefc727c56941e99a05",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/qanawati-android-1.1.0/Qanawati-Android-1.1.0.apk",
+      "size": 66006
+    },
+    {
       "id": "sapi5-voice-repair",
       "version": "1.0.5",
       "sha256": "ca28dd91710a04e94de7bd488a386fb8436f1193624a4b810199d141c3355438",
@@ -135,6 +184,27 @@
       "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-1.10/Al-Sawai-Setup-1.10.exe",
       "manifest": "sawai-version.json",
       "size": 308224
+    },
+    {
+      "id": "sawai-android",
+      "version": "0.6",
+      "sha256": "81aad51d66164d41cbb2c69c29aa2f6cd080811c0939dccea9de8a3ee88103c6",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-android-0.6/Al-Sawai-0.6.apk",
+      "size": 70192
+    },
+    {
+      "id": "sawai-jieshuo",
+      "version": "0.2",
+      "sha256": "66e107d97361e40cc79227ab31ffaad7ce953fa5bcc5f6e6e86493a369d9ebd0",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-jieshuo-0.2/Al-Sawai-JieShuo-0.2.ppk",
+      "size": 3487
+    },
+    {
+      "id": "sawai-nvda",
+      "version": "0.4",
+      "sha256": "7cb28cdd22b68e53fd44213998c51f3b24bef3b4a9ebd539a4db2589bb6f3b64",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-nvda-0.4/Al-Sawai-NVDA-0.4.nvda-addon",
+      "size": 31855
     },
     {
       "id": "text-editor",
@@ -199,6 +269,13 @@
       "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.30/YouTubeToolsSetup-2.2.30.exe",
       "manifest": "youtube-tools/latest.json",
       "size": 25953626
+    },
+    {
+      "id": "youtube-tools-android",
+      "version": "1.1.3",
+      "sha256": "5f1bebb2f3da7063f5f761e3b6f41734f041f87ac877de52a5e9a87174255252",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-android-1.1.3/YouTubeTools-Android-1.1.3.apk",
+      "size": 70621
     }
   ],
   "published_broken": [
