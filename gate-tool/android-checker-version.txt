@@ -1,7 +1,8 @@
-version: 5.0
+version: 5.1
 date: 2027-01-01
 zip: android-checker-latest.zip
-size: 72045
-sha256: 7eb996585b39396038b1f6eea9dc0742d2b3107face8b0e9f41bee5c77950858
+size: 75672
+sha256: 48a81c87657f7da77a1b07a633ddc6f01ba0d50197503def6dd1741f1a8a9675
 rules: 59
 files: 10
+note: rules 59 - same count as 5.0, new content (the false positives on A-20, A-47 and AG-22 are fixed). Label 5.1 is the publisher number; rename it if the builder uses another.
