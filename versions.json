@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T12:19:30Z",
+  "updated": "2027-01-01T12:21:43Z",
   "apps": [
     {
       "id": "active-antivirus",
@@ -46,13 +46,6 @@
       "sha256": "6287bb073c77a1f44f9370f37525aca50be3708fe8932adc51f9bb63b42ef703",
       "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/coptic-voice-2026.12.29/CopticVoiceSetup-2026.12.29.exe",
       "size": 100864
-    },
-    {
-      "id": "disk-doctor",
-      "version": "1.4.43",
-      "sha256": "a3e0a61217223a4047894e2ce14ebb1d1a9ff9ea617b4a45e16d778dd82732c8",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/disk-doctor-1.4.43/DiskDoctor-Setup-1.4.43.exe",
-      "size": 251904
     },
     {
       "id": "download-manager",
