@@ -1,0 +1,20 @@
+بوابة النشر 2026.12.518 — تحقق الناشر
+date: 2027-01-01
+zip: release-gate-latest.zip
+size: 1010166
+sha256: 59a70950e44f3e49c7a22efd375405ee86b5dbcefffdfd61e0f749c0e4b01838
+files: 94
+VERSION inside the zip: 2026.12.518
+android/VERSION.txt inside the zip: 5.1
+rules: 186
+
+ما اتحقق منه بنفسي:
+- البصمة والحجم طابقوا اللي وصل من الباني (1,010,166 · 59a70950…).
+- 94 ملف · VERSION جوه الزيب 2026.12.518 · android/VERSION.txt = 5.1.
+- python3 gate.py --check-rules rules.json ← ✓ نسختك من القواعد مطابقة للمرجعية: 6be460977f48f1aa، ومفيش استثناءات.
+- خريطة الأذونات في android_gate.py بقت 28 مدخل (كانت 24 في 517)، والأربعة الجداد موجودين فعلًا جوه الزيب:
+  SCHEDULE_EXACT_ALARM · USE_FULL_SCREEN_INTENT · GET_ACCOUNTS · FOREGROUND_SERVICE_DATA_SYNC.
+- بعد الرفع: نزلة حقيقية من contents وcmp على الزيب — مطابقة بالبايت.
+- gate-version.txt في المكانين (/gate-version.txt و/gate-tool/gate-version.txt) = 2026.12.518.
+
+الجديد: ٤ أذونات كانت «مالهاش خريطة» وبقت بتتقاس.
