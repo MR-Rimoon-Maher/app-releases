@@ -8,9 +8,10 @@ VERSION inside the zip: 2026.12.517
 android/VERSION.txt inside the zip: 5.1
 
 ما اتحقق منه بنفسي:
-- البصمة والحجم طابقوا اللي وصل من الباني (1,010,006 · 6b607ca6…).
+- البصمة والحجم طابقت اللي وصل من الباني (1,010,006 · 6b607ca6…).
 - 94 ملف (زاد android/VERSION.txt) — وموجود فعلًا جوه الزيب وقيمته 5.1.
-bash: line 11: python3: command not found
+- python3 gate.py --check-rules rules.json ← ✓ نسختك من القواعد مطابقة للمرجعية: 6be460977f48f1aa، ومفيش استثناءات وكل الفحوصات اشتغلت كاملة.
 - بعد الرفع: نزلة حقيقية من contents وcmp على الزيب — مطابقة بالبايت.
+- gate-version.txt في المكانين (/gate-version.txt و/gate-tool/gate-version.txt) = 2026.12.517.
 
 الجديد: A-15 وA-12، ورقم أداة الأندرويد بقى من android/VERSION.txt = 5.1 مع فحص تعارض.
