@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "updated": "2026-12-31T22:42:10Z",
+  "updated": "2027-01-01T10:55:12Z",
   "apps": [
+    {
+      "id": "active-antivirus",
+      "version": "1.0.3",
+      "sha256": "35d2f2550f86a36201d8843fd947bf8fcc4c341f86b55bf99cab0115e7ee53fd",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/active-antivirus-1.0.3/ActiveAntivirusSetup-1.0.3.exe",
+      "size": 14376448
+    },
     {
       "id": "al-rawi",
       "version": "0.2.65",
@@ -33,6 +40,13 @@
       "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/download-manager-1.0.54/DownloadManagerSetup-1.0.54.exe",
       "manifest": "download-manager/latest.json",
       "size": 980853
+    },
+    {
+      "id": "driver-doctor",
+      "version": "1.0.1",
+      "sha256": "2277fc7c0a3e32fb6553333f649c85f3bf7eac27f048cced1ceb1d172fd9fb47",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/driver-doctor-1.0.1/DriverDoctorSetup.exe",
+      "size": 161792
     },
     {
       "id": "driver-manager",
@@ -91,6 +105,14 @@
       "size": 542923
     },
     {
+      "id": "orthodox-quiz-pk-android",
+      "version": "1.0.6",
+      "sha256": "1ce3d45dce69ce45791195ffc1a4ab3bbfd1532ccb11374a9830524c88a3d54d",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-pk-android-1.0.6/OrthodoxQuizPK-Android-1.0.6.apk",
+      "manifest": "orthodox-quiz-pk-android-version.txt",
+      "size": 262845
+    },
+    {
       "id": "pc-speed-up",
       "version": "1.0.20",
       "sha256": "43cfa7bd230fa5d66cc541b9e980bf64abe09866d77387c0b08b2adba96bf435",
@@ -105,6 +127,14 @@
       "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sapi5-voice-repair-1.0.4/Sapi5VoiceRepair-1.0.4.exe",
       "manifest": "sapi5-voice-repair/latest.json",
       "size": 157154
+    },
+    {
+      "id": "sawai",
+      "version": "1.10",
+      "sha256": "a726da4416514fac8dd02d888503c859be750855a0e91edabc089022be04e2a2",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-1.10/Al-Sawai-Setup-1.10.exe",
+      "manifest": "sawai-version.json",
+      "size": 308224
     },
     {
       "id": "text-editor",
@@ -147,6 +177,14 @@
       "size": 12761
     },
     {
+      "id": "window-reader",
+      "version": "1.0.4",
+      "sha256": "9af61614f3c4a147bb8b0ccd9b93d3de3b39d6d95406b107ad23efb1d50d2aa9",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/window-reader-1.0.4/WindowReader-Setup-1.0.4.exe",
+      "manifest": "window-reader-version.txt",
+      "size": 583479
+    },
+    {
       "id": "windows-cleaner",
       "version": "0.9.73",
       "sha256": "fe2a98ee436a2a6d56b5b0255331b12d89d777ddf0aa03ca30b561bbad9b3b66",
@@ -161,30 +199,6 @@
       "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-2.2.30/YouTubeToolsSetup-2.2.30.exe",
       "manifest": "youtube-tools/latest.json",
       "size": 25953626
-    },
-    {
-      "id": "sawai",
-      "version": "1.10",
-      "sha256": "a726da4416514fac8dd02d888503c859be750855a0e91edabc089022be04e2a2",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/sawai-1.10/Al-Sawai-Setup-1.10.exe",
-      "manifest": "sawai-version.json",
-      "size": 308224
-    },
-    {
-      "id": "window-reader",
-      "version": "1.0.4",
-      "sha256": "9af61614f3c4a147bb8b0ccd9b93d3de3b39d6d95406b107ad23efb1d50d2aa9",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/window-reader-1.0.4/WindowReader-Setup-1.0.4.exe",
-      "manifest": "window-reader-version.txt",
-      "size": 583479
-    },
-    {
-      "id": "orthodox-quiz-pk-android",
-      "version": "1.0.6",
-      "sha256": "1ce3d45dce69ce45791195ffc1a4ab3bbfd1532ccb11374a9830524c88a3d54d",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/orthodox-quiz-pk-android-1.0.6/OrthodoxQuizPK-Android-1.0.6.apk",
-      "manifest": "orthodox-quiz-pk-android-version.txt",
-      "size": 262845
     }
   ],
   "published_broken": [
