@@ -1,0 +1,7 @@
+version: 5.0
+date: 2027-01-01
+zip: android-checker-latest.zip
+size: 72045
+sha256: 7eb996585b39396038b1f6eea9dc0742d2b3107face8b0e9f41bee5c77950858
+rules: 59
+files: 10
