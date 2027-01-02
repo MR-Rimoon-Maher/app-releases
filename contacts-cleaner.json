@@ -1,0 +1,10 @@
+{
+  "version": "1.0.83",
+  "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/contacts-cleaner-1.0.83/ContactsCleanerSetup-1.0.83.exe",
+  "sha256": "60599cb2132167c9d6e3a2e4d59f3b6da876d7fd6a38b860771ed3ab41c38f95",
+  "size": 291814,
+  "version_android": "1.0.3",
+  "url_android": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/contacts-cleaner-android-1.0.3/ContactsCleaner-Android-1.0.3.apk",
+  "sha256_android": "e1bcd0faa56073dbc1f6142c3995936978112b06c6e6d37ad52f8bee7e337aee",
+  "size_android": 78844
+}
