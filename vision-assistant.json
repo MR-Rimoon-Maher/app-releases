@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.7/VisionAssistant-1.7.7.apk",
-  "versionCode": 19,
-  "versionName": "1.7.7",
-  "sha256": "2838fc9f6c53d88f9c8a435415ab4a3b4265040c84363e021d4873a83c8af06c",
-  "notesAr": "1.7.7: الريدُمي العربي والإنجليزي بقوا جوه التطبيق نفسه. ومفيش أي تغيير في الشاشات ولا في الوظيفة.",
-  "notesEn": "1.7.7: the Arabic and English readmes are inside the app itself. Nothing changed on the screens or in the function."
+  "apkUrl": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.8/VisionAssistant-1.7.8.apk",
+  "versionCode": 20,
+  "versionName": "1.7.8",
+  "sha256": "54d654f2dbd3c2f0028411b6580cb82453a04040aae701c5cd9c8b7bef555270",
+  "notesAr": "1.7.8: تحديث لخدمة الوصف المجانية عشان تفضل شغالة على طول. مفيش أي تغيير في الشاشات ولا في طريقة الاستخدام.",
+  "notesEn": "1.7.8: a refresh of the free description service so it keeps working. No change to the screens or to how the app works."
 }
