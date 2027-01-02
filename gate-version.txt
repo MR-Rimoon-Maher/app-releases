@@ -1,5 +1,5 @@
-version: 2026.12.523
+version: 2026.12.524
 date: 2027-01-02
 zip: release-gate-latest.zip
-size: 1025873
-sha256: 3012bc08b6bc0bd5d0e2979ebdb6c3bb69dfaa98af974ca325e8f96d9f78304f
+size: 1026856
+sha256: 389312369c4218a907c8c25dedd6843e0e5bb6368acda840552e1c27cc53c558
