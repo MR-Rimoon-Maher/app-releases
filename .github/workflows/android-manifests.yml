@@ -1,0 +1,69 @@
+name: android-manifests
+
+# يتأكد إن كل مانيفست تحديث أندرويد بيقول نفس رقم الـAPK اللي بيشاور عليه.
+# الرقم بيتقرا من المانيفست الثنائي جوه الـAPK بأداة، مش بالعين.
+# ليه: istimarat كان فيه versionCode 0 والـAPK نفسه 4، والتطبيق بيفضل يقارن
+# رقم أقل من المثبت فمايعرضش تحديث أبدًا — ومحدش لاحظ لإن الرقم مكتوب بإيد.
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '*.json'
+      - '*-version.txt'
+      - 'youtube-tools-android/**'
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: install aapt
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq aapt
+
+      - name: compare every android manifest with its APK
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess, sys, urllib.request
+
+          # (manifest the app reads, url of the APK it points at)
+          APPS = [
+            ('vision-assistant.json',                     'vision-assistant'),
+            ('istimarat.json',                            'istimarat'),
+            ('youtube-tools-android/latest.json',         'youtube-tools-android'),
+            ('knowledgequest-android-version.txt',        'knowledgequest-android'),
+            ('orthodox-quiz-android-version.txt',         'orthodox-quiz-android'),
+            ('orthodox-quiz-pk-android-version.txt',      'orthodox-quiz-pk-android'),
+            ('qanawati-android-version.txt',              'qanawati-android'),
+          ]
+
+          def manifest(mpath):
+              t = open(mpath, encoding='utf-8').read()
+              if mpath.endswith('.json'):
+                  j = json.loads(t)
+                  return str(j.get('versionCode', '')), str(j.get('versionName') or j.get('version') or ''), j.get('apkUrl') or j.get('url')
+              lines = t.strip().split('\n')
+              return '', lines[0].strip(), lines[2].strip() if len(lines) > 2 else None
+
+          def badging(apk):
+              out = subprocess.run(['aapt', 'dump', 'badging', apk], capture_output=True, text=True).stdout
+              m = re.search(r"versionCode='(\d+)'", out); c = m.group(1) if m else ''
+              m = re.search(r"versionName='([^']*)'", out); n = m.group(1) if m else ''
+              return c, n
+
+          bad = 0
+          for mpath, label in APPS:
+              if not os.path.exists(mpath):
+                  print(f'{label:26} MISSING {mpath}'); bad += 1; continue
+              vc, vn, url = manifest(mpath)
+              if not url:
+                  print(f'{label:26} no url in {mpath}'); bad += 1; continue
+              urllib.request.urlretrieve(url, '/tmp/app.apk')
+              ac, an = badging('/tmp/app.apk')
+              ok = (not vc or vc == ac) and vn == an
+              print(f'{label:26} manifest {vc or "-"}/{vn}   apk {ac}/{an}   {"OK" if ok else "MISMATCH"}')
+              if not ok: bad += 1
+          print(f'\nmismatches: {bad}')
+          sys.exit(1 if bad else 0)
+          PY
