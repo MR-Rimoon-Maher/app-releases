@@ -277,6 +277,14 @@
       "sha256": "5f1bebb2f3da7063f5f761e3b6f41734f041f87ac877de52a5e9a87174255252",
       "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/youtube-tools-android-1.1.3/YouTubeTools-Android-1.1.3.apk",
       "size": 70621
+    },
+    {
+      "id": "folder-share",
+      "version": "1.0.0",
+      "sha256": "c85b6131bc682886384e4104d82028aa21da841e1f9b30605a38d0dd175034a1",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/folder-share-1.0.0/FolderShare-1.0.0.exe",
+      "manifest": "folder-share/latest.json",
+      "size": 7048192
     }
   ],
   "published_broken": [
