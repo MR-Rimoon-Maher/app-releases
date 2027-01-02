@@ -225,11 +225,11 @@
     },
     {
       "id": "virus-scanner",
-      "version": "1.3.27",
-      "sha256": "77009388c1ecaef3e7b731f31e7ea6c00be9be590d831ab8053e73afd55582dd",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/virus-scanner-1.3.27/ActiveAntivirusSetup-1.3.27.exe",
+      "version": "1.3.29",
+      "sha256": "88fbc9297cce5d1a746c25b0086b49b3b073e43030b5a59de317a8abd13ba9e1",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/virus-scanner-1.3.29/ActiveAntivirusSetup-1.3.29.exe",
       "manifest": "virus-scanner/latest.json",
-      "size": 22805504
+      "size": 22804480
     },
     {
       "id": "vision-assistant",
