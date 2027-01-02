@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T15:50:49Z",
+  "updated": "2027-01-02T10:27:23Z",
   "apps": [
     {
       "id": "active-antivirus",
@@ -233,19 +233,19 @@
     },
     {
       "id": "vision-assistant",
-      "version": "1.7.7",
-      "sha256": "2838fc9f6c53d88f9c8a435415ab4a3b4265040c84363e021d4873a83c8af06c",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.7/VisionAssistant-1.7.7.apk",
+      "version": "1.7.8",
+      "sha256": "54d654f2dbd3c2f0028411b6580cb82453a04040aae701c5cd9c8b7bef555270",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-1.7.8/VisionAssistant-1.7.8.apk",
       "manifest": "vision-assistant.json",
-      "size": 138191
+      "size": 141054
     },
     {
       "id": "vision-assistant-jieshuo",
-      "version": "1.3.7",
-      "sha256": "91af7eb1a939d66358ebe051ca0d8f61b51c7068d54b192338607118756064fe",
-      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-jieshuo-1.3.7/VisionAssistant-JieShuo-1.3.7.ppk",
+      "version": "1.3.8",
+      "sha256": "07b137aaff3d57667079ef1be6d79548d6157e8f23a3001fe56ea8a052abee72",
+      "url": "https://github.com/MR-Rimoon-Maher/app-releases/releases/download/vision-assistant-jieshuo-1.3.8/VisionAssistant-JieShuo-1.3.8.ppk",
       "manifest": "vision-assistant-jieshuo.json",
-      "size": 12761
+      "size": 12763
     },
     {
       "id": "window-reader",
